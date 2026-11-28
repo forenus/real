@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:57:21.096Z",
+  "generatedAt": "2026-11-28T22:27:24.850Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15864,15 +15864,15 @@
       ]
     },
     "todayDate": "2026-11-29",
-    "lastFetchedAt": "2026-11-28T21:57:05.900Z",
+    "lastFetchedAt": "2026-11-28T22:27:08.162Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 29,
-      "recent24h": 1027,
-      "frequent": 17,
-      "new": 6,
-      "fetchedAt": "2026-11-28T21:57:14.903Z"
+      "realtime": 32,
+      "recent24h": 1024,
+      "frequent": 19,
+      "new": 7,
+      "fetchedAt": "2026-11-28T22:27:18.567Z"
     },
     "prevDate": "2026-11-28",
     "rows": [
@@ -17980,10 +17980,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 65건에서 87건으로 늘었고, **30일 전보다 7건 많은 87건**으로 매도 물량이 쌓이는 흐름으로 보입니다. 다만 11월 25일 91건으로 고점을 찍은 뒤 7일 전보다 2건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 **6건 안팎에서 횡보**하며 큰 변화가 없습니다.",
-      "real": "33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 수준이며, **1년 전 무렵 평균 6억 4,300만 원보다 크게 오른** 상태입니다. 최근 거래는 8억 5,000만~9억 7,000만 원으로 층별 편차가 있고, 평균 호가 9억 9,600만 원은 실거래보다 높게 형성돼 있습니다. 25평은 최근 30일 2건 평균 **7억 5,000만 원으로 1년 전 5억 3,500만 원보다 높지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 65건에서 꾸준히 늘어 **현재 87건으로 약 34% 증가**했으며, 30일 전보다 7건 많습니다. 다만 11월 25일 91건을 고점으로 최근 7일간 2건 줄어 증가세가 다소 멈춘 모습으로 보입니다. 25평은 4~7건 사이에서 **6건 수준으로 횡보**하고 있습니다.",
+      "real": "33평은 최근 30일 5건, 평균 9억 300만원으로 그전 30일(9억 1,300만원)과 비슷하지만, **1년 전 무렵 6억 4,300만원보다 약 2억 6천만원 높은 수준**입니다. 10월 28일 10억 원으로 역대 최고를 기록한 뒤 8억 5,000만~9억 7,000만원 사이에서 거래되고 있으며, 평균 호가 9억 9,600만원은 최근 실거래보다 높게 형성돼 있습니다. 25평은 최근 30일 2건, **평균 7억 5,000만원으로 1년 전(5억 3,500만원)보다 크게 올랐지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-28T21:57:20.380Z"
+      "generatedAt": "2026-11-28T22:27:24.003Z"
     },
     "history": [
       {
@@ -21445,7 +21445,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-28T21:57:21.094Z",
+    "fetchedAt": "2026-11-28T22:27:24.763Z",
     "today": "2026-11-29",
     "items": [
       {
@@ -21521,7 +21521,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-28T21:57:21.095Z",
+    "fetchedAt": "2026-11-28T22:27:24.849Z",
     "today": "2026-11-29",
     "items": [
       {
@@ -21533,7 +21533,7 @@
       },
       {
         "title": "화성 동탄구서 신호 위반 차량 인도 돌진…오토바이 운전자 등 3명 부상",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbVlvbFBKdUR0ejJaVTlEWWM5dHFVbjlzUkFIdXFMaHY2a2htTEZZd0hHWU4ydGNwQWNFU0QwY1lzRGlpdV9ZNTd3Y1hncjhkdmZQZ2FROVpiVEtE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YWWJVeThoSzlqd3NXUkhiTXVGMS04YkM3VVppUkJ2bGVMUkdGcUZQMUdpOTlPeVRRd2hyTXVSSEVhN3dEWWJLNnJVZDlhNXBRUGRBcGx5YzBydFR3VmoyQjdB?oc=5",
         "source": "경기신문",
         "time": "2026-11-28T02:09:30.000Z",
         "isToday": false
@@ -21588,10 +21588,10 @@
         "isToday": false
       },
       {
-        "title": "화성 무봉산자연휴양림, 동탄신도시 곁 9만6000평의 숲…산책부터 캠핑·숙박까지",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnRzWXUtLTgxQ1RaSTJ5QmdDTTcyN1cyemRnTFFOeF9ZcUg2TU84NmxvRXl5dnMwbGFpSk1JRkpRd09VenFhZmRWQndNRlh2LXlucFNIQzRIZXNDcjZJZ0poTUxYS08wTll4YjlNLU1VdE1zUERCQm1hU2JxQ1VGNUs3cEExQjNR?oc=5",
-        "source": "여행레저신문",
-        "time": "2026-11-25T06:38:59.000Z",
+        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
+        "source": "데일리경기신문",
+        "time": "2026-11-25T08:00:00.000Z",
         "isToday": false
       }
     ]
