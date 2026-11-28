@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:27:18.602Z",
+  "generatedAt": "2026-11-28T21:57:21.096Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15864,15 +15864,15 @@
       ]
     },
     "todayDate": "2026-11-29",
-    "lastFetchedAt": "2026-11-28T21:27:01.559Z",
+    "lastFetchedAt": "2026-11-28T21:57:05.900Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 23,
+      "realtime": 29,
       "recent24h": 1027,
-      "frequent": 13,
-      "new": 5,
-      "fetchedAt": "2026-11-28T21:27:11.439Z"
+      "frequent": 17,
+      "new": 6,
+      "fetchedAt": "2026-11-28T21:57:14.903Z"
     },
     "prevDate": "2026-11-28",
     "rows": [
@@ -17980,10 +17980,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 87건으로, 최근 12주 동안 65건에서 **87건까지 꾸준히 늘어난 흐름**입니다. 30일 전보다 7건 많지만 11월 25일 91건을 정점으로 최근 7일간 2건 줄어, 쌓이던 매도 물량이 다소 주춤한 것으로 보입니다. 25평은 **6건 안팎에서 횡보**하며 큰 변화가 없습니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,300만 원보다 **약 2억 6천만 원 높은 가격대**를 유지하고 있습니다. 최근 거래는 8억 5,000만~9억 7,000만 원으로 층에 따라 차이가 크고, 평균호가 9억 9,600만 원은 최근 실거래 평균보다 높게 형성되어 있습니다. 25평은 11월에 2건이 평균 7억 5,000만 원에 거래되어 **1년 전 무렵(5억 3,500만 원)보다 크게 오른 수준**이지만, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 65건에서 87건으로 늘었고, **30일 전보다 7건 많은 87건**으로 매도 물량이 쌓이는 흐름으로 보입니다. 다만 11월 25일 91건으로 고점을 찍은 뒤 7일 전보다 2건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 **6건 안팎에서 횡보**하며 큰 변화가 없습니다.",
+      "real": "33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 수준이며, **1년 전 무렵 평균 6억 4,300만 원보다 크게 오른** 상태입니다. 최근 거래는 8억 5,000만~9억 7,000만 원으로 층별 편차가 있고, 평균 호가 9억 9,600만 원은 실거래보다 높게 형성돼 있습니다. 25평은 최근 30일 2건 평균 **7억 5,000만 원으로 1년 전 5억 3,500만 원보다 높지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-28T21:27:17.757Z"
+      "generatedAt": "2026-11-28T21:57:20.380Z"
     },
     "history": [
       {
@@ -21445,7 +21445,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-28T21:27:18.601Z",
+    "fetchedAt": "2026-11-28T21:57:21.094Z",
     "today": "2026-11-29",
     "items": [
       {
@@ -21521,7 +21521,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-28T21:27:18.507Z",
+    "fetchedAt": "2026-11-28T21:57:21.095Z",
     "today": "2026-11-29",
     "items": [
       {
@@ -21561,7 +21561,7 @@
       },
       {
         "title": "화성 동탄서 승용차 인도 돌진 사고...보행자 등 3명 부상",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MnRWLWdQcUt2M1dKT0xrVXYtQXdrRGR5ZUlBLWJpSUdxR3huanBOYW02Ry05WjVzYnZkU2E1MXFobnp2dmo5NXhUMmlaTEZtaGNfVlhueUpYUFVJYjFGTG1lbGZRSTlULV9hanNB0gFzQVVfeXFMUG9teUtOMEJaM0dybnZyRE4yOS1lLTJZRjFnS3NjcUhsYmVZX1h6NHlhb25kWTB4Z0xkcndjZklVU0ZMT0tDV1ZvYkVMNWs2dHBzdU9xOXZZamdncUJfQnd3alU4NEJoMW1IUEg2X0hmTklWUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbXlLTjBCWjNHcm52ckROMjktZS0yWUYxZ0tzY3FIbGJlWV9YejR5YW9uZFkweGdMZHJ3Y2ZJVVNGTE9LQ1dWb2JFTDVrNnRwc3VPcTl2WWpnZ3FCX0J3d2pVODRCaDFtSFBINl9IZk5JVlHSAXNBVV95cUxQb215S04wQlozR3JudnJETjI5LWUtMllGMWdLc2NxSGxiZVlfWHo0eWFvbmRZMHhnTGRyd2NmSVVTRkxPS0NXVm9iRUw1azZ0cHN1T3E5dllqZ2dxQl9Cd3dqVTg0QmgxbUhQSDZfSGZOSVZR?oc=5",
         "source": "한국일보",
         "time": "2026-11-27T14:59:00.000Z",
         "isToday": false
