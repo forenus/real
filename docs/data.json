@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:27:24.271Z",
+  "generatedAt": "2026-11-30T08:57:29.504Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15856,15 +15856,15 @@
       ]
     },
     "todayDate": "2026-11-30",
-    "lastFetchedAt": "2026-11-30T08:27:06.251Z",
+    "lastFetchedAt": "2026-11-30T08:57:06.688Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 284,
-      "recent24h": 687,
-      "frequent": 215,
-      "new": 24,
-      "fetchedAt": "2026-11-30T08:27:18.660Z"
+      "realtime": 312,
+      "recent24h": 716,
+      "frequent": 227,
+      "new": 31,
+      "fetchedAt": "2026-11-30T08:57:22.728Z"
     },
     "prevDate": "2026-11-29",
     "rows": [
@@ -17985,10 +17985,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 **꾸준히 늘어 30일 전보다 11건 많은** 상태로, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 4~7건 사이에서 오르내리다 오늘 **30일 중 최고인 7건**을 기록했지만, 물량 자체가 적어 큰 변화로 보기는 어렵습니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 직전 30일(9억 1,300만 원)과 비슷한 수준이며, **1년 전 무렵 평균 6억 4,400만 원보다 크게 높은** 가격대를 유지하고 있습니다. 25평은 최근 30일 2건, 평균 7억 5,000만 원으로 **1년 전 무렵 5억 3,500만 원보다 높아졌지만**, 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가(9억 9,700만 원)는 최근 10일 실거래 평균(9억 2,200만 원)보다 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 꾸준히 늘었고, 30일 전보다 11건 많은 **90건으로 증가 흐름**을 이어가고 있습니다. 25평도 30일 최저 4건(11월 1일)에서 오늘 7건으로 30일 최고치를 기록해, 두 평형 모두 **매도 물량이 쌓이는 모습**으로 보입니다.",
+      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 1년 전 무렵 평균 6억 4,400만 원보다는 크게 높은 수준입니다. 25평은 최근 30일 2건, 평균 7억 5,000만 원으로 **1년 전 무렵(5억 3,500만 원)보다 높아졌지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다. 33평 평균호가 9억 9,700만 원은 최근 10일 실거래 평균 9억 2,200만 원보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-30T08:27:24.067Z"
+      "generatedAt": "2026-11-30T08:57:28.193Z"
     },
     "history": [
       {
@@ -18867,6 +18867,21 @@
       "pyeong": 33,
       "added": [
         {
+          "no": "2665029379",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "12/25",
+          "dir": "남서향",
+          "confirm": "20261130",
+          "desc": "집주인 거주중, 빠른 입주 협의 가능, 후문인접동, 조용하고 산뷰로 쾌적",
+          "bldg": "471동",
+          "realtor": "동탄역이지드림부동산공인중개사사무소",
+          "firstSeen": "2026-11-30",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
           "no": "2664809088",
           "pyeong": 33,
           "excl": 84,
@@ -18912,7 +18927,23 @@
           "beforeStart": false
         }
       ],
-      "sold": [],
+      "sold": [
+        {
+          "no": "2663577700",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "중/25",
+          "dir": "남동향",
+          "confirm": "20261123",
+          "desc": "탁트인무봉산뷰가 환상입니다 하시입주 잔금전 인테리어가능 전자계약가능",
+          "bldg": "471동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-08-22",
+          "days": 99,
+          "beforeStart": false
+        }
+      ],
       "relisted": [
         {
           "before": {
@@ -18995,16 +19026,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2664943605",
+            "no": "2664892128",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 5,000",
             "floor": "중/25",
-            "dir": "남서향",
+            "dir": "남동향",
             "confirm": "20261130",
-            "desc": "주인거주,날짜조율가능,학교가까운동,새소리들리는숲세권힐링단지",
+            "desc": "전자계약가능 84A 공실 남동향 산조망최고 , 잔금 전 인테리어가능",
             "bldg": "471동",
-            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "realtor": "포레탑공인중개사사무소",
             "firstSeen": "2026-10-28",
             "days": 33,
             "beforeStart": false
@@ -19199,38 +19230,6 @@
             "realtor": "동탄부자공인중개사사무소",
             "firstSeen": "2026-09-10",
             "days": 81,
-            "beforeStart": false
-          }
-        },
-        {
-          "before": {
-            "no": "2663577700",
-            "pyeong": 33,
-            "excl": 84,
-            "price": "9억 5,000",
-            "floor": "중/25",
-            "dir": "남동향",
-            "confirm": "20261123",
-            "desc": "탁트인무봉산뷰가 환상입니다 하시입주 잔금전 인테리어가능 전자계약가능",
-            "bldg": "471동",
-            "realtor": "포레너스유성공인중개사사무소",
-            "firstSeen": "2026-08-22",
-            "days": 99,
-            "beforeStart": false
-          },
-          "after": {
-            "no": "2664892128",
-            "pyeong": 33,
-            "excl": 84,
-            "price": "9억 5,000",
-            "floor": "중/25",
-            "dir": "남동향",
-            "confirm": "20261130",
-            "desc": "전자계약가능 84A 공실 남동향 산조망최고 , 잔금 전 인테리어가능",
-            "bldg": "471동",
-            "realtor": "포레탑공인중개사사무소",
-            "firstSeen": "2026-08-22",
-            "days": 100,
             "beforeStart": false
           }
         },
@@ -19524,6 +19523,21 @@
         }
       ],
       "current": [
+        {
+          "no": "2665029379",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "12/25",
+          "dir": "남서향",
+          "confirm": "20261130",
+          "desc": "집주인 거주중, 빠른 입주 협의 가능, 후문인접동, 조용하고 산뷰로 쾌적",
+          "bldg": "471동",
+          "realtor": "동탄역이지드림부동산공인중개사사무소",
+          "firstSeen": "2026-11-30",
+          "days": 0,
+          "beforeStart": false
+        },
         {
           "no": "2664763366",
           "pyeong": 33,
@@ -19960,16 +19974,16 @@
           "beforeStart": false
         },
         {
-          "no": "2664943605",
+          "no": "2664892128",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
-          "dir": "남서향",
+          "dir": "남동향",
           "confirm": "20261130",
-          "desc": "주인거주,날짜조율가능,학교가까운동,새소리들리는숲세권힐링단지",
+          "desc": "전자계약가능 84A 공실 남동향 산조망최고 , 잔금 전 인테리어가능",
           "bldg": "471동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-10-28",
           "days": 33,
           "beforeStart": false
@@ -20422,21 +20436,6 @@
           "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-08-29",
           "days": 93,
-          "beforeStart": false
-        },
-        {
-          "no": "2664892128",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "중/25",
-          "dir": "남동향",
-          "confirm": "20261130",
-          "desc": "전자계약가능 84A 공실 남동향 산조망최고 , 잔금 전 인테리어가능",
-          "bldg": "471동",
-          "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-08-22",
-          "days": 100,
           "beforeStart": false
         },
         {
@@ -22185,9 +22184,23 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T07:58:05.425Z",
+    "fetchedAt": "2026-11-30T08:57:29.503Z",
     "today": "2026-11-30",
     "items": [
+      {
+        "title": "[신도시 광역철도, 어긋난 궤도] 건설비도 운영적자도 지자체 몫으로…동탄트램의 구조적 재정 부담",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscFhFYnFpNE1LSGNTbXoyWmZmV3hucDJ1Q2VxVE5JUzRJSXIxVXZiQUk3SDRpdnlOVHRLSkZNbG5CZ3pvcXpseGxidXE5MVVTUm16ekZQM2tTWld3aGJBdDZn?oc=5",
+        "source": "경기신문",
+        "time": "2026-11-30T08:40:19.000Z",
+        "isToday": true
+      },
+      {
+        "title": "[신도시 광역철도, 어긋난 궤도] ① 10년 넘게 표류한 동탄트램…불어난 청구서는 지자체 몫",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SWGNuR2Q1SjNaRjJZaEo0OFYzWWdPQ3UtMFFtNkhYeTJjSnVTM3Y3QmF2X0p6NWpNLXB4aVFqTDUzRTEtb1ZsSUpMelZQNjd2SmNfXzNZb2JUQURHNHlHcnh3?oc=5",
+        "source": "경기신문",
+        "time": "2026-11-30T08:27:30.000Z",
+        "isToday": true
+      },
       {
         "title": "17년만에…동탄트램 '착수'",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
@@ -22238,30 +22251,16 @@
         "isToday": false
       },
       {
-        "title": "동탄 트램, 첫 삽 떴다… 화성시, 우선시공분 본격 착수",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Od3ZoTzAzeGdYSWlwT1JFQ2dZS1BRQzhtbFY3dlE4bVJjdTNFYkplVVVwMUhVbVl5SU1DeHlHaWV4MUQ1QW9CclB2VFU5NWxhdXVRd2dWUlZ4UlBVVEJrYjNB?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "[사설] 동탄트램, 17년 기다림 끝에 첫발",
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1OU0Z0WVhtWEpFMldWSm90eGRPTzJSUUNwUlVMRFpldGNFV29oSDhJakxiM21lYTROQkNDbW5zeGhnRjQ?oc=5",
         "source": "수원화성신문",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "17년 기다린 동탄 트램 첫삽..내년 8월 본공사 돌입",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUk1TllCMTV2WkJzSGhRbFNBLUNOSHBYX3kyeHcyZU9fZl93RGpBLTlmQ0FwYUJqaXc3cDB4a1ZHZ2NoYTBiNklaQy1SdzZnUXZJWnExR3k0blBHMTJmakNjNFA5UndKbHNDcWxzc2NjNjNjMkdqVFpabFZtNFBaVA?oc=5",
-        "source": "이데일리",
         "time": "2026-11-03T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T07:58:05.247Z",
+    "fetchedAt": "2026-11-30T08:57:29.423Z",
     "today": "2026-11-30",
     "items": [
       {
