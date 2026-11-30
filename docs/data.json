@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T18:27:24.483Z",
-  "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
+  "generatedAt": "2026-11-30T18:46:32.866Z",
+  "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15860,11 +15860,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 39,
-      "recent24h": 788,
-      "frequent": 14,
-      "new": 12,
-      "fetchedAt": "2026-11-30T18:27:17.847Z"
+      "realtime": 37,
+      "recent24h": 786,
+      "frequent": 13,
+      "new": 11,
+      "fetchedAt": "2026-11-30T18:36:00.081Z"
     },
     "prevDate": "2026-11-30",
     "rows": [
@@ -21591,7 +21591,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T18:27:24.475Z",
+    "fetchedAt": "2026-11-30T18:46:32.858Z",
     "today": "2026-12-01",
     "items": [
       {
@@ -21644,6 +21644,13 @@
         "isToday": false
       },
       {
+        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
+        "source": "충청뉴스큐",
+        "time": "2026-11-19T08:00:00.000Z",
+        "isToday": false
+      },
+      {
         "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터 중단·동탄트램 지연 문제 지적",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SVXIyUlY4VGJnRXRLUXZXYWRkSks1dUtyTFQ2V2ZCbE1GUW5kYkNTZ0FPQ2dVZERPbnR1Smpfa25rcm9IcDROZnhGWkFWY20tS1BBRTlneUNMT05YbXp5Rmw1LWx1SjFneF96eEFDQ18zQQ?oc=5",
         "source": "웹이코노미",
@@ -21656,18 +21663,11 @@
         "source": "매일경제",
         "time": "2026-11-10T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "화성 동탄 트램 17년 만에 첫 삽…2031년 개통 목표",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNGtRVGpRWmx4NGNNUkQtTkJRNERuaXpEd1lqYW1iZC1jTFBGUHNtTDM2bDl1MXUtU195eUt1MTRpYUNJb0laMmkzWVJNUm0wMTIwS1l5VTNEN0VENGhma1JKTEdwVjQ3VDA1aXF3?oc=5",
-        "source": "OBS경인TV",
-        "time": "2026-11-07T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T18:27:24.482Z",
+    "fetchedAt": "2026-11-30T18:46:32.721Z",
     "today": "2026-12-01",
     "items": [
       {
