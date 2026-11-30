@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:57:48.656Z",
+  "generatedAt": "2026-11-30T06:28:44.305Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15856,15 +15856,15 @@
       ]
     },
     "todayDate": "2026-11-30",
-    "lastFetchedAt": "2026-11-30T05:57:19.279Z",
+    "lastFetchedAt": "2026-11-30T06:28:04.863Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 127,
-      "recent24h": 563,
-      "frequent": 92,
+      "realtime": 126,
+      "recent24h": 558,
+      "frequent": 90,
       "new": 17,
-      "fetchedAt": "2026-11-30T05:57:42.895Z"
+      "fetchedAt": "2026-11-30T06:27:00.531Z"
     },
     "prevDate": "2026-11-29",
     "rows": [
@@ -17985,10 +17985,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 꾸준히 늘었고, 30일 전보다 11건 많은 **90건으로 한 달 내 최고 수준**입니다. 25평도 30일 최저 4건에서 오늘 7건으로 늘어, 두 평형 모두 **매도 물량이 점차 쌓이는 흐름**으로 보입니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습입니다. 1년 전 무렵 평균 6억 4,400만 원과 비교하면 크게 오른 수준이며, 평균 호가 9억 9,700만 원은 최근 실거래보다 높게 형성되어 있습니다. 25평은 최근 2건 평균 **7억 5,000만 원으로 1년 전 5억 3,500만 원보다 높지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 꾸준히 늘었고, 30일 전보다 11건 많아 **33평 매도 물량이 쌓이는 흐름**으로 보입니다. 25평은 오늘 7건으로 30일 최고치이지만, 12주간 4~7건 사이에서 움직여 큰 변화 없이 횡보하는 모습입니다.",
+      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래되어 그전 30일(6건, 9억 1,300만 원)과 비슷했고, 1년 전 무렵 평균 6억 4,400만 원보다 **약 2억 6천만 원 높은 수준**을 유지하고 있습니다. 다만 33평 평균호가는 9억 9,700만 원으로 최근 실거래 평균 9억 2,200만 원보다 높습니다. 25평은 최근 30일 **2건, 평균 7억 5,000만 원**으로 상반기 5억 원대 후반보다 높아졌으나, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-30T05:57:48.292Z"
+      "generatedAt": "2026-11-30T06:28:42.955Z"
     },
     "history": [
       {
@@ -22153,7 +22153,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T05:27:51.730Z",
+    "fetchedAt": "2026-11-30T06:28:44.304Z",
     "today": "2026-11-30",
     "items": [
       {
@@ -22229,9 +22229,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T05:27:51.533Z",
+    "fetchedAt": "2026-11-30T06:28:43.937Z",
     "today": "2026-11-30",
     "items": [
+      {
+        "title": "화성 동탄구 신동·영천동에도 강남행 광역버스 달린다",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YYks5RXYxd1FDdFBldG9FOVZhek50emdaVkdFclB2X3BvNEFHb2EtU2JyZ2piY29DVlVGUHhxY21VMHhpR2JKYVBCXzNTXzg5ME1ZQ2g1c0lfdkEwUU9JNtIBeEFVX3lxTFBfbWhvYUFpMnhuYkpKTmVCbmJ4VlFIQ2FHTG55RG94a0JjYmRSNHE5cGFLc3lfRTk1ZS1EZWd6UzJrQUtORVNkWWNqN2NmM3cweFI1ZU5FT0hmejhhSEluV3FpYUc3dlB5Z2x3cE80ME5CXzVQbzhRZQ?oc=5",
+        "source": "뉴시스",
+        "time": "2026-11-30T06:05:36.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄~강남 광역버스 새 노선 확정",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wdXNfNUQxaVhnajJEVTZET0NTRE9paDR2SjUtYThGdGdSZzUydUhIRWFzQTVsZlJHZGpNMW5DSEw4Wjd4aHpHLWhtc3FJa1dyV3BaSVlzNjlETlVNZjRoUEJhcko?oc=5",
@@ -22293,13 +22300,6 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1MWRfMng5c3EteTZ6NG5TcE9DTU1zbldzYzVoZk05bmpQeWg4QTFBb29zREVWNDRWcjc0cmlNUzNlYlRrNHVab1AyQy00cmNycjJCZnpmNHdBVVk?oc=5",
         "source": "KBS 뉴스",
         "time": "2026-11-27T14:46:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄서 승용차 인도로 돌진…보행자 등 3명 부상",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qUHI5WUFlUkRtVVFvR2JWdDFqSHlXdk1nSGFCNm8wRzVBTE9pRzhaaWFEQnNkejZOUXJRaGZfSWcyR3ZhZDNDMFhYN2NPUDJicnJRMkduMnkzSlA4WHZjZzdaT2lnV0VTYXEzMmhOdmQ?oc=5",
-        "source": "인천일보",
-        "time": "2026-11-27T14:11:01.000Z",
         "isToday": false
       }
     ]
