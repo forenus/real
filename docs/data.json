@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:16:58.356Z",
+  "generatedAt": "2026-11-30T21:47:01.776Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-01",
-    "lastFetchedAt": "2026-11-30T21:16:45.649Z",
+    "lastFetchedAt": "2026-11-30T21:46:48.993Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 16,
-      "recent24h": 790,
-      "frequent": 10,
-      "new": 3,
-      "fetchedAt": "2026-11-30T21:16:51.452Z"
+      "realtime": 21,
+      "recent24h": 791,
+      "frequent": 14,
+      "new": 4,
+      "fetchedAt": "2026-11-30T21:46:54.751Z"
     },
     "prevDate": "2026-11-30",
     "rows": [
@@ -18030,10 +18030,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 90건으로 30일 전보다 11건 늘었고, 최근 12주 동안 **64건에서 90건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 3주는 89~90건 선에서 머물러 증가 속도는 다소 둔화됐습니다. 25평은 **7건으로 30일 전보다 3건 늘었지만** 12주간 4~7건 범위에서 오르내려 큰 변화는 없는 편입니다.",
-      "real": "33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 수준이지만, 1년 전 무렵 평균 6억 4,600만 원과 비교하면 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 상반기 5억 6천~6억 원대 거래보다 크게 올랐고, **11월 10일 7억 9,000만 원으로 역대 최고**를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 오늘 90건으로 30일 전보다 11건 늘었고, 최근 12주 흐름도 **64건에서 90건으로 꾸준히 증가**해 매도 물량이 쌓이는 모습으로 보입니다. 25평은 7건으로 30일 전보다 3건 늘어 **30일 최고치**에 해당하지만, 12주간 4~7건 사이에서 움직여 큰 변화는 아닌 것으로 보입니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 300만 원(5건)으로 그전 30일 9억 1,300만 원(6건)과 비슷해 **9억 원대 초반에서 횡보**하는 모습이며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높은 수준입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 무렵 5억 3,900만 원 대비 높아졌고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-30T21:16:57.013Z"
+      "generatedAt": "2026-11-30T21:47:00.640Z"
     },
     "history": [
       {
@@ -21623,7 +21623,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T21:16:58.355Z",
+    "fetchedAt": "2026-11-30T21:47:01.776Z",
     "today": "2026-12-01",
     "items": [
       {
@@ -21676,30 +21676,30 @@
         "isToday": false
       },
       {
-        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
-        "source": "충청뉴스큐",
-        "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터 중단·동탄트램 지연 문제 지적",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SVXIyUlY4VGJnRXRLUXZXYWRkSks1dUtyTFQ2V2ZCbE1GUW5kYkNTZ0FPQ2dVZERPbnR1Smpfa25rcm9IcDROZnhGWkFWY20tS1BBRTlneUNMT05YbXp5Rmw1LWx1SjFneF96eEFDQ18zQQ?oc=5",
-        "source": "웹이코노미",
-        "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "17년만에…동탄트램 '착수'",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
         "source": "매일경제",
         "time": "2026-11-10T08:00:00.000Z",
         "isToday": false
+      },
+      {
+        "title": "화성 동탄 트램 17년 만에 첫 삽…2031년 개통 목표",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNGtRVGpRWmx4NGNNUkQtTkJRNERuaXpEd1lqYW1iZC1jTFBGUHNtTDM2bDl1MXUtU195eUt1MTRpYUNJb0laMmkzWVJNUm0wMTIwS1l5VTNEN0VENGhma1JKTEdwVjQ3VDA1aXF3?oc=5",
+        "source": "OBS경인TV",
+        "time": "2026-11-07T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LTktFbDJWMklqcVRxT1pGNko2empCWmxCZk5hRWZWZC1oRk51QmwtUlRfYnJlb01qYy1sY3dWOXV0RVFlU3ZPUG50U2R0UQ?oc=5",
+        "source": "화성신문",
+        "time": "2026-11-06T08:00:00.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T21:16:57.778Z",
+    "fetchedAt": "2026-11-30T21:47:01.376Z",
     "today": "2026-12-01",
     "items": [
       {
