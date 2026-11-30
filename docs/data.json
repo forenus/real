@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:57:27.903Z",
+  "generatedAt": "2026-11-30T05:27:51.731Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15856,15 +15856,15 @@
       ]
     },
     "todayDate": "2026-11-30",
-    "lastFetchedAt": "2026-11-30T04:57:06.420Z",
+    "lastFetchedAt": "2026-11-30T05:27:37.950Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 139,
-      "recent24h": 565,
-      "frequent": 103,
-      "new": 17,
-      "fetchedAt": "2026-11-30T04:54:05.025Z"
+      "realtime": 128,
+      "recent24h": 557,
+      "frequent": 94,
+      "new": 16,
+      "fetchedAt": "2026-11-30T05:27:44.083Z"
     },
     "prevDate": "2026-11-29",
     "rows": [
@@ -17985,10 +17985,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 64건에서 **90건으로 꾸준히 늘었고**, 30일 전보다 11건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 7건으로 30일 최저 4건(11월 1일)에서 소폭 늘었지만, 12주간 **4~7건 사이에서 횡보**하고 있습니다.",
-      "real": "33평은 최근 30일 5건, **평균 9억 300만 원**으로 그전 30일(9억 1,300만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,400만 원보다 크게 높습니다. 10월 28일 10억 원 최고가 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있고, 평균 호가 9억 9,700만 원은 최근 10일 실거래 평균 9억 2,200만 원보다 높게 형성되어 있습니다. 25평은 최근 30일 2건, **평균 7억 5,000만 원**으로 1년 전 무렵(5억 3,500만 원)보다 높지만, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 꾸준히 늘었고, 30일 전보다 11건 많은 **90건으로 한 달 최고 수준**에 있어 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 4~7건 사이에서 오르내리다 오늘 7건으로 30일 최고치를 기록했지만, 물량 자체가 적어 **소폭 증가 속 횡보**에 가깝습니다.",
+      "real": "33평 최근 30일 실거래는 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 1년 전 무렵 평균 6억 4,400만 원과 비교하면 높은 수준입니다. 다만 평균호가 9억 9,700만 원이 최근 10일 실거래 평균 9억 2,200만 원보다 높아 호가와 실거래 사이에 차이가 있습니다. 25평은 최근 30일 2건, 평균 7억 5,000만 원으로 **1년 전 무렵 5억 3,500만 원보다 높지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-30T04:57:27.449Z"
+      "generatedAt": "2026-11-30T05:27:50.203Z"
     },
     "history": [
       {
@@ -22121,9 +22121,51 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T04:27:44.011Z",
+    "fetchedAt": "2026-11-30T05:27:51.730Z",
     "today": "2026-11-30",
     "items": [
+      {
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연...“경기도 약속 이행 책임져야”",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaTGFSSlJiakZRVDAtX3ZYZ3BfN0x1SVA1eTl5aHZ2c3VDeWN3bVdFZ05hSUVxQVlER2hVN3BCYVpPcTRabnJiTGpWX3h0NUcyUHROUG1IblJzQU56QUJVMXpzQdIBZ0FVX3lxTE9BNFpmSjFpdkRtX3pRZEpWcHZ3Y3pyeU5rai1DbHhMdFBMUDNKeGxLQjRqS1cwb0xPc1l3aENBZHlIVTV0UEV0U3ZOcGlveVV0bnU1U0xtMUMyZ3NkYTJRVVlRd29PSmM?oc=5",
+        "source": "HKBC환경방송",
+        "time": "2026-11-27T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "신미숙 경기도의회 부위원장, 외국인노동자 지원 중단·동탄트램 지연 책임 촉구",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WSFhtQjUzS1cxV1ZVdjU1VFhZN2JoRWpGNmdYR0hDZ1EyYVBXOHM4Skh5WWhJbHU4dWFDMjlTTVA0SGdoV1ZqM0J4ZW8zQVVrZThvWTVHdm1EclNsUUFBNzFuUFBXUkNzc3ExNzl3?oc=5",
+        "source": "전국매일신문",
+        "time": "2026-11-20T04:04:59.000Z",
+        "isToday": false
+      },
+      {
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원사업 중단·동탄트램 지연 책임 추궁",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjNSZWV0eFJQc2tiRXRSc2pHbkdRZmRhMzM1VjdGOV95OU9SbjNLQW9hczlJampmX1F0VTV1NkVuX1VvYmc0cGlCNmg0RzF4Y2NqQkV0OExsRDdLR01jQ1g1WkVKT1VR?oc=5",
+        "source": "경인매일",
+        "time": "2026-11-20T01:29:28.000Z",
+        "isToday": false
+      },
+      {
+        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연 비판",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2NU05NDY2R0Z3dFRCdDh2cjFRZVBxZXFBYU1sS0stVF95cFVLMU5qN0tnc2VIaWxaQnZpVktRbnNRNndjTmIybGtyM1VveG5vcVdkeS1mSzRieURKTExMVXd6akU5bzE3MllOMw?oc=5",
+        "source": "한국사회복지저널",
+        "time": "2026-11-19T10:52:57.000Z",
+        "isToday": false
+      },
+      {
+        "title": "신미숙 경기도의원, 외국인노동자 지원센터 중단과 동탄트램 지연 지적",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYXRMWHV0TFV2NjJhWXM0aXN4M3VpN3dqb1cwdmxKZF94SC14YzZ0VGUySmdvb25wOE5yd1lSU005cXA0LWVFMHN0RldsZ29BWDRaTEs1ZjFqRDdCajFva01lRC0?oc=5",
+        "source": "매일일보",
+        "time": "2026-11-19T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터 중단·동탄트램 지연 문제 지적",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SVXIyUlY4VGJnRXRLUXZXYWRkSks1dUtyTFQ2V2ZCbE1GUW5kYkNTZ0FPQ2dVZERPbnR1Smpfa25rcm9IcDROZnhGWkFWY20tS1BBRTlneUNMT05YbXp5Rmw1LWx1SjFneF96eEFDQ18zQQ?oc=5",
+        "source": "웹이코노미",
+        "time": "2026-11-19T08:00:00.000Z",
+        "isToday": false
+      },
       {
         "title": "17년만에…동탄트램 '착수'",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
@@ -22132,74 +22174,39 @@
         "isToday": false
       },
       {
-        "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
-        "source": "뉴시스",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "화성 동탄 트램 17년 만에 첫 삽…2031년 개통 목표",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNGtRVGpRWmx4NGNNUkQtTkJRNERuaXpEd1lqYW1iZC1jTFBGUHNtTDM2bDl1MXUtU195eUt1MTRpYUNJb0laMmkzWVJNUm0wMTIwS1l5VTNEN0VENGhma1JKTEdwVjQ3VDA1aXF3?oc=5",
+        "source": "OBS경인TV",
+        "time": "2026-11-07T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
-        "source": "철도경제신문",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LTktFbDJWMklqcVRxT1pGNko2empCWmxCZk5hRWZWZC1oRk51QmwtUlRfYnJlb01qYy1sY3dWOXV0RVFlU3ZPUG50U2R0UQ?oc=5",
+        "source": "화성신문",
+        "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "17년 기다린 ‘동탄 트램’, 31.5km 구간 첫 삽",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jRVZOTGtGeXk0UnRNOVFPV2dfVXJkcDRqMVVWUVY4NFc2ZFNsNld1SGlLZTNfSHhDS3o2bXNoMDlCMTJ2VTVDNjh5S2Zvc19INWFILW5CTHhGRVd1QVlvWGE5ZXhWRHgtLWxmSVc5NzVvSGlXY3fSAWZBVV95cUxQMHRtQi1JQk80YmlBYnJVSkVqbEJyRlZibHhsUVJUTDVUWDF4Z2RDT2ZDdllwbTAzaXNLWjBvNl9ITXc2OVV5RHhQeW5JanVCOThzN1Fvb1lNN004clBxM01MTTNPVEE?oc=5",
-        "source": "동아일보",
-        "time": "2026-11-04T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "경기도의회, 17년 기다린 동탄트램…남은 과제는 적기 개통",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vMFRoVkZUTFJFZVFtQV9zOXlnTDhGemdkYkVvQjE2TUFGLUoxSXZMNHRNeU1mVmRfUjR6eVppWVA4OTNDaGNoRV9SMzllRHFDdlBQaGFQRnZ4M2w4bGJ3cmtQNWs?oc=5",
-        "source": "서울경제TV",
-        "time": "2026-11-04T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "병점역~동탄역 잇는 화성 '동탄트램' 본격화…우선시공분 착수",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eFZTemFINERkR0dRVTFiV0l6cTNBUUhxQy1rS0xrQTVkelg3TFlvNG9YSXRNM0lvZ3JfTmVZc0pvMkg2TnQ0WFJwcDRmWkRKU3ZBWjJB?oc=5",
-        "source": "뉴스1",
-        "time": "2026-11-04T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시, 동탄트램 일부구간 공사 착수…2027년 본공사 착공",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kclZ5RU0wZktkRmF1RkgtdDRSWDY0cGRCbGptY3JCTGszRUFxTi1Jbzk1S0xhaTYxZDd1QkhaZ1UxblF4MnNua2hTZS1hOUpL?oc=5",
-        "source": "문화일보",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄 트램, 첫 삽 떴다… 화성시, 우선시공분 본격 착수",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Od3ZoTzAzeGdYSWlwT1JFQ2dZS1BRQzhtbFY3dlE4bVJjdTNFYkplVVVwMUhVbVl5SU1DeHlHaWV4MUQ1QW9CclB2VFU5NWxhdXVRd2dWUlZ4UlBVVEJrYjNB?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[사설] 동탄트램, 17년 기다림 끝에 첫발",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1OU0Z0WVhtWEpFMldWSm90eGRPTzJSUUNwUlVMRFpldGNFV29oSDhJakxiM21lYTROQkNDbW5zeGhnRjQ?oc=5",
-        "source": "수원화성신문",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "17년 기다린 동탄 트램 첫삽..내년 8월 본공사 돌입",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUk1TllCMTV2WkJzSGhRbFNBLUNOSHBYX3kyeHcyZU9fZl93RGpBLTlmQ0FwYUJqaXc3cDB4a1ZHZ2NoYTBiNklaQy1SdzZnUXZJWnExR3k0blBHMTJmakNjNFA5UndKbHNDcWxzc2NjNjNjMkdqVFpabFZtNFBaVA?oc=5",
-        "source": "이데일리",
-        "time": "2026-11-03T08:00:00.000Z",
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 환영…경기남부 교통망 연계 주문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VGo4dU9SWXdURmRuV0VEeW9ZYWEtd0RsQnBTcEJCY2lqNlpzcVRJWmFVbVBiUTFGUWlyOEU5OW5XdjA4VWhYdHE3dW1EZFZ0MVhiNF8xRjdVTXhzOEp3dndOdmVwNWtr?oc=5",
+        "source": "경인매일",
+        "time": "2026-11-05T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T04:27:44.028Z",
+    "fetchedAt": "2026-11-30T05:27:51.533Z",
     "today": "2026-11-30",
     "items": [
+      {
+        "title": "화성 동탄~강남 광역버스 새 노선 확정",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wdXNfNUQxaVhnajJEVTZET0NTRE9paDR2SjUtYThGdGdSZzUydUhIRWFzQTVsZlJHZGpNMW5DSEw4Wjd4aHpHLWhtc3FJa1dyV3BaSVlzNjlETlVNZjRoUEJhcko?oc=5",
+        "source": "서울경제TV",
+        "time": "2026-11-30T05:08:34.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄호수공원 신동~영천동~서울 강남행 광역버스 노선 신설 확정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZTjd5SzB0OEZqa2xJQ2tFM0tfekZxN1RGT1RHbExJejh6YklNTGtOcld5LXowczdqb3lkTmQxc0dIeFBIQ3dOX1REZi1ZbUZKaThtWlEzcHJmOTlmV1djZm5n?oc=5",
@@ -22244,7 +22251,7 @@
       },
       {
         "title": "화성 동탄서 승용차 인도 돌진 사고...보행자 등 3명 부상",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbXlLTjBCWjNHcm52ckROMjktZS0yWUYxZ0tzY3FIbGJlWV9YejR5YW9uZFkweGdMZHJ3Y2ZJVVNGTE9LQ1dWb2JFTDVrNnRwc3VPcTl2WWpnZ3FCX0J3d2pVODRCaDFtSFBINl9IZk5JVlHSAXNBVV95cUxQb215S04wQlozR3JudnJETjI5LWUtMllGMWdLc2NxSGxiZVlfWHo0eWFvbmRZMHhnTGRyd2NmSVVTRkxPS0NXVm9iRUw1azZ0cHN1T3E5dllqZ2dxQl9Cd3dqVTg0QmgxbUhQSDZfSGZOSVZR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MnRWLWdQcUt2M1dKT0xrVXYtQXdrRGR5ZUlBLWJpSUdxR3huanBOYW02Ry05WjVzYnZkU2E1MXFobnp2dmo5NXhUMmlaTEZtaGNfVlhueUpYUFVJYjFGTG1lbGZRSTlULV9hanNB0gFzQVVfeXFMUG9teUtOMEJaM0dybnZyRE4yOS1lLTJZRjFnS3NjcUhsYmVZX1h6NHlhb25kWTB4Z0xkcndjZklVU0ZMT0tDV1ZvYkVMNWs2dHBzdU9xOXZZamdncUJfQnd3alU4NEJoMW1IUEg2X0hmTklWUQ?oc=5",
         "source": "한국일보",
         "time": "2026-11-27T14:59:00.000Z",
         "isToday": false
@@ -22261,13 +22268,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qUHI5WUFlUkRtVVFvR2JWdDFqSHlXdk1nSGFCNm8wRzVBTE9pRzhaaWFEQnNkejZOUXJRaGZfSWcyR3ZhZDNDMFhYN2NPUDJicnJRMkduMnkzSlA4WHZjZzdaT2lnV0VTYXEzMmhOdmQ?oc=5",
         "source": "인천일보",
         "time": "2026-11-27T14:11:01.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄서 승용차가 오토바이 치고 인도 돌진…3명 부상",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PQi1qa2gzdnJSRnZWSzFwZHk1ZGt4bmlvUjE3T2habmJZN0xNY3owUlVPVnhQRHd4MU1uUl9GOXg4a0wxUnpKam9xcFRGRmp0Rkw0N2tjUk5fYXNmVW9ZT2pXVHBzLTYybUVr?oc=5",
-        "source": "m.news.sbs.co.kr",
-        "time": "2026-11-27T13:58:31.000Z",
         "isToday": false
       }
     ]
