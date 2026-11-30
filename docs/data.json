@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:27:34.036Z",
+  "generatedAt": "2026-11-30T07:58:05.425Z",
   "collectUrl": "https://applicants-front-streets-sought.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15856,15 +15856,15 @@
       ]
     },
     "todayDate": "2026-11-30",
-    "lastFetchedAt": "2026-11-30T07:27:16.963Z",
+    "lastFetchedAt": "2026-11-30T07:57:52.228Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 115,
-      "recent24h": 550,
-      "frequent": 78,
-      "new": 14,
-      "fetchedAt": "2026-11-30T07:27:27.000Z"
+      "realtime": 248,
+      "recent24h": 662,
+      "frequent": 189,
+      "new": 20,
+      "fetchedAt": "2026-11-30T07:57:58.683Z"
     },
     "prevDate": "2026-11-29",
     "rows": [
@@ -17985,10 +17985,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 64건에서 90건으로 꾸준히 늘었고, 30일 전보다 11건 많은 **90건으로 한 달 새 79건에서 계속 증가**하는 흐름입니다. 매도 물량이 점차 쌓이고 있는 신호로 보입니다. 25평은 30일 최저 4건에서 오늘 **7건으로 30일 최고치**를 기록했지만, 12주 동안 4~7건 사이에서 오르내린 수준입니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷한 수준을 유지했으며, **1년 전 무렵 평균 6억 4,400만 원보다 크게 높은 수준**입니다. 다만 평균 호가 9억 9,700만 원은 최근 10일 실거래 평균 9억 2,200만 원보다 높게 형성되어 있습니다. 25평은 최근 30일 거래가 2건으로, 11월 10일 **역대 최고 7억 9,000만 원**이 나와 평균 7억 5,000만 원을 기록했습니다. 다만 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 64건에서 꾸준히 늘어 오늘 **90건으로 30일 전보다 11건 증가**했으며, 30일 최저 79건(11-01) 이후 거의 쉬지 않고 쌓이고 있어 매도 물량이 누적되는 흐름으로 보입니다. 25평은 오늘 7건으로 30일 최고치이지만, 12주간 **4~7건 사이에서 횡보**하고 있어 큰 변화로 보기는 어렵습니다.",
+      "real": "33평은 최근 30일 5건 평균 9억 300만원으로, 그전 30일(6건, 9억 1,300만원)과 **비슷한 9억 원대를 유지**하고 있습니다. 1년 전 무렵 평균 6억 4,400만원보다는 크게 높은 수준이며, 10월 28일 역대 최고 10억 이후에도 8억 5,000~9억 7,000만원 사이에서 거래되고 있습니다. 25평은 최근 30일 2건 평균 7억 5,000만원으로 **1년 전 5억 3,500만원 대비 크게 오른 수준**이지만, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-11-30T07:27:32.965Z"
+      "generatedAt": "2026-11-30T07:58:04.425Z"
     },
     "history": [
       {
@@ -22153,7 +22153,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-11-30T07:27:33.967Z",
+    "fetchedAt": "2026-11-30T07:58:05.425Z",
     "today": "2026-11-30",
     "items": [
       {
@@ -22229,9 +22229,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-11-30T07:27:34.033Z",
+    "fetchedAt": "2026-11-30T07:58:05.247Z",
     "today": "2026-11-30",
     "items": [
+      {
+        "title": "화성 동탄~강남 광역버스 신설…영천동 교통난 해소되나",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWGNLdVRDX0FyWE5wZmw1TlZad3hwTzRaUDNibk9rUGZSWVJuQUlydzVJRm85Y2NQbV9nNUQzaXNWTmZxX1htMnYwLWUwZTJYMTNOTEVySk5kUk84NzVJOURLaFUtUWdFSGNMY0FR?oc=5",
+        "source": "아시아투데이",
+        "time": "2026-11-30T07:27:50.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄구 신동·영천동에도 강남행 광역버스 달린다",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YYks5RXYxd1FDdFBldG9FOVZhek50emdaVkdFclB2X3BvNEFHb2EtU2JyZ2piY29DVlVGUHhxY21VMHhpR2JKYVBCXzNTXzg5ME1ZQ2g1c0lfdkEwUU9JNtIBeEFVX3lxTFBfbWhvYUFpMnhuYkpKTmVCbmJ4VlFIQ2FHTG55RG94a0JjYmRSNHE5cGFLc3lfRTk1ZS1EZWd6UzJrQUtORVNkWWNqN2NmM3cweFI1ZU5FT0hmejhhSEluV3FpYUc3dlB5Z2x3cE80ME5CXzVQbzhRZQ?oc=5",
@@ -22293,13 +22300,6 @@
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MnRWLWdQcUt2M1dKT0xrVXYtQXdrRGR5ZUlBLWJpSUdxR3huanBOYW02Ry05WjVzYnZkU2E1MXFobnp2dmo5NXhUMmlaTEZtaGNfVlhueUpYUFVJYjFGTG1lbGZRSTlULV9hanNB0gFzQVVfeXFMUG9teUtOMEJaM0dybnZyRE4yOS1lLTJZRjFnS3NjcUhsYmVZX1h6NHlhb25kWTB4Z0xkcndjZklVU0ZMT0tDV1ZvYkVMNWs2dHBzdU9xOXZZamdncUJfQnd3alU4NEJoMW1IUEg2X0hmTklWUQ?oc=5",
         "source": "한국일보",
         "time": "2026-11-27T14:59:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄서 승용차가 이륜차 치고 인도 돌진…3명 다쳐",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1MWRfMng5c3EteTZ6NG5TcE9DTU1zbldzYzVoZk05bmpQeWg4QTFBb29zREVWNDRWcjc0cmlNUzNlYlRrNHVab1AyQy00cmNycjJCZnpmNHdBVVk?oc=5",
-        "source": "KBS 뉴스",
-        "time": "2026-11-27T14:46:00.000Z",
         "isToday": false
       }
     ]
