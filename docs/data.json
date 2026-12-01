@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:47:12.887Z",
+  "generatedAt": "2026-12-01T01:17:16.712Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-01",
-    "lastFetchedAt": "2026-12-01T00:46:56.946Z",
+    "lastFetchedAt": "2026-12-01T01:17:01.372Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 104,
-      "recent24h": 790,
-      "frequent": 72,
-      "new": 10,
-      "fetchedAt": "2026-12-01T00:47:05.969Z"
+      "realtime": 177,
+      "recent24h": 810,
+      "frequent": 115,
+      "new": 23,
+      "fetchedAt": "2026-12-01T01:17:09.401Z"
     },
     "prevDate": "2026-11-30",
     "rows": [
@@ -18030,10 +18030,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 **12주 전 64건에서 현재 90건으로 꾸준히 늘어** 30일 전보다 11건 많고, 11월 25일 91건으로 최고치를 기록한 뒤 90건 안팎에서 머물고 있습니다. 25평은 7건으로 30일 전보다 3건 늘었지만 물량 자체가 적어 큰 변화로 보기는 어렵습니다. 33평을 중심으로 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 5건, **평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 수준**이며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높습니다. 25평은 최근 30일 3건, **평균 7억 5,700만 원으로 1년 전 무렵 5억 3,900만 원 대비 높아졌고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있고, 두 평형 모두 평균 호가가 최근 실거래 평균보다 7천만 원 안팎 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 오늘 90건으로 30일 전보다 11건 늘었고, 최근 12주 동안 **64건에서 90건까지 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 3주는 89~90건 수준에서 움직여 증가세가 다소 주춤한 모습입니다. 25평은 7건으로 30일 전보다 3건 늘어 **30일 최고치**를 기록했지만, 12주간 4~7건 범위의 소폭 변동입니다.",
+      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 1년 전 무렵 평균 6억 4,600만 원과 비교하면 크게 오른 수준입니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원)보다 높아졌고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래가 적어 평균이 크게 흔들릴 수 있으며, 두 평형 모두 평균 호가가 최근 실거래보다 7천만 원가량 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-01T00:47:11.950Z"
+      "generatedAt": "2026-12-01T01:17:15.861Z"
     },
     "history": [
       {
@@ -18918,6 +18918,38 @@
       "relisted": [
         {
           "before": {
+            "no": "2664507117",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "중/25",
+            "dir": "남서향",
+            "confirm": "20261127",
+            "desc": "조용한동 사이드산조망,채광우수,학세권숲세권아파트",
+            "bldg": "471동",
+            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "firstSeen": "2026-11-27",
+            "days": 3,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665039352",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "중/25",
+            "dir": "남서향",
+            "confirm": "20261201",
+            "desc": "입주협의, 사이드 산뷰, 부출입구 인접동, 동간거리 넓고 일조권 좋아요",
+            "bldg": "471동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-11-27",
+            "days": 4,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2664448737",
             "pyeong": 33,
             "excl": 84,
@@ -19011,16 +19043,16 @@
           "beforeStart": false
         },
         {
-          "no": "2664507117",
+          "no": "2665039352",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 1,000",
           "floor": "중/25",
           "dir": "남서향",
-          "confirm": "20261127",
-          "desc": "조용한동 사이드산조망,채광우수,학세권숲세권아파트",
+          "confirm": "20261201",
+          "desc": "입주협의, 사이드 산뷰, 부출입구 인접동, 동간거리 넓고 일조권 좋아요",
           "bldg": "471동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-11-27",
           "days": 4,
           "beforeStart": false
@@ -21656,7 +21688,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-01T00:47:12.837Z",
+    "fetchedAt": "2026-12-01T01:17:16.685Z",
     "today": "2026-12-01",
     "items": [
       {
@@ -21681,16 +21713,16 @@
         "isToday": false
       },
       {
-        "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
-        "source": "뉴시스",
+        "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
+        "source": "철도경제신문",
         "time": "2026-11-04T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
-        "source": "철도경제신문",
+        "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
+        "source": "뉴시스",
         "time": "2026-11-04T08:00:00.000Z",
         "isToday": false
       },
@@ -21732,9 +21764,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-01T00:47:12.886Z",
+    "fetchedAt": "2026-12-01T01:17:16.710Z",
     "today": "2026-12-01",
     "items": [
+      {
+        "title": "내년 하반기 동탄·배곧신도시서 강남역행 광역버스 노선 신설",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTUFnbEFlZkR0bzlKeDgtSldEcUJHdWdMenZPSXpFb3MwS0czZ3UwQ1kwLVUyVGpSbkJDa013M2doaFF5QW5OQXBhNWdWVVdlSEZiZ0NPczZWTVHSAWBBVV95cUxNakJLM3dISWplamF1RmNzamwxdVh2RTlrbXR6RjVlbGN1eUJjcnFkcWxCMGRIaGRzS1p2SHZ4Rml3clhvU3R6OF9zTmxib3JDaFZaMFZObGxxZGhESFhJUXY?oc=5",
+        "source": "연합뉴스",
+        "time": "2026-12-01T00:43:16.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄2신도시~서울 강남역 광역버스 신설…출퇴근 교통난 해소 기대",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IcklBNjBGVjhZSk5jdFBiY3U5dl9MODZxSUtmc1RITkp6NUc0WlpOR0FZU0FOOVBCOUFXSnAzQm83ZUpqTzh1THVyS0pYeHJxOThkYnc1em9pdkEzNEdHeV94aw?oc=5",
@@ -21765,7 +21804,7 @@
       },
       {
         "title": "동탄2신도시서 강남역까지 하루 40회… 화성시, 광역버스 신설 확정",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdXoxYk5veWxHVVRvS0FxVi1OOXRPVWl1T2tLanRfQ3Qtc2ZMMktQOGs3WFRVaC1ubnhkc2wyMWN3Q3NCYjBCcnpmeFh2MnAwN3dyLVg4d29VZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IU3ZINkUxYlhTYklkUjE5VlFWcW5jeUEycjZEMkl1U2hkdWxXSVVSeExVUm15ek9wQ2xtMXdQTGE0Tk5oRlZFeU0tbjZUN0pVdmFlZXYzeXZEVndURmlZ?oc=5",
         "source": "데일리엔뉴스",
         "time": "2026-11-30T22:38:40.000Z",
         "isToday": true
@@ -21796,13 +21835,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wdXNfNUQxaVhnajJEVTZET0NTRE9paDR2SjUtYThGdGdSZzUydUhIRWFzQTVsZlJHZGpNMW5DSEw4Wjd4aHpHLWhtc3FJa1dyV3BaSVlzNjlETlVNZjRoUEJhcko?oc=5",
         "source": "서울경제TV",
         "time": "2026-11-30T05:08:34.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄호수공원 신동~영천동~서울 강남행 광역버스 노선 신설 확정",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZTjd5SzB0OEZqa2xJQ2tFM0tfekZxN1RGT1RHbExJejh6YklNTGtOcld5LXowczdqb3lkTmQxc0dIeFBIQ3dOX1REZi1ZbUZKaThtWlEzcHJmOTlmV1djZm5n?oc=5",
-        "source": "경기뉴스광장",
-        "time": "2026-11-30T03:07:10.000Z",
         "isToday": false
       }
     ]
