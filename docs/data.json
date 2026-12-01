@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:17:10.509Z",
+  "generatedAt": "2026-12-01T21:47:16.127Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-02",
-    "lastFetchedAt": "2026-12-01T21:16:56.788Z",
+    "lastFetchedAt": "2026-12-01T21:47:01.698Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 20,
-      "recent24h": 838,
-      "frequent": 9,
+      "realtime": 30,
+      "recent24h": 842,
+      "frequent": 14,
       "new": 7,
-      "fetchedAt": "2026-12-01T21:17:04.637Z"
+      "fetchedAt": "2026-12-01T21:47:09.739Z"
     },
     "prevDate": "2026-12-01",
     "rows": [
@@ -18043,10 +18043,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 90건으로 30일 전보다 10건 늘었고, 최근 12주 동안 **65건에서 90건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 1주는 91건에서 90건으로 소폭 줄어 증가세가 다소 주춤한 모습입니다. 25평은 **5~8건 사이에서 횡보**하며 오늘 7건으로 큰 변화가 없습니다.",
-      "real": "33평은 최근 30일 5건, **평균 9억 300만 원**으로 그전 30일(6건, 9억 1,300만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높습니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 무렵 5억 3,900만 원 대비 높은 수준**이고, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 **최근 12주 동안 65건에서 90건으로 꾸준히 늘어** 30일 전보다 10건 많아졌으며, 이달 25일 91건으로 고점을 찍은 뒤 90건에서 멈춰 있습니다. 매도 물량이 쌓이는 흐름으로 보이지만 최근 일주일은 증가세가 주춤한 모습입니다. 25평은 **4~8건 사이에서 횡보**하며 현재 7건으로, 30일 최고 수준입니다.",
+      "real": "33평은 **최근 30일 5건, 평균 9억 300만 원**으로 그전 30일(6건, 9억 1,300만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높습니다. 10월 28일 10억 원으로 최고가를 기록한 뒤 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원)보다 높아졌지만**, 거래가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-01T21:17:10.272Z"
+      "generatedAt": "2026-12-01T21:47:15.188Z"
     },
     "history": [
       {
@@ -21640,7 +21640,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-01T20:47:14.200Z",
+    "fetchedAt": "2026-12-01T21:47:16.085Z",
     "today": "2026-12-02",
     "items": [
       {
@@ -21716,12 +21716,12 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-01T20:47:14.206Z",
+    "fetchedAt": "2026-12-01T21:47:16.126Z",
     "today": "2026-12-02",
     "items": [
       {
         "title": "화성 동탄~서울 강남 광역버스 노선 생긴다",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTjQ0UkNpY0oyelE3NHpvWHM3X3o0SkMtYUl1UWtRaVZXLURJMXQySC1wMXpUSnNUOFBUY1RaT1piWVkwdThVY0R0N0pYWlJtbUxJY1dOVmhSalZwczJlYURVUktETG1xaUd5T21zSjl2QVZXdnfSAWZBVV95cUxOVWtMMFlLUlEwWU5yRDNITWJyZjdaNC04R1lDSFpuc21XbW9tV2I3WC01WE5vNW5McHFkdEoxbE96UVlpOVFVWTlqSkFhcjBBOTZwdWVaT2dsZVhRcGhsU01zWk1CNFE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Va0wwWUtSUTBZTnJEM0hNYnJmN1o0LThHWUNIWm5zbVdtb21XYjdYLTVYTm81bkxwcWR0SjFsT3pRWWk5UVVZOWpKQWFyMEE5NnB1ZVpPZ2xlWFFwaGxTTXNaTUI0UdIBZkFVX3lxTE5Va0wwWUtSUTBZTnJEM0hNYnJmN1o0LThHWUNIWm5zbVdtb21XYjdYLTVYTm81bkxwcWR0SjFsT3pRWWk5UVVZOWpKQWFyMEE5NnB1ZVpPZ2xlWFFwaGxTTXNaTUI0UQ?oc=5",
         "source": "동아일보",
         "time": "2026-12-01T19:30:00.000Z",
         "isToday": true
