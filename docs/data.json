@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:56:43.020Z",
+  "generatedAt": "2026-12-02T20:26:58.578Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-02T19:56:30.093Z",
+    "lastFetchedAt": "2026-12-02T20:26:39.358Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 13,
-      "recent24h": 596,
-      "frequent": 8,
-      "new": 3,
-      "fetchedAt": "2026-12-02T19:56:35.685Z"
+      "realtime": 16,
+      "recent24h": 598,
+      "frequent": 9,
+      "new": 4,
+      "fetchedAt": "2026-12-02T20:26:51.581Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 오늘 10건으로 30일 최고치이며, **7일 전보다 4건 늘어** 최근 12주 동안 4~8건대에 머물던 흐름에서 한 주 만에 크게 뛰었습니다. 33평은 88건으로 12주 전 66건에서 꾸준히 늘다가 **최근 4주간 88~89건에서 횡보**하고 있습니다. 25평은 매도 물량이 갑자기 쌓이는 모습이고, 33평은 증가세가 멈추고 정체된 것으로 보입니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 5,700만 원에 거래되었습니다. 11월 10일 7억 9,000만 원으로 역대 최고를 찍는 등 **1년 전 무렵 평균 5억 3,900만 원보다 2억 원 넘게 올랐지만**, 거래가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일 평균 9억 1,300만 원과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 7일 전보다 4건 늘며 **30일 최고치인 10건**을 기록했습니다. 12주간 4~8건 사이를 오가다 최근 한 주 사이 급증한 모습입니다. 33평은 12주 전 66건에서 **88건까지 꾸준히 늘었다가** 최근 3주간 88~89건에서 횡보하고 있어, 쌓이던 매도 물량이 정체 국면에 들어선 것으로 보입니다.",
+      "real": "25평은 최근 30일 3건, **평균 7억 5,700만 원**으로 1년 전 무렵(5억 3,900만 원)보다 크게 높고, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 **9억 원대 초반에서 횡보**하고 있으며, 거래가는 8억 5,000만~9억 7,000만 원으로 층에 따라 폭이 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-02T19:56:41.783Z"
+      "generatedAt": "2026-12-02T20:26:57.619Z"
     },
     "history": [
       {
@@ -21718,7 +21718,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-02T19:56:42.982Z",
+    "fetchedAt": "2026-12-02T20:26:58.463Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -21794,7 +21794,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-02T19:56:43.019Z",
+    "fetchedAt": "2026-12-02T20:26:58.577Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -21802,13 +21802,6 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTjQ0UkNpY0oyelE3NHpvWHM3X3o0SkMtYUl1UWtRaVZXLURJMXQySC1wMXpUSnNUOFBUY1RaT1piWVkwdThVY0R0N0pYWlJtbUxJY1dOVmhSalZwczJlYURVUktETG1xaUd5T21zSjl2QVZXdnfSAWZBVV95cUxOVWtMMFlLUlEwWU5yRDNITWJyZjdaNC04R1lDSFpuc21XbW9tV2I3WC01WE5vNW5McHFkdEoxbE96UVlpOVFVWTlqSkFhcjBBOTZwdWVaT2dsZVhRcGhsU01zWk1CNFE?oc=5",
         "source": "동아일보",
         "time": "2026-12-01T19:30:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
-        "source": "일간경인",
-        "time": "2026-12-01T09:17:00.000Z",
         "isToday": false
       },
       {
@@ -21865,6 +21858,13 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uZGJHUTdONGdIQXdVSW1feUZuMzJkYVhYc3RCNENUdlNuZXVuYkZfM0pQR2ZXVlNCVVlodlVRV2F6YWtkTjNQVGFjZ3NJSEVHVVVJcEhmZW43dTRXMnlqVWlwS05hVUMtUnpz?oc=5",
         "source": "프레시안",
         "time": "2026-12-01T02:02:17.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄~신동~영천~강남역 잇는 광역버스 노선 신설",
+        "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPUXQ2MzU2bDVqaTJIS28zd0VaQmpTN1FOM3BkWmJ5TlVBa3ZxRnVVOFRhSHZyWkllREV5QjkyR3V5UWxfaEQxWlRXMnI0bG9tVE9fQzZvNHBvR2RLdzdKeTNCNXR3bjhFZjJ6T0tCSE1tRGE0TEZIall0RFVIYTIxNG5GaVByZWp5aGlzdWFEZ2VUS0o2cC1mc3drX0c0OV94MFl5UVdiSHpwNjRNUFB2U1FnQTN0RUxOSXNHSEp6eWJYSmRQOW9LVk5QQ1NoZzEwN19zUjNUeGdjNlVTejJtbWJLSEhSeE92RDN5dnlWTTIwbDBrYS12ME9SZzdsbjlRQlo4Vk83cndZUzdvWlYtYXM5b01nd1BULW1TX2JmZlNzYW00WFFNZEk5V1Rfdw?oc=5",
+        "source": "데일리안",
+        "time": "2026-12-01T01:47:00.000Z",
         "isToday": false
       }
     ]
