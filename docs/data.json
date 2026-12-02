@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:47:14.482Z",
+  "generatedAt": "2026-12-02T06:17:29.087Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15254,7 +15254,7 @@
         },
         {
           "name": "473동",
-          "count": 8,
+          "count": 7,
           "real": {
             "count": 19,
             "manual": 2,
@@ -15286,9 +15286,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 8,
-              "price": 101500,
-              "priceText": "10억 1,500"
+              "count": 7,
+              "price": 102857,
+              "priceText": "10억 2,900"
             }
           ]
         },
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-02",
-    "lastFetchedAt": "2026-12-02T05:47:02.907Z",
+    "lastFetchedAt": "2026-12-02T06:17:13.448Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 128,
-      "recent24h": 660,
-      "frequent": 71,
-      "new": 26,
-      "fetchedAt": "2026-12-02T05:47:07.750Z"
+      "realtime": 125,
+      "recent24h": 643,
+      "frequent": 72,
+      "new": 27,
+      "fetchedAt": "2026-12-02T06:17:21.534Z"
     },
     "prevDate": "2026-12-01",
     "rows": [
@@ -15919,8 +15919,8 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 90,
-        "today": 90,
-        "diff": 0,
+        "today": 89,
+        "diff": -1,
         "avgPrice": "9억 9,700",
         "realPrice": "9억 5,800",
         "realCount": 2,
@@ -16445,7 +16445,7 @@
             87,
             90,
             90,
-            90
+            89
           ]
         }
       ],
@@ -16611,7 +16611,7 @@
         93,
         97,
         97,
-        100
+        99
       ]
     },
     "realChart": {
@@ -18043,10 +18043,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 65건에서 90건으로 꾸준히 늘어 **30일 전보다 10건 많은 90건**으로, 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 1주는 91건에서 90건으로 소폭 줄며 증가세가 주춤한 모습입니다. 25평은 5~8건 사이에서 횡보하다가 **오늘 10건으로 하루 새 3건 늘어** 30일 최고치를 기록했습니다.",
-      "real": "25평은 최근 30일 3건이 **평균 7억 5,700으로 1년 전 무렵(5억 3,900)보다 크게 높아졌고**, 11월 10일 7억 9,000으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건 **평균 9억 300으로 그전 30일(9억 1,300)과 비슷한 횡보 흐름**이며, 10월 28일 10억 최고가 이후 8억 5,000~9억 7,000 사이에서 거래되고 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 30일 최저였던 5건(11월 9일)에서 두 배가 됐고, 최근 12주 동안 4~8건 사이를 오가다 **이번 주 10건으로 급증**했습니다. 33평은 12주 전 65건에서 **89건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 다만 33평은 최근 일주일간 91건에서 89건으로 소폭 줄어 증가세가 잠시 멈춘 모습입니다.",
+      "real": "25평은 최근 30일 3건이 평균 7억 5,700만원에 거래돼 1년 전 무렵 5억 3,900만원보다 **약 2억원 높은 수준**이며, 11월 10일 7억 9,000만원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 300만원으로 그전 30일(9억 1,300만원)과 비슷해 **9억원대 초반에서 횡보**하는 모습이고, 10월 28일 10억원 최고가 이후 8억 5,000만~9억 7,000만원 사이에서 거래됐습니다. 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-02T05:47:13.347Z"
+      "generatedAt": "2026-12-02T06:17:27.691Z"
     },
     "history": [
       {
@@ -18695,7 +18695,7 @@
       },
       {
         "date": "2026-12-02",
-        "total": 100
+        "total": 99
       }
     ]
   },
@@ -18804,16 +18804,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2665471631",
+            "no": "2665483753",
             "pyeong": 25,
             "excl": 60,
             "price": "8억 1,000",
             "floor": "5/15",
             "dir": "남서향",
             "confirm": "20261202",
-            "desc": "전자계약가능  귀한소형평수 전세승계조건",
+            "desc": "주출입구 인접동, 생활편리한 로얄동, 동간거리 넓고 일조권 굿, 전세안고",
             "bldg": "478동",
-            "realtor": "포레탑공인중개사사무소",
+            "realtor": "예스포레너스공인중개사사무소",
             "firstSeen": "2026-09-16",
             "days": 77,
             "beforeStart": false
@@ -18942,16 +18942,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665471631",
+          "no": "2665483753",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 1,000",
           "floor": "5/15",
           "dir": "남서향",
           "confirm": "20261202",
-          "desc": "전자계약가능  귀한소형평수 전세승계조건",
+          "desc": "주출입구 인접동, 생활편리한 로얄동, 동간거리 넓고 일조권 굿, 전세안고",
           "bldg": "478동",
-          "realtor": "포레탑공인중개사사무소",
+          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-09-16",
           "days": 77,
           "beforeStart": false
@@ -19087,7 +19087,23 @@
       "prevDate": "2026-12-01",
       "pyeong": 33,
       "added": [],
-      "sold": [],
+      "sold": [
+        {
+          "no": "2659522950",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 2,000",
+          "floor": "저/25",
+          "dir": "남서향",
+          "confirm": "20261103",
+          "desc": "늦은잔금가능.동간거리넓고 집상태아주좋음,학세권숲세권",
+          "bldg": "473동",
+          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "firstSeen": "2026-08-09",
+          "days": 114,
+          "beforeStart": false
+        }
+      ],
       "relisted": [
         {
           "before": {
@@ -20576,21 +20592,6 @@
           "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-08-12",
           "days": 112,
-          "beforeStart": false
-        },
-        {
-          "no": "2659522950",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 2,000",
-          "floor": "저/25",
-          "dir": "남서향",
-          "confirm": "20261103",
-          "desc": "늦은잔금가능.동간거리넓고 집상태아주좋음,학세권숲세권",
-          "bldg": "473동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
-          "firstSeen": "2026-08-09",
-          "days": 115,
           "beforeStart": false
         },
         {
@@ -22309,7 +22310,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-02T05:47:14.304Z",
+    "fetchedAt": "2026-12-02T06:17:28.767Z",
     "today": "2026-12-02",
     "items": [
       {
@@ -22362,6 +22363,13 @@
         "isToday": false
       },
       {
+        "title": "병점역~동탄역 잇는 화성 '동탄트램' 본격화…우선시공분 착수",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eFZTemFINERkR0dRVTFiV0l6cTNBUUhxQy1rS0xrQTVkelg3TFlvNG9YSXRNM0lvZ3JfTmVZc0pvMkg2TnQ0WFJwcDRmWkRKU3ZBWjJB?oc=5",
+        "source": "뉴스1",
+        "time": "2026-11-04T08:00:00.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성시, 동탄트램 일부구간 공사 착수…2027년 본공사 착공",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kclZ5RU0wZktkRmF1RkgtdDRSWDY0cGRCbGptY3JCTGszRUFxTi1Jbzk1S0xhaTYxZDd1QkhaZ1UxblF4MnNua2hTZS1hOUpL?oc=5",
         "source": "문화일보",
@@ -22374,18 +22382,11 @@
         "source": "이데일리",
         "time": "2026-11-03T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "화성시, 동탄트램 실시설계·준비공사 착수…17년 만에 본궤도",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1a2FQamI5cGNiQ0F5WGdiVFJYeldVbUIxcHVCT0ZYUE5DbVlxZFZCYWtFQjZJTDU4WlFrTFVFaWpoQlhFZzhjRk1oQlNIYTBjYTZiZ0ItQnRPNnfSAWBBVV95cUxOd0J0M181WC1SbW5GV09iQTRwX3BncGNZeVJyOEJXODlkM3Brd0lqSnBxWGg5RFlScWFFQy1oeXJXTFdFdzA3TXpiUm5RaVVSajRIUHl5OGNPYkdOR2pkeWg?oc=5",
-        "source": "연합뉴스",
-        "time": "2026-11-02T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-02T05:47:14.481Z",
+    "fetchedAt": "2026-12-02T06:17:29.086Z",
     "today": "2026-12-02",
     "items": [
       {
