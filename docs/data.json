@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:47:08.751Z",
+  "generatedAt": "2026-12-02T13:17:13.272Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-02",
-    "lastFetchedAt": "2026-12-02T12:46:57.153Z",
+    "lastFetchedAt": "2026-12-02T13:16:54.470Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 148,
-      "recent24h": 592,
+      "realtime": 146,
+      "recent24h": 593,
       "frequent": 78,
-      "new": 41,
-      "fetchedAt": "2026-12-02T12:47:02.437Z"
+      "new": 39,
+      "fetchedAt": "2026-12-02T13:17:06.136Z"
     },
     "prevDate": "2026-12-01",
     "rows": [
@@ -18043,10 +18043,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 65건에서 89건으로 꾸준히 늘었으며, **30일 전보다 9건 많은 89건**으로 매도 물량이 쌓이는 흐름으로 보입니다. 다만 11월 25일 91건으로 고점을 찍은 뒤 소폭 줄어 증가세는 다소 주춤한 모습입니다. 25평은 **하루 만에 3건 늘어 10건**으로 30일 최고치를 기록해, 최근 매물이 갑자기 늘어난 것으로 보입니다.",
-      "real": "33평은 최근 30일 평균 9억 300만 원(5건)으로 그전 30일 9억 1,300만 원과 비슷해 **9억 원 안팎에서 횡보**하고 있으며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 오른 수준입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로, **1년 전 무렵 5억 3,900만 원 대비 높은 수준**이고 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래가 3건에 불과해 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 하루 새 3건, 30일 전보다 4건 늘어 **최근 30일 최고치**를 기록했습니다. 33평은 89건으로 최근 1주 소폭 줄었지만, 12주 전 65건에서 **꾸준히 늘어 90건 안팎**에 머물러 매도 물량이 쌓여 있는 것으로 보입니다.",
+      "real": "33평은 최근 30일 5건, **평균 9억 300만 원**으로 직전 30일(9억 1,300만 원)과 비슷한 수준을 유지했으며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높습니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 5억 3,900만 원 대비 큰 폭으로 상승**했고 11월 10일에는 역대 최고 7억 9,000만 원 거래가 있었습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-02T12:47:08.442Z"
+      "generatedAt": "2026-12-02T13:17:11.835Z"
     },
     "history": [
       {
@@ -22406,7 +22406,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-02T12:17:18.336Z",
+    "fetchedAt": "2026-12-02T13:17:13.272Z",
     "today": "2026-12-02",
     "items": [
       {
@@ -22452,13 +22452,6 @@
         "isToday": false
       },
       {
-        "title": "병점역~동탄역 잇는 화성 '동탄트램' 본격화…우선시공분 착수",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eFZTemFINERkR0dRVTFiV0l6cTNBUUhxQy1rS0xrQTVkelg3TFlvNG9YSXRNM0lvZ3JfTmVZc0pvMkg2TnQ0WFJwcDRmWkRKU3ZBWjJB?oc=5",
-        "source": "뉴스1",
-        "time": "2026-11-04T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성시, 동탄트램 일부구간 공사 착수…2027년 본공사 착공",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kclZ5RU0wZktkRmF1RkgtdDRSWDY0cGRCbGptY3JCTGszRUFxTi1Jbzk1S0xhaTYxZDd1QkhaZ1UxblF4MnNua2hTZS1hOUpL?oc=5",
         "source": "문화일보",
@@ -22476,6 +22469,13 @@
         "title": "화성시, 동탄트램 실시설계·준비공사 착수…17년 만에 본궤도",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1a2FQamI5cGNiQ0F5WGdiVFJYeldVbUIxcHVCT0ZYUE5DbVlxZFZCYWtFQjZJTDU4WlFrTFVFaWpoQlhFZzhjRk1oQlNIYTBjYTZiZ0ItQnRPNnfSAWBBVV95cUxOd0J0M181WC1SbW5GV09iQTRwX3BncGNZeVJyOEJXODlkM3Brd0lqSnBxWGg5RFlScWFFQy1oeXJXTFdFdzA3TXpiUm5RaVVSajRIUHl5OGNPYkdOR2pkeWg?oc=5",
         "source": "연합뉴스",
+        "time": "2026-11-02T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성시, 동탄 트램 첫 공정 착수",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YR01MWmQ0Z0pEc3NJSFpRYjh3Q3kzbGJMamdXS3RZSU5JNkVnVWYyQ3ZaSGZkZERlRWdhbWtyM3FPOEZvRVpnVlBnTFJhR29QWlHSAVNBVV95cUxPWGNzUS1xc2FrTWRKMDFvWE1jTlp3SG94NkFZSjV4Zzd5SE9OZVBoN043bEd3OXNMeFRUWGgtXzdIMVQ2LUNNa3J0aHA3blJaMGlxRQ?oc=5",
+        "source": "서울경제",
         "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       }
