@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:56:45.464Z",
+  "generatedAt": "2026-12-02T22:26:47.051Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-02T21:56:32.829Z",
+    "lastFetchedAt": "2026-12-02T22:26:33.591Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 22,
-      "recent24h": 587,
-      "frequent": 13,
+      "realtime": 28,
+      "recent24h": 586,
+      "frequent": 19,
       "new": 5,
-      "fetchedAt": "2026-12-02T21:56:38.457Z"
+      "fetchedAt": "2026-12-02T22:26:40.415Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 오늘 10건으로 30일 최고치이며, **7일 전보다 4건 늘어** 최근 12주 중 가장 많은 수준입니다. 33평은 88건으로 전일·7일 전 대비 1건 줄었지만 **12주 전 66건에서 꾸준히 늘어 89건 안팎에서 횡보** 중입니다. 두 평형 모두 매도 물량이 쌓인 상태로 보이며, 25평은 최근 증가 폭이 커 추이를 지켜볼 만합니다.",
-      "real": "25평은 최근 30일 3건, **평균 7억 5,700으로 1년 전 무렵(5억 3,900)보다 크게 높은 수준**이며, 11월 10일 7억 9,000으로 역대 최고를 기록했습니다. 다만 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건 평균 9억 300으로 그전 30일(9억 1,300)과 비슷해 **9억 원대 초반에서 횡보**하는 모습이며, 층에 따라 8억 5,000~9억 7,000으로 편차가 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 30일 최고치이며, 최근 1주 사이 6건에서 **10건으로 4건 늘어** 매도 물량이 단기간에 쌓이는 모습으로 보입니다. 33평은 12주 전 66건에서 꾸준히 늘다가 최근 3주간 **88~89건 수준에서 횡보**하고 있어 증가세가 일단 멈춘 것으로 보입니다.",
+      "real": "33평 최근 30일 실거래는 5건, 평균 9억 300만원으로 그전 30일(6건, 9억 1,300만원)과 비슷하지만, **1년 전 무렵 평균 6억 4,600만원 대비 크게 오른 수준**입니다. 25평은 최근 30일 3건, 평균 7억 5,700만원으로 1년 전 무렵(5억 3,900만원)보다 높고, 11월 10일 **7억 9,000만원으로 역대 최고가**를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-02T21:56:45.097Z"
+      "generatedAt": "2026-12-02T22:26:45.966Z"
     },
     "history": [
       {
@@ -21718,7 +21718,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-02T21:26:50.914Z",
+    "fetchedAt": "2026-12-02T22:26:47.050Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -21750,10 +21750,17 @@
         "isToday": false
       },
       {
+        "title": "신미숙 경기도의회 부위원장, 외국인노동자 지원 중단·동탄트램 지연 책임 촉구",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WSFhtQjUzS1cxV1ZVdjU1VFhZN2JoRWpGNmdYR0hDZ1EyYVBXOHM4Skh5WWhJbHU4dWFDMjlTTVA0SGdoV1ZqM0J4ZW8zQVVrZThvWTVHdm1EclNsUUFBNzFuUFBXUkNzc3ExNzl3?oc=5",
+        "source": "전국매일신문",
+        "time": "2026-11-20T04:04:59.000Z",
+        "isToday": false
+      },
+      {
         "title": "경기도의회 신미숙 의원, 외국인노동자 지원사업 중단·동탄트램 지연 책임 추궁",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjNSZWV0eFJQc2tiRXRSc2pHbkdRZmRhMzM1VjdGOV95OU9SbjNLQW9hczlJampmX1F0VTV1NkVuX1VvYmc0cGlCNmg0RzF4Y2NqQkV0OExsRDdLR01jQ1g1WkVKT1VR?oc=5",
         "source": "경인매일",
-        "time": "2026-11-20T08:00:00.000Z",
+        "time": "2026-11-20T01:29:28.000Z",
         "isToday": false
       },
       {
@@ -21783,18 +21790,11 @@
         "source": "충청뉴스큐",
         "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "17년만에…동탄트램 '착수'",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
-        "source": "매일경제",
-        "time": "2026-11-10T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-02T21:26:50.900Z",
+    "fetchedAt": "2026-12-02T22:26:46.983Z",
     "today": "2026-12-03",
     "items": [
       {
