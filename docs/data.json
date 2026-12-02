@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:17:18.127Z",
+  "generatedAt": "2026-12-02T01:47:12.373Z",
   "collectUrl": "https://importantly-farmer-flash-expo.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15454,7 +15454,7 @@
         },
         {
           "name": "478동",
-          "count": 4,
+          "count": 7,
           "real": {
             "count": 7,
             "manual": 0,
@@ -15486,9 +15486,9 @@
           "avg": [
             {
               "pyeong": 25,
-              "count": 4,
-              "price": 85750,
-              "priceText": "8억 5,800"
+              "count": 7,
+              "price": 84143,
+              "priceText": "8억 4,100"
             }
           ]
         },
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-02",
-    "lastFetchedAt": "2026-12-02T01:17:03.199Z",
+    "lastFetchedAt": "2026-12-02T01:46:56.334Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 155,
-      "recent24h": 830,
-      "frequent": 102,
-      "new": 28,
-      "fetchedAt": "2026-12-02T01:17:12.121Z"
+      "realtime": 158,
+      "recent24h": 807,
+      "frequent": 103,
+      "new": 30,
+      "fetchedAt": "2026-12-02T01:47:05.763Z"
     },
     "prevDate": "2026-12-01",
     "rows": [
@@ -15904,9 +15904,9 @@
         "pyeong": 25,
         "label": "전용 60㎡",
         "prev": 7,
-        "today": 7,
-        "diff": 0,
-        "avgPrice": "8억 4,600",
+        "today": 10,
+        "diff": 3,
+        "avgPrice": "8억 3,800",
         "realPrice": "7억 7,000",
         "realCount": 1,
         "realDays": 10,
@@ -16277,7 +16277,7 @@
             6,
             7,
             7,
-            7
+            10
           ]
         },
         {
@@ -16611,7 +16611,7 @@
         93,
         97,
         97,
-        97
+        100
       ]
     },
     "realChart": {
@@ -18043,10 +18043,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 90건으로 30일 전보다 10건 늘었고, 최근 12주 동안 **65건에서 90건 안팎으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 일주일은 91건(11-25) 고점 이후 1건 줄어 증가세가 다소 주춤한 모습입니다. 25평은 **5~7건 범위에서 횡보**하며 오늘 7건으로 30일 최고 수준입니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷하지만, 1년 전 무렵(6억 4,600만 원)과 비교하면 **약 2억 5,700만 원 높은 수준**입니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 상반기 5억 원대 후반에서 **11월 들어 7억 원대로 올라섰고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 65건에서 꾸준히 늘어 **현재 90건으로 30일 전보다 10건 증가**했으며, 최근 일주일은 90건 안팎에서 머물고 있습니다. 25평은 5~8건 사이를 오가다 이번 주 **10건으로 하루 새 3건 늘어** 30일 중 최고치를 기록했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건이 평균 7억 5,700만 원에 거래되어 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, **11월 10일 7억 9,000만 원으로 역대 최고**를 기록했습니다. 다만 거래가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 10월 28일 역대 최고 10억 원 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-02T01:17:17.914Z"
+      "generatedAt": "2026-12-02T01:47:11.250Z"
     },
     "history": [
       {
@@ -18695,7 +18695,7 @@
       },
       {
         "date": "2026-12-02",
-        "total": 97
+        "total": 100
       }
     ]
   },
@@ -18706,10 +18706,134 @@
       "todayDate": "2026-12-02",
       "prevDate": "2026-12-01",
       "pyeong": 25,
-      "added": [],
+      "added": [
+        {
+          "no": "2665379288",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "7억 8,000",
+          "floor": "3/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "60타입 27년초실입주가능 정문가까운동",
+          "bldg": "478동",
+          "realtor": "아이공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2665380041",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "8억 3,000",
+          "floor": "저/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "전자계약가능 3월22일이후부터 입주 60타입 남서향 , 출입구동 생활편리",
+          "bldg": "478동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2665375950",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "8억 5,000",
+          "floor": "중/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "전자계약가능 입주가능 60타입 남서향 ",
+          "bldg": "478동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        }
+      ],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2658989628",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 5,000",
+            "floor": "11/15",
+            "dir": "남서향",
+            "confirm": "20261102",
+            "desc": "전자계약가능,전세33,600만 28년6월18일,갱신권행사완료",
+            "bldg": "479동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 29,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665380884",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 5,000",
+            "floor": "11/15",
+            "dir": "남서향",
+            "confirm": "20261202",
+            "desc": "",
+            "bldg": "479동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 30,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
+        {
+          "no": "2665379288",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "7억 8,000",
+          "floor": "3/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "60타입 27년초실입주가능 정문가까운동",
+          "bldg": "478동",
+          "realtor": "아이공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2665380041",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "8억 3,000",
+          "floor": "저/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "전자계약가능 3월22일이후부터 입주 60타입 남서향 , 출입구동 생활편리",
+          "bldg": "478동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2665375950",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "8억 5,000",
+          "floor": "중/15",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "전자계약가능 입주가능 60타입 남서향 ",
+          "bldg": "478동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-12-02",
+          "days": 0,
+          "beforeStart": false
+        },
         {
           "no": "2664891239",
           "pyeong": 25,
@@ -18756,14 +18880,14 @@
           "beforeStart": false
         },
         {
-          "no": "2658989628",
+          "no": "2665380884",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 5,000",
           "floor": "11/15",
           "dir": "남서향",
-          "confirm": "20261102",
-          "desc": "전자계약가능,전세33,600만 28년6월18일,갱신권행사완료",
+          "confirm": "20261202",
+          "desc": "",
           "bldg": "479동",
           "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-11-02",
@@ -18935,6 +19059,38 @@
       "relisted": [
         {
           "before": {
+            "no": "2664886628",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "5/25",
+            "dir": "남서향",
+            "confirm": "20261130",
+            "desc": "추천,입주협의, 사이드 트인뷰, 잔금전 인테리어가능,일조권 굿, 주차편리",
+            "bldg": "474동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 54,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665384024",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "5/25",
+            "dir": "남서향",
+            "confirm": "20261202",
+            "desc": "",
+            "bldg": "474동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 55,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2663994165",
             "pyeong": 33,
             "excl": 84,
@@ -18962,6 +19118,38 @@
             "realtor": "포레탑공인중개사사무소",
             "firstSeen": "2026-10-08",
             "days": 55,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2665213694",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "저/15",
+            "dir": "남서향",
+            "confirm": "20261201",
+            "desc": "세안고가능,채광우수",
+            "bldg": "480동",
+            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "firstSeen": "2026-06-25",
+            "days": 159,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665384847",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "저/15",
+            "dir": "남서향",
+            "confirm": "20261202",
+            "desc": "",
+            "bldg": "480동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-06-25",
+            "days": 160,
             "beforeStart": false
           }
         }
@@ -19538,6 +19726,21 @@
           "beforeStart": false
         },
         {
+          "no": "2665384024",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "5/25",
+          "dir": "남서향",
+          "confirm": "20261202",
+          "desc": "",
+          "bldg": "474동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-10-08",
+          "days": 55,
+          "beforeStart": false
+        },
+        {
           "no": "2665359055",
           "pyeong": 33,
           "excl": 84,
@@ -19548,21 +19751,6 @@
           "desc": "전자계약가능 84A 남동향 조망굿 입주가능",
           "bldg": "480동",
           "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-10-08",
-          "days": 55,
-          "beforeStart": false
-        },
-        {
-          "no": "2664886628",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "5/25",
-          "dir": "남서향",
-          "confirm": "20261130",
-          "desc": "추천,입주협의, 사이드 트인뷰, 잔금전 인테리어가능,일조권 굿, 주차편리",
-          "bldg": "474동",
-          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-10-08",
           "days": 55,
           "beforeStart": false
@@ -19980,7 +20168,7 @@
           "floor": "1/15",
           "dir": "남동향",
           "confirm": "20261130",
-          "desc": "전자계약가능 입주가능 480동102호 84C 남동향  조망굿 사생활보호 ",
+          "desc": "",
           "bldg": "480동",
           "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-08-07",
@@ -20040,7 +20228,7 @@
           "floor": "고/15",
           "dir": "남서향",
           "confirm": "20261124",
-          "desc": "전자계약가능 84A 남서향 입주가능 조망최고 주인거주중",
+          "desc": "",
           "bldg": "487동",
           "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-06-30",
@@ -20048,16 +20236,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665213694",
+          "no": "2665384847",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 2,000",
           "floor": "저/15",
           "dir": "남서향",
-          "confirm": "20261201",
-          "desc": "세안고가능,채광우수",
+          "confirm": "20261202",
+          "desc": "",
           "bldg": "480동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-06-25",
           "days": 160,
           "beforeStart": false
@@ -21673,7 +21861,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-02T00:47:22.683Z",
+    "fetchedAt": "2026-12-02T01:47:12.372Z",
     "today": "2026-12-02",
     "items": [
       {
@@ -21684,6 +21872,13 @@
         "isToday": false
       },
       {
+        "title": "[신도시 광역철도, 어긋난 궤도] 건설비도 운영적자도 지자체 몫으로…동탄트램의 구조적 재정 부담",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscFhFYnFpNE1LSGNTbXoyWmZmV3hucDJ1Q2VxVE5JUzRJSXIxVXZiQUk3SDRpdnlOVHRLSkZNbG5CZ3pvcXpseGxidXE5MVVTUm16ekZQM2tTWld3aGJBdDZn?oc=5",
+        "source": "경기신문",
+        "time": "2026-11-30T08:40:19.000Z",
+        "isToday": false
+      },
+      {
         "title": "[신도시 광역철도, 어긋난 궤도] ① 10년 넘게 표류한 동탄트램…불어난 청구서는 지자체 몫",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SWGNuR2Q1SjNaRjJZaEo0OFYzWWdPQ3UtMFFtNkhYeTJjSnVTM3Y3QmF2X0p6NWpNLXB4aVFqTDUzRTEtb1ZsSUpMelZQNjd2SmNfXzNZb2JUQURHNHlHcnh3?oc=5",
         "source": "경기신문",
@@ -21691,73 +21886,73 @@
         "isToday": false
       },
       {
-        "title": "17년만에…동탄트램 '착수'",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
-        "source": "매일경제",
-        "time": "2026-11-10T08:00:00.000Z",
+        "title": "신미숙 경기도의회 부위원장, 외국인노동자 지원 중단·동탄트램 지연 책임 촉구",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WSFhtQjUzS1cxV1ZVdjU1VFhZN2JoRWpGNmdYR0hDZ1EyYVBXOHM4Skh5WWhJbHU4dWFDMjlTTVA0SGdoV1ZqM0J4ZW8zQVVrZThvWTVHdm1EclNsUUFBNzFuUFBXUkNzc3ExNzl3?oc=5",
+        "source": "전국매일신문",
+        "time": "2026-11-20T04:04:59.000Z",
         "isToday": false
       },
       {
-        "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
-        "source": "철도경제신문",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원사업 중단·동탄트램 지연 책임 추궁",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjNSZWV0eFJQc2tiRXRSc2pHbkdRZmRhMzM1VjdGOV95OU9SbjNLQW9hczlJampmX1F0VTV1NkVuX1VvYmc0cGlCNmg0RzF4Y2NqQkV0OExsRDdLR01jQ1g1WkVKT1VR?oc=5",
+        "source": "경인매일",
+        "time": "2026-11-20T01:29:28.000Z",
         "isToday": false
       },
       {
-        "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
-        "source": "뉴시스",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터 중단과 동탄트램 지연 문제 지적",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXVlZRaFFwaFdWNUZLMDlfMFk2WjV5NUFtMXBoT1ZaXzFINVNZYkxwa1htUHFSeVpraUhZQTU1eEFWSTBnMlFsY21qTV8?oc=5",
+        "source": "모닝투데이",
+        "time": "2026-11-19T08:43:57.000Z",
         "isToday": false
       },
       {
-        "title": "경기도의회, 17년 기다린 동탄트램…남은 과제는 적기 개통",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vMFRoVkZUTFJFZVFtQV9zOXlnTDhGemdkYkVvQjE2TUFGLUoxSXZMNHRNeU1mVmRfUjR6eVppWVA4OTNDaGNoRV9SMzllRHFDdlBQaGFQRnZ4M2w4bGJ3cmtQNWs?oc=5",
-        "source": "서울경제TV",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "신미숙 경기도의원, 외국인노동자 지원센터 중단과 동탄트램 지연 지적",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYXRMWHV0TFV2NjJhWXM0aXN4M3VpN3dqb1cwdmxKZF94SC14YzZ0VGUySmdvb25wOE5yd1lSU005cXA0LWVFMHN0RldsZ29BWDRaTEs1ZjFqRDdCajFva01lRC0?oc=5",
+        "source": "매일일보",
+        "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "17년 기다린 ‘동탄 트램’, 31.5km 구간 첫 삽",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jRVZOTGtGeXk0UnRNOVFPV2dfVXJkcDRqMVVWUVY4NFc2ZFNsNld1SGlLZTNfSHhDS3o2bXNoMDlCMTJ2VTVDNjh5S2Zvc19INWFILW5CTHhGRVd1QVlvWGE5ZXhWRHgtLWxmSVc5NzVvSGlXY3fSAWZBVV95cUxQMHRtQi1JQk80YmlBYnJVSkVqbEJyRlZibHhsUVJUTDVUWDF4Z2RDT2ZDdllwbTAzaXNLWjBvNl9ITXc2OVV5RHhQeW5JanVCOThzN1Fvb1lNN004clBxM01MTTNPVEE?oc=5",
-        "source": "동아일보",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "신미숙 경기도의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연…“경기도 약속 이행 책임져야”",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoU2dGb1VndUJHS2hNVDBEMHR3eklxVHFqaDF5VjZEc2k0ckdXcWltY2hpUTlERnFoVXFSMTdTNWRzS3g0WVpWcHFjQmdkYTM0bk1zdGNZWUZKWTdPUXlJX25qd3ZMUQ?oc=5",
+        "source": "화성저널",
+        "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "병점역~동탄역 잇는 화성 '동탄트램' 본격화…우선시공분 착수",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eFZTemFINERkR0dRVTFiV0l6cTNBUUhxQy1rS0xrQTVkelg3TFlvNG9YSXRNM0lvZ3JfTmVZc0pvMkg2TnQ0WFJwcDRmWkRKU3ZBWjJB?oc=5",
-        "source": "뉴스1",
-        "time": "2026-11-04T08:00:00.000Z",
+        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
+        "source": "충청뉴스큐",
+        "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "화성시, 동탄트램 일부구간 공사 착수…2027년 본공사 착공",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kclZ5RU0wZktkRmF1RkgtdDRSWDY0cGRCbGptY3JCTGszRUFxTi1Jbzk1S0xhaTYxZDd1QkhaZ1UxblF4MnNua2hTZS1hOUpL?oc=5",
-        "source": "문화일보",
-        "time": "2026-11-03T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "17년 기다린 동탄 트램 첫삽..내년 8월 본공사 돌입",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUk1TllCMTV2WkJzSGhRbFNBLUNOSHBYX3kyeHcyZU9fZl93RGpBLTlmQ0FwYUJqaXc3cDB4a1ZHZ2NoYTBiNklaQy1SdzZnUXZJWnExR3k0blBHMTJmakNjNFA5UndKbHNDcWxzc2NjNjNjMkdqVFpabFZtNFBaVA?oc=5",
-        "source": "이데일리",
-        "time": "2026-11-03T08:00:00.000Z",
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연...“경기도 약속 이행 책임져야”",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hcW9sQlFJR2VJbm1yaG9hbDcyRm9HRnlxYkJraDdlUThkcDV6b1BFZGs3Ql9nZ3VsckhjOVJ2UXdYV0VaaVNMMi13aW5HU25jRVZUbDk1WnpxSldyY3ZuUzlxXzlBd0dFR3BiNA?oc=5",
+        "source": "경기포커스",
+        "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-02T00:47:22.728Z",
+    "fetchedAt": "2026-12-02T01:47:12.355Z",
     "today": "2026-12-02",
     "items": [
       {
         "title": "화성 동탄~서울 강남 광역버스 노선 생긴다",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Va0wwWUtSUTBZTnJEM0hNYnJmN1o0LThHWUNIWm5zbVdtb21XYjdYLTVYTm81bkxwcWR0SjFsT3pRWWk5UVVZOWpKQWFyMEE5NnB1ZVpPZ2xlWFFwaGxTTXNaTUI0UdIBZkFVX3lxTE5Va0wwWUtSUTBZTnJEM0hNYnJmN1o0LThHWUNIWm5zbVdtb21XYjdYLTVYTm81bkxwcWR0SjFsT3pRWWk5UVVZOWpKQWFyMEE5NnB1ZVpPZ2xlWFFwaGxTTXNaTUI0UQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTjQ0UkNpY0oyelE3NHpvWHM3X3o0SkMtYUl1UWtRaVZXLURJMXQySC1wMXpUSnNUOFBUY1RaT1piWVkwdThVY0R0N0pYWlJtbUxJY1dOVmhSalZwczJlYURVUktETG1xaUd5T21zSjl2QVZXdnfSAWZBVV95cUxOVWtMMFlLUlEwWU5yRDNITWJyZjdaNC04R1lDSFpuc21XbW9tV2I3WC01WE5vNW5McHFkdEoxbE96UVlpOVFVWTlqSkFhcjBBOTZwdWVaT2dsZVhRcGhsU01zWk1CNFE?oc=5",
         "source": "동아일보",
         "time": "2026-12-01T19:30:00.000Z",
         "isToday": true
+      },
+      {
+        "title": "화성시, 동탄2신도시~강남역 광역버스 신설 확정",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MSmNqLWVSc3lXSS1Nb1VWQnlwSnJqVnVVblhzLTh3UFhDNFhsZzZlVy1ESFJCbm5yQkRjbUN4T1BXb1V6NzZUUk9WbUtVcWoxMjFlVXYzR3JDNExjVUFJazBsenY5dTlKUWtHTEl2d2JQZ9IBckFVX3lxTE1MSmNqLWVSc3lXSS1Nb1VWQnlwSnJqVnVVblhzLTh3UFhDNFhsZzZlVy1ESFJCbm5yQkRjbUN4T1BXb1V6NzZUUk9WbUtVcWoxMjFlVXYzR3JDNExjVUFJazBsenY5dTlKUWtHTEl2d2JQZw?oc=5",
+        "source": "경인종합일보",
+        "time": "2026-12-01T09:17:28.000Z",
+        "isToday": false
       },
       {
         "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
@@ -21813,13 +22008,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9seTF6TTMzNWFDeTljQ1pYaVZ4NXBuYUx1bUlxdUw0bEpQdHpMbVBqYWlaU0xQcFRwdHlKWl9reThvVzQyMkV1QzJCMTZFZFh3VHVWc2hQWUpWUWVlSEJz0gFfQVVfeXFMT2x5MXpNMzM1YUN5OWNDWlhpVng1cG5hTHVtSXF1TDRsSlB0ekxtUGphaVpTTFBwVHB0eUpaX2t5OG9XNDIyRXVDMkIxNkVkWHdUdVZzaFBZSlZRZWVIQnM?oc=5",
         "source": "경향신문",
         "time": "2026-12-01T02:39:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄2신도시~강남역 광역버스 신설 확정…2027년 하반기 운행",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqTzZKUVdoQl9lUm9DVW1nYlJ4aVhHTVBfUVEzN2lacDJEMEFRaERBMy14N2NWMzZibWU3NmFvRWFaQWxITlRyQ3RMVl90NF9nOVBMTHJqU1JTeE9GZ3BZNm9aeHFSckhKVjF4ek1ZVmpOLUQtSDY1UGxVU2FRSFHSAX9BVV95cUxQak82SlFXaEJfZVJvQ1VtZ2JSeGlYR01QX1FRMzdpWnAyRDBBUWhEQTMteDdjVjM2Ym1lNzZhb0VhWkFsSE5UckN0TFZfdDRfZzlQTExyalNSU3hPRmdwWTZvWnhxUnJISlYxeHpNWVZqTi1ELUg2NVBsVVNhUUhR?oc=5",
-        "source": "뉴데일리 경기",
-        "time": "2026-12-01T02:38:00.000Z",
         "isToday": false
       }
     ]
