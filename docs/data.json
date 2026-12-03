@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:57:36.475Z",
+  "generatedAt": "2026-12-03T02:27:59.670Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T01:57:10.774Z",
+    "lastFetchedAt": "2026-12-03T02:27:32.397Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 157,
-      "recent24h": 573,
-      "frequent": 108,
-      "new": 25,
-      "fetchedAt": "2026-12-03T01:57:29.362Z"
+      "realtime": 164,
+      "recent24h": 571,
+      "frequent": 114,
+      "new": 27,
+      "fetchedAt": "2026-12-03T02:27:52.083Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 꾸준히 늘어 **최근 88~89건 수준에서 横보**하고 있으며, 오늘 88건으로 30일 전보다 5건 많습니다. 25평은 4~8건 사이에서 움직이다 **최근 한 주 사이 6건에서 10건으로 늘어** 30일 최고치를 기록했습니다. 33평은 매물 증가세가 멈춘 모습이고, 25평은 매도 물량이 다소 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래되어 그전 30일(9억 1,300만 원)과 비슷한 수준을 유지했고, **1년 전 무렵 6억 4,600만 원보다 크게 오른** 상태입니다. 25평은 최근 30일 3건이 평균 7억 5,700만 원으로 **1년 전 무렵 5억 3,900만 원 대비 높아졌고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 66건에서 꾸준히 늘어 최근 **88~89건 수준에서 횡보**하고 있으며, 오늘 88건으로 30일 전보다 5건 많습니다. 25평은 5~7건 사이를 오가다 이번 주 **10건으로 30일 최고치**를 기록해, 7일 전보다 4건 늘었습니다. 두 평형 모두 매도 물량이 쌓인 상태로 보이며, 33평은 증가세가 멈추고 정체된 흐름으로 보입니다.",
+      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷하지만, **1년 전 무렵 평균 6억 4,600만 원보다 크게 높은 수준**입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 5억 3,900만 원 대비 큰 폭으로 올랐고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래가 3건뿐이라 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T01:57:35.580Z"
+      "generatedAt": "2026-12-03T02:27:58.347Z"
     },
     "history": [
       {
@@ -22071,9 +22071,16 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-03T01:57:36.397Z",
+    "fetchedAt": "2026-12-03T02:27:59.643Z",
     "today": "2026-12-03",
     "items": [
+      {
+        "title": "17년만에…동탄트램 '착수'",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
+        "source": "매일경제",
+        "time": "2026-11-10T08:00:00.000Z",
+        "isToday": false
+      },
       {
         "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
@@ -22085,13 +22092,6 @@
         "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
         "source": "뉴시스",
-        "time": "2026-11-04T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "17년 기다린 ‘동탄 트램’, 31.5km 구간 첫 삽",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jRVZOTGtGeXk0UnRNOVFPV2dfVXJkcDRqMVVWUVY4NFc2ZFNsNld1SGlLZTNfSHhDS3o2bXNoMDlCMTJ2VTVDNjh5S2Zvc19INWFILW5CTHhGRVd1QVlvWGE5ZXhWRHgtLWxmSVc5NzVvSGlXY3fSAWZBVV95cUxQMHRtQi1JQk80YmlBYnJVSkVqbEJyRlZibHhsUVJUTDVUWDF4Z2RDT2ZDdllwbTAzaXNLWjBvNl9ITXc2OVV5RHhQeW5JanVCOThzN1Fvb1lNN004clBxM01MTTNPVEE?oc=5",
-        "source": "동아일보",
         "time": "2026-11-04T08:00:00.000Z",
         "isToday": false
       },
@@ -22117,9 +22117,9 @@
         "isToday": false
       },
       {
-        "title": "화성 동탄 트램 17년만에 첫삽",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmMi1fNGw5b1p4ZXpmS2RhNEZua1htVG9XbHVfdzh1RFBIWjdwZF9qdlFKQ0NGaXMwNDQtTTM0aTR5ZFNEOHhTT2o2SHZLMW1sZThtai1yRFk?oc=5",
-        "source": "매일경제",
+        "title": "화성시, 동탄 트램 첫 공정 착수",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YR01MWmQ0Z0pEc3NJSFpRYjh3Q3kzbGJMamdXS3RZSU5JNkVnVWYyQ3ZaSGZkZERlRWdhbWtyM3FPOEZvRVpnVlBnTFJhR29QWlHSAVNBVV95cUxPWGNzUS1xc2FrTWRKMDFvWE1jTlp3SG94NkFZSjV4Zzd5SE9OZVBoN043bEd3OXNMeFRUWGgtXzdIMVQ2LUNNa3J0aHA3blJaMGlxRQ?oc=5",
+        "source": "서울경제",
         "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       },
@@ -22138,21 +22138,28 @@
         "isToday": false
       },
       {
-        "title": "“31.5㎞ 동탄 트램, 마침내 움직인다”…화성시, 33개 정거장 건설 첫발",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zNFc3SmNmLVctWGtqclVUbTFHMTNMVGNYQ3p3VjFYS1o5Wm1RQmxQMEx1OHBxNldfVzBLbTA5UHF6QmwyV0xDX1ZQRUVJRFRzRXdMZDJhZ0VxcVRieEJ1eGpGRUdzak5kdlB0bk53eHrSAXRBVV95cUxOaWpCazFwZlNicE8tRUNJVTJoVXRUUHlDWi0xWXJiQTRTdGlEU1QwTWhvSExRVVFkZS1VR21Dbk1FdjlpRExaUEY2NVBlWlZ0MzktN2kxcmFXVUZHei1lNU50bUg3SjNhcGtQSUdJSm9sR0JjbA?oc=5",
-        "source": "주간한국",
+        "title": "화성 동탄 트램 17년만에 첫삽",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmMi1fNGw5b1p4ZXpmS2RhNEZua1htVG9XbHVfdzh1RFBIWjdwZF9qdlFKQ0NGaXMwNDQtTTM0aTR5ZFNEOHhTT2o2SHZLMW1sZThtai1yRFk?oc=5",
+        "source": "매일경제",
         "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-03T01:57:36.473Z",
+    "fetchedAt": "2026-12-03T02:27:59.668Z",
     "today": "2026-12-03",
     "items": [
       {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nMHpqVWZJbjdJUkp3RVdyVHcwMUFRQktwYVpBREJ2LUltVkd0cEVPMXh6ODUxUmUwRHRNRUlQdkgxUS12N09qWmVETTdCUU9CTE5oWDN0d1VpMTdHcWVHZEpEWXNVdw?oc=5",
+        "source": "화성저널",
+        "time": "2026-12-03T02:13:22.000Z",
+        "isToday": true
+      },
+      {
         "title": "화성 동탄구보건소, 동탄권 사업장 이동금연클리닉 운영",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KOVFOYzkwOGRObnZwTVh5MjFDOVRvX0FkVzBGN25kZlFoZHhaYzNFSXB4MnV0ZzJVUjdTZkM5endTSzFwb05XaDQzdXUzT2lSNGlaY0VocWhRa05kSDdnS3JpLU4zMXhWUFE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZ01ZV2t6aDdJY2V4a3QzVHdoTFl0TzgyalRqT3laWXVkWXA5MWItQTlvcUU5M3Z6dXpBMGxNeFJmcmthS08zU0swY21NYzhfUXVBWWxHdkNsSE1INUp6RVNLNmo1aWw2RG5TVDVPam0?oc=5",
         "source": "인천일보",
         "time": "2026-12-03T00:01:00.000Z",
         "isToday": true
@@ -22165,10 +22172,10 @@
         "isToday": false
       },
       {
-        "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yd0NGbjQtSFc5Y2VYdHFVN1F5WW50UFlzLVdFdl9RWG9DNjhLV08zYUl2X3M2T3I4X04tdzk3Q3RCTjZVSlhCQXVWV1BSWm0tdnRXZ1VqbTdwRV8wdzY3ZnlSaGU1S0g3SjA2TUdNQdIBc0FVX3lxTFBQUG9fUVNPYktOSjE3TXgtTWdmWDYwY21YakRYMEx6Smk2bFI2dUpYUlFZVk1BZDFKOUwwS3FxZ0xPNHg2VWZlbXk3QTYtcVN0OFNLaUFsQUNxZzE0aVJfOHgwekZxTFloSklHbzlHaGhzb2c?oc=5",
-        "source": "뉴스웍스",
-        "time": "2026-12-01T08:35:16.000Z",
+        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
+        "source": "일간경인",
+        "time": "2026-12-01T09:17:00.000Z",
         "isToday": false
       },
       {
@@ -22211,13 +22218,6 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqTzZKUVdoQl9lUm9DVW1nYlJ4aVhHTVBfUVEzN2lacDJEMEFRaERBMy14N2NWMzZibWU3NmFvRWFaQWxITlRyQ3RMVl90NF9nOVBMTHJqU1JTeE9GZ3BZNm9aeHFSckhKVjF4ek1ZVmpOLUQtSDY1UGxVU2FRSFHSAX9BVV95cUxQak82SlFXaEJfZVJvQ1VtZ2JSeGlYR01QX1FRMzdpWnAyRDBBUWhEQTMteDdjVjM2Ym1lNzZhb0VhWkFsSE5UckN0TFZfdDRfZzlQTExyalNSU3hPRmdwWTZvWnhxUnJISlYxeHpNWVZqTi1ELUg2NVBsVVNhUUhR?oc=5",
         "source": "뉴데일리 경기",
         "time": "2026-12-01T02:38:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄2신도시~강남역 광역버스 신설…내년 하반기 운행",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uZGJHUTdONGdIQXdVSW1feUZuMzJkYVhYc3RCNENUdlNuZXVuYkZfM0pQR2ZXVlNCVVlodlVRV2F6YWtkTjNQVGFjZ3NJSEVHVVVJcEhmZW43dTRXMnlqVWlwS05hVUMtUnpz?oc=5",
-        "source": "프레시안",
-        "time": "2026-12-01T02:02:17.000Z",
         "isToday": false
       }
     ]
