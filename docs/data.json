@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:27:09.217Z",
+  "generatedAt": "2026-12-03T14:57:41.932Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T14:27:01.465Z",
+    "lastFetchedAt": "2026-12-03T14:57:13.129Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
       "realtime": 134,
-      "recent24h": 548,
-      "frequent": 76,
-      "new": 30,
-      "fetchedAt": "2026-12-03T14:27:02.867Z"
+      "recent24h": 547,
+      "frequent": 79,
+      "new": 27,
+      "fetchedAt": "2026-12-03T14:57:32.243Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 90건으로 **꾸준히 늘어 90건 안팎에서 정체**된 모습이며, 최근 30일간 85~91건 범위에 머물렀습니다. 25평은 한동안 5~7건 수준이었으나 최근 일주일 사이 **6건에서 10건으로 늘며 30일 최고치**를 기록했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 5건의 평균이 9억 300만원으로 그전 30일(9억 1,300만원)과 비슷해 **9억 안팎에서 횡보**하고 있으며, 1년 전 무렵(6억 4,600만원)보다는 크게 높은 수준입니다. 25평은 최근 30일 3건의 평균이 7억 5,700만원으로 **1년 전 5억 3,900만원 대비 큰 폭으로 상승**했고, 11월 10일 7억 9,000만원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 90건으로 꾸준히 늘었고, 30일 전보다 7건 많아 **33평은 매도 물량이 점차 쌓이는 흐름**으로 보입니다. 다만 최근 3주는 89~90건에 머물러 증가 속도는 둔해졌습니다. 25평은 5~7건 수준에서 움직이다 **최근 1주 사이 6건에서 10건으로 늘어** 30일 중 가장 많은 수준입니다.",
+      "real": "25평은 최근 30일 3건이 평균 7억 5,700만 원에 거래돼 **1년 전 무렵(5억 3,900만 원)보다 크게 오른 수준**이며, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 직전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보하는 모습**이며, 평균 호가 9억 9,800만 원과는 다소 차이가 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T14:27:08.966Z"
+      "generatedAt": "2026-12-03T14:57:38.603Z"
     },
     "history": [
       {
@@ -22645,7 +22645,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-03T13:57:13.348Z",
+    "fetchedAt": "2026-12-03T14:57:41.896Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -22721,9 +22721,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-03T13:57:13.342Z",
+    "fetchedAt": "2026-12-03T14:57:41.916Z",
     "today": "2026-12-03",
     "items": [
+      {
+        "title": "진보당 화성, 동탄서 전작권 환수 서명운동…군사주권 회복 촉구",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTmp0Y3JJbk1oeXphZHE2UDRveTZBdENNVU0tRi04VmFFMTRfTlZIQ1VBT1IxWnRNa2QwakRONEVvclk3SWdhX3REb25CWlIxbGs1czZkVEJhWkdnWUFpaWhZaHljLW1UR0JZSW5n?oc=5",
+        "source": "국제뉴스",
+        "time": "2026-12-03T14:11:03.000Z",
+        "isToday": true
+      },
       {
         "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
@@ -22785,13 +22792,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wc3AtRmJVOG44aEN1ZWZYU0pRU1pvWThkaTVOUjViUGdUZlYtTXBWRWV1YS1vdjNVTDFNa2Utc1FVd01XTzQ2MmVqLXN5Nl9oNG96YlJETzlnZ2R3SElUUE9R?oc=5",
         "source": "경기신문",
         "time": "2026-12-01T08:29:18.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시, 동탄2신도시 강남행 광역버스 확충···2027년 하반기 운행",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40OVA5WVJHQUtSdWRvRXI3ME9IUlhFREVBb0w4bXRkZXVvSXBBMElSNVhRN1ZWUFlqX0VWTTkxWnZUd0t0cG1DNVBGY2h1VHMtYTdZSlI0b1lZQ0ZKWkJrdTFqWGhqd0RK?oc=5",
-        "source": "경인매일",
-        "time": "2026-12-01T07:00:41.000Z",
         "isToday": false
       }
     ]
