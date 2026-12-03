@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:27:23.363Z",
+  "generatedAt": "2026-12-03T10:57:13.608Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T10:27:00.237Z",
+    "lastFetchedAt": "2026-12-03T10:56:59.563Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 110,
-      "recent24h": 546,
-      "frequent": 74,
-      "new": 12,
-      "fetchedAt": "2026-12-03T10:27:16.692Z"
+      "realtime": 107,
+      "recent24h": 541,
+      "frequent": 68,
+      "new": 15,
+      "fetchedAt": "2026-12-03T10:57:01.673Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 90건으로 **꾸준히 늘어 90건**에 이르렀고, 최근 4주는 89~90건에서 머물고 있어 매도 물량이 쌓인 상태로 보입니다. 25평은 4~8건 사이를 오가다 최근 한 주 사이 **6건에서 10건으로 급증**해 30일 최고치를 기록했습니다. 두 평형 모두 매물이 줄지 않고 있어 소진보다는 적체 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건, **평균 7억 5,700만 원**으로 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이고 그전 30일은 거래가 없어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건 평균 9억 300만 원으로, 그전 30일(9억 1,300만 원)과 비슷한 **9억 원 안팎에서 횡보**하고 있으며, 거래가는 8억 5,000만~9억 7,000만 원으로 층에 따라 차이가 큽니다.",
+      "listing": "33평 매물은 최근 12주간 66건에서 90건으로 꾸준히 늘어 **30일 전보다 7건 증가한 90건**으로, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 움직이다 최근 1주 사이 **6건에서 10건으로 급증**해 30일 내 최고치를 기록했습니다. 두 평형 모두 매물이 늘어나는 방향입니다.",
+      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷한 수준이지만, **1년 전 무렵 평균 6억 4,600만 원 대비 크게 오른 상태**입니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 5억 3,900만 원보다 약 2억 원 높습니다**. 다만 25평은 거래 건수가 적어 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T10:27:23.056Z"
+      "generatedAt": "2026-12-03T10:57:09.668Z"
     },
     "history": [
       {
@@ -22645,7 +22645,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-03T09:57:34.816Z",
+    "fetchedAt": "2026-12-03T10:57:13.491Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -22721,9 +22721,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-03T09:57:35.072Z",
+    "fetchedAt": "2026-12-03T10:57:13.607Z",
     "today": "2026-12-03",
     "items": [
+      {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-03T09:34:55.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 선정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcTY3MnlfdlBlOFVlYmVSSi1Tbk1HS2wtazBCS0R4LUl5WFItaWc4Smt5bVJWT1hIUklRc3ZZYlZPZGM1dl96SUIxYkxPdU5UOWduOWFmM2lCMzlzZV9BeENR?oc=5",
@@ -22750,13 +22757,6 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUHlXWjRydmpfRHVEQjN2QVJIM0Z2MHZ6MlJESk56OGhLY3NMNTQzRlNZbFNVczJHRFA3a2owb3NPUVNnNkViOWFrV2Z2Z2V2VmVCSnowUFo5U2I5Y25oSGxWc1JOaE1lOG5v?oc=5",
         "source": "프레시안",
         "time": "2026-12-03T02:27:00.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nMHpqVWZJbjdJUkp3RVdyVHcwMUFRQktwYVpBREJ2LUltVkd0cEVPMXh6ODUxUmUwRHRNRUlQdkgxUS12N09qWmVETTdCUU9CTE5oWDN0d1VpMTdHcWVHZEpEWXNVdw?oc=5",
-        "source": "화성저널",
-        "time": "2026-12-03T02:13:22.000Z",
         "isToday": true
       },
       {
