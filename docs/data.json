@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:27:26.817Z",
+  "generatedAt": "2026-12-03T08:58:10.830Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T08:27:05.648Z",
+    "lastFetchedAt": "2026-12-03T08:57:07.199Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 117,
-      "recent24h": 563,
+      "realtime": 114,
+      "recent24h": 558,
       "frequent": 81,
-      "new": 16,
-      "fetchedAt": "2026-12-03T08:27:20.455Z"
+      "new": 17,
+      "fetchedAt": "2026-12-03T08:56:58.567Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 90건으로 꾸준히 늘었고, 30일 전보다 7건 많은 **90건으로 쌓이는 흐름**이라 매도 물량이 누적되는 신호로 보입니다. 다만 최근 4주는 89~90건에서 횡보하고 있습니다. 25평은 5~7건대를 오가다 **이번 주 10건으로 7일 전보다 4건 늘어** 30일 중 최고치를 기록했습니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원)보다 크게 오른 수준**이며, 11월 10일 7억 9,000만 원으로 역대 최고를 찍었습니다. 다만 거래가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 10월 28일 10억 원 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 90건으로 **꾸준히 늘어 30일 전보다 7건 많은 90건**이며, 최근 3주는 89~90건에서 횡보하고 있어 매도 물량이 쌓인 상태로 보입니다. 25평은 4~8건 사이를 오가다 이번 주 **10건으로 7일 전보다 4건 급증**해 30일 최고치를 기록했습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원)보다 크게 올랐고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷하게 **9억 원 안팎에서 횡보**하고 있으며, 층에 따라 8억 5,000만~9억 7,000만 원으로 폭이 넓습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T08:27:26.516Z"
+      "generatedAt": "2026-12-03T08:57:59.334Z"
     },
     "history": [
       {
@@ -22721,9 +22721,23 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-03T07:57:35.995Z",
+    "fetchedAt": "2026-12-03T08:58:10.817Z",
     "today": "2026-12-03",
     "items": [
+      {
+        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 선정",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcTY3MnlfdlBlOFVlYmVSSi1Tbk1HS2wtazBCS0R4LUl5WFItaWc4Smt5bVJWT1hIUklRc3ZZYlZPZGM1dl96SUIxYkxPdU5UOWduOWFmM2lCMzlzZV9BeENR?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-03T08:31:58.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성동탄서, 6개월간 16개 권역 릴레이 합동순찰 마무리",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZExOWnllODh4UldOaGcwRDdKdG9uamRmTjhidnd3Z1NFeS0tVXAyajZKMFhDX1RXUWh2Zm1Ba0ZwV0dsN2JURmxMOWZYZzA2TUUwYmZ3eVEtd09zTnZEYkxn?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-03T07:57:26.000Z",
+        "isToday": true
+      },
       {
         "title": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTTZ5X2hTUTNrVFpMcVhtdTU5UHBQNVhhRHlodE9sMWdnNGMwU01SZ0ZncThiRFRGbDZBTTVTUnhrZ2ZOQlo2NmpXOVQ2VWZDSXpUWjNR?oc=5",
@@ -22760,13 +22774,6 @@
         "isToday": false
       },
       {
-        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
-        "source": "일간경인",
-        "time": "2026-12-01T09:17:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄2신도시~강남역 광역버스 신설 확정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wc3AtRmJVOG44aEN1ZWZYU0pRU1pvWThkaTVOUjViUGdUZlYtTXBWRWV1YS1vdjNVTDFNa2Utc1FVd01XTzQ2MmVqLXN5Nl9oNG96YlJETzlnZ2R3SElUUE9R?oc=5",
         "source": "경기신문",
@@ -22785,13 +22792,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRYjVnd0czaHhNUk5vMkZDN3hxWTk2SW1zd0U2NmVzdzRaTjdnRFJzbVB1MzEwYXZaYzhtajhIalNpZEd0QWpIYXJZWnlHX3l2NUtMdG1MSmlpbEo1ZXdyWTZTRjRJQmRrSkNqN0lBWm_SAXRBVV95cUxNWVJHdmN1WWVBNXBiQU1zdXh0b01FQmNIUW5wb0ZpaUJSd0dNdEp5MDZKb0JGZFpyeXdXUml6Tl8wOEFENU9hNUZ4WnBNdks3WHNHeTh4dW9SVUF3UFpNblFhVC1tUk52S1Bmb0hpV2ZYZ0pNZw?oc=5",
         "source": "주간한국",
         "time": "2026-12-01T06:30:30.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시, 동탄2신도시에서 신동 거쳐 강남역 잇는 광역버스 신설",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DRUVKa3RQNll1WERTbllCRFZBdnlqbklvd0hHWjh6REJJZHhYR2d3LWd2WUY2bnUzS20yMHJieVM5WmpZQnRIa2E1YW5RQW51M3oxaVFQMkVESW9Yb2RtMG9Bb3M?oc=5",
-        "source": "매일일보",
-        "time": "2026-12-01T04:08:25.000Z",
         "isToday": false
       }
     ]
