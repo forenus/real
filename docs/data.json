@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:27:19.059Z",
+  "generatedAt": "2026-12-03T09:57:35.075Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T09:26:59.151Z",
+    "lastFetchedAt": "2026-12-03T09:57:07.681Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 111,
-      "recent24h": 559,
-      "frequent": 80,
-      "new": 13,
-      "fetchedAt": "2026-12-03T09:27:12.337Z"
+      "realtime": 117,
+      "recent24h": 557,
+      "frequent": 81,
+      "new": 14,
+      "fetchedAt": "2026-12-03T09:57:27.309Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 66건에서 90건으로 꾸준히 늘어 **12주 새 24건 증가**했고, 30일 전보다 7건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 움직이다 최근 주에 **10건으로 한 주 만에 4건 급증**해 30일 최고치를 기록했습니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 5,700만 원으로 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, 11월 10일 **역대 최고 7억 9,000만 원**이 나왔습니다. 다만 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 평균 호가 9억 9,800만 원과는 1억 원 가까운 차이가 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 7일 전보다 4건 늘었으며, 30일 최저 5건(11월 9일)에서 **최근 일주일 새 10건으로 급증**했습니다. 33평은 90건으로 12주 전 66건에서 **꾸준히 늘어 30일 전보다 7건 많은 수준**으로, 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 실거래는 5건, 평균 9억 300만 원으로 그전 30일(6건, 9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 1년 전 무렵 평균 6억 4,600만 원보다는 크게 높습니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 무렵 5억 3,900만 원 대비 높은 수준**이고 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T09:27:17.529Z"
+      "generatedAt": "2026-12-03T09:57:33.272Z"
     },
     "history": [
       {
@@ -22645,7 +22645,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-03T09:27:19.044Z",
+    "fetchedAt": "2026-12-03T09:57:34.816Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -22721,7 +22721,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-03T08:58:10.817Z",
+    "fetchedAt": "2026-12-03T09:57:35.072Z",
     "today": "2026-12-03",
     "items": [
       {
@@ -22774,6 +22774,13 @@
         "isToday": false
       },
       {
+        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
+        "source": "일간경인",
+        "time": "2026-12-01T09:17:00.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성 동탄2신도시~강남역 광역버스 신설 확정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wc3AtRmJVOG44aEN1ZWZYU0pRU1pvWThkaTVOUjViUGdUZlYtTXBWRWV1YS1vdjNVTDFNa2Utc1FVd01XTzQ2MmVqLXN5Nl9oNG96YlJETzlnZ2R3SElUUE9R?oc=5",
         "source": "경기신문",
@@ -22785,13 +22792,6 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40OVA5WVJHQUtSdWRvRXI3ME9IUlhFREVBb0w4bXRkZXVvSXBBMElSNVhRN1ZWUFlqX0VWTTkxWnZUd0t0cG1DNVBGY2h1VHMtYTdZSlI0b1lZQ0ZKWkJrdTFqWGhqd0RK?oc=5",
         "source": "경인매일",
         "time": "2026-12-01T07:00:41.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 신동 주민들 강남 출퇴근길 숨통…하루 40회 버스 달린다",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRYjVnd0czaHhNUk5vMkZDN3hxWTk2SW1zd0U2NmVzdzRaTjdnRFJzbVB1MzEwYXZaYzhtajhIalNpZEd0QWpIYXJZWnlHX3l2NUtMdG1MSmlpbEo1ZXdyWTZTRjRJQmRrSkNqN0lBWm_SAXRBVV95cUxNWVJHdmN1WWVBNXBiQU1zdXh0b01FQmNIUW5wb0ZpaUJSd0dNdEp5MDZKb0JGZFpyeXdXUml6Tl8wOEFENU9hNUZ4WnBNdks3WHNHeTh4dW9SVUF3UFpNblFhVC1tUk52S1Bmb0hpV2ZYZ0pNZw?oc=5",
-        "source": "주간한국",
-        "time": "2026-12-01T06:30:30.000Z",
         "isToday": false
       }
     ]
