@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:58:10.830Z",
+  "generatedAt": "2026-12-03T09:27:19.059Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-03",
-    "lastFetchedAt": "2026-12-03T08:57:07.199Z",
+    "lastFetchedAt": "2026-12-03T09:26:59.151Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 114,
-      "recent24h": 558,
-      "frequent": 81,
-      "new": 17,
-      "fetchedAt": "2026-12-03T08:56:58.567Z"
+      "realtime": 111,
+      "recent24h": 559,
+      "frequent": 80,
+      "new": 13,
+      "fetchedAt": "2026-12-03T09:27:12.337Z"
     },
     "prevDate": "2026-12-02",
     "rows": [
@@ -18056,10 +18056,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 90건으로 **꾸준히 늘어 30일 전보다 7건 많은 90건**이며, 최근 3주는 89~90건에서 횡보하고 있어 매도 물량이 쌓인 상태로 보입니다. 25평은 4~8건 사이를 오가다 이번 주 **10건으로 7일 전보다 4건 급증**해 30일 최고치를 기록했습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원)보다 크게 올랐고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷하게 **9억 원 안팎에서 횡보**하고 있으며, 층에 따라 8억 5,000만~9억 7,000만 원으로 폭이 넓습니다.",
+      "listing": "33평 매물은 최근 12주간 66건에서 90건으로 꾸준히 늘어 **12주 새 24건 증가**했고, 30일 전보다 7건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 움직이다 최근 주에 **10건으로 한 주 만에 4건 급증**해 30일 최고치를 기록했습니다.",
+      "real": "25평은 최근 30일 3건, 평균 7억 5,700만 원으로 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, 11월 10일 **역대 최고 7억 9,000만 원**이 나왔습니다. 다만 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 1,300만 원)과 비슷해 **9억 원 안팎에서 횡보**하는 모습이며, 평균 호가 9억 9,800만 원과는 1억 원 가까운 차이가 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-03T08:57:59.334Z"
+      "generatedAt": "2026-12-03T09:27:17.529Z"
     },
     "history": [
       {
@@ -22645,9 +22645,16 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-03T07:57:35.999Z",
+    "fetchedAt": "2026-12-03T09:27:19.044Z",
     "today": "2026-12-03",
     "items": [
+      {
+        "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-03T08:18:03.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eDRzTEZfOFN5MDhFQnBaNXJpTGJ6QlZPVkxpS3F1NDZsdk9sYXFxbHYtMTNYc1NkMmp6UFBFTDZIajBkOThqZHBYSlQxZndEUmFlWW1MMzlHMjBpUW4yNVZxc2NpVEVqck5v?oc=5",
@@ -22709,13 +22716,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
         "source": "충청뉴스큐",
         "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "17년만에…동탄트램 '착수'",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
-        "source": "매일경제",
-        "time": "2026-11-10T08:00:00.000Z",
         "isToday": false
       }
     ]
