@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:57:04.903Z",
+  "generatedAt": "2026-12-04T17:27:06.345Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-04T16:56:46.813Z",
+    "lastFetchedAt": "2026-12-04T17:26:46.260Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 51,
-      "recent24h": 426,
-      "frequent": 24,
-      "new": 17,
-      "fetchedAt": "2026-12-04T16:56:59.196Z"
+      "realtime": 44,
+      "recent24h": 428,
+      "frequent": 20,
+      "new": 15,
+      "fetchedAt": "2026-12-04T17:26:59.605Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18078,10 +18078,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 92건으로 **꾸준히 늘어 30일 최고치**를 기록해, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 1주 사이 **6건에서 10건으로 급증**했습니다. 두 평형 모두 전일 대비 변동은 없습니다.",
-      "real": "33평 최근 30일 실거래는 5건, 평균 **9억 300만 원으로 직전 30일(9억 2,000만 원)보다 소폭 낮아졌지만**, 1년 전 무렵(6억 4,400만 원)과 비교하면 크게 오른 수준입니다. 25평은 최근 30일 3건, 평균 7억 5,700만 원으로 **1년 전 무렵 5억 3,900만 원 대비 높아졌고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 66건에서 92건으로 **꾸준히 늘어 30일 최고치인 92건**을 기록하고 있어 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 마지막 주에 **10건으로 급증(30일 전 대비 +4건)**해 눈에 띄는 변화가 나타났습니다.",
+      "real": "25평은 최근 30일 3건, 평균 7억 5,700만 원에 거래되어 1년 전 무렵 평균 5억 3,900만 원보다 **2억 원 넘게 높은 수준**을 보이며, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준이며, **10월 28일 10억 원 최고가 이후 8억 5,000만~9억 7,000만 원 사이에서 횡보**하는 모습입니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T16:57:04.595Z"
+      "generatedAt": "2026-12-04T17:27:05.286Z"
     },
     "history": [
       {
@@ -21837,7 +21837,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T16:27:12.160Z",
+    "fetchedAt": "2026-12-04T17:27:06.285Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -21904,16 +21904,16 @@
         "isToday": false
       },
       {
-        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
-        "source": "충청뉴스큐",
-        "time": "2026-11-19T08:00:00.000Z",
+        "title": "17년만에…동탄트램 '착수'",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
+        "source": "매일경제",
+        "time": "2026-11-10T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T16:27:11.887Z",
+    "fetchedAt": "2026-12-04T17:27:06.344Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -21931,6 +21931,13 @@
         "isToday": false
       },
       {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-03T09:34:55.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 선정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcTY3MnlfdlBlOFVlYmVSSi1Tbk1HS2wtazBCS0R4LUl5WFItaWc4Smt5bVJWT1hIUklRc3ZZYlZPZGM1dl96SUIxYkxPdU5UOWduOWFmM2lCMzlzZV9BeENR?oc=5",
         "source": "경기신문",
@@ -21945,17 +21952,17 @@
         "isToday": false
       },
       {
-        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZVJabWVSbnpFaVk2MnZmQzg0Z2VReG4wY2w3Mzl5RXlMc2wxTG10RjRuWkZHMHJGdERxX1B4VXNoQ05nSVE4bmdWTVlrWXZwMWM3ajg3QS16ZzRveDFnMm9pQ2xRQ1hfVmc?oc=5",
-        "source": "탐사일보",
-        "time": "2026-12-03T07:03:11.000Z",
-        "isToday": false
-      },
-      {
         "title": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTTZ5X2hTUTNrVFpMcVhtdTU5UHBQNVhhRHlodE9sMWdnNGMwU01SZ0ZncThiRFRGbDZBTTVTUnhrZ2ZOQlo2NmpXOVQ2VWZDSXpUWjNR?oc=5",
         "source": "뉴스1",
         "time": "2026-12-03T06:17:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성동탄경찰서, 민·관·경 합동순찰 16차례 마무리…주민 체감 치안 강화",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUHlXWjRydmpfRHVEQjN2QVJIM0Z2MHZ6MlJESk56OGhLY3NMNTQzRlNZbFNVczJHRFA3a2owb3NPUVNnNkViOWFrV2Z2Z2V2VmVCSnowUFo5U2I5Y25oSGxWc1JOaE1lOG5v?oc=5",
+        "source": "프레시안",
+        "time": "2026-12-03T02:27:00.000Z",
         "isToday": false
       },
       {
@@ -21973,17 +21980,10 @@
         "isToday": false
       },
       {
-        "title": "화성 동탄2신도시~강남역 광역버스 신설 확정",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wc3AtRmJVOG44aEN1ZWZYU0pRU1pvWThkaTVOUjViUGdUZlYtTXBWRWV1YS1vdjNVTDFNa2Utc1FVd01XTzQ2MmVqLXN5Nl9oNG96YlJETzlnZ2R3SElUUE9R?oc=5",
-        "source": "경기신문",
-        "time": "2026-12-01T08:29:18.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시, 동탄2신도시 강남행 광역버스 확충···2027년 하반기 운행",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40OVA5WVJHQUtSdWRvRXI3ME9IUlhFREVBb0w4bXRkZXVvSXBBMElSNVhRN1ZWUFlqX0VWTTkxWnZUd0t0cG1DNVBGY2h1VHMtYTdZSlI0b1lZQ0ZKWkJrdTFqWGhqd0RK?oc=5",
-        "source": "경인매일",
-        "time": "2026-12-01T07:00:41.000Z",
+        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
+        "source": "일간경인",
+        "time": "2026-12-01T09:17:00.000Z",
         "isToday": false
       }
     ]
