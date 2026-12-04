@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:57:04.306Z",
+  "generatedAt": "2026-12-04T19:27:15.617Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-04T18:56:47.109Z",
+    "lastFetchedAt": "2026-12-04T19:26:50.615Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 21,
-      "recent24h": 428,
-      "frequent": 8,
-      "new": 9,
-      "fetchedAt": "2026-12-04T18:56:58.379Z"
+      "realtime": 17,
+      "recent24h": 425,
+      "frequent": 7,
+      "new": 7,
+      "fetchedAt": "2026-12-04T19:27:08.222Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18078,10 +18078,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 12주 동안 5~7건 사이에서 움직이다가 최근 **10건으로 늘어 30일 최고치**를 기록했습니다. 33평은 12주 전 66건에서 꾸준히 늘어 **오늘 92건으로 30일 전보다 7건 증가**했습니다. 두 평형 모두 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 5,700만 원으로, 1년 전 무렵(5억 3,900만 원)보다 **약 2억 원 높은 수준**입니다. 다만 거래가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 **그전 30일(9억 2,000만 원)과 비슷한 횡보 흐름**이며, 10월 28일 역대 최고 10억 원 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다.",
+      "listing": "33평 매물은 12주 전 66건에서 오늘 92건으로 **꾸준히 늘어 30일 최고치**를 기록해, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 만에 **6건에서 10건으로 급증**했습니다. 두 평형 모두 전일 대비 변화는 없습니다.",
+      "real": "33평 최근 30일 평균은 9억 300만 원(5건)으로 그전 30일 9억 2,000만 원과 비슷한 수준이며, 1년 전 무렵 6억 4,400만 원보다는 **약 2억 6,000만 원 높은 수준**을 유지하고 있습니다. 25평은 11월에 7억 1,000만~7억 9,000만 원에 3건이 거래되어 **상반기 5억~6억 원대에서 크게 올랐지만**, 거래 건수가 적어 평균이 흔들릴 수 있습니다. 두 평형 모두 평균 호가가 최근 실거래가보다 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T18:57:03.864Z"
+      "generatedAt": "2026-12-04T19:27:14.101Z"
     },
     "history": [
       {
@@ -21837,7 +21837,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T18:27:20.678Z",
+    "fetchedAt": "2026-12-04T19:27:15.615Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -21845,20 +21845,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
         "source": "경기신문",
         "time": "2026-12-03T08:18:03.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eDRzTEZfOFN5MDhFQnBaNXJpTGJ6QlZPVkxpS3F1NDZsdk9sYXFxbHYtMTNYc1NkMmp6UFBFTDZIajBkOThqZHBYSlQxZndEUmFlWW1MMzlHMjBpUW4yNVZxc2NpVEVqck5v?oc=5",
-        "source": "한국신용신문",
-        "time": "2026-12-01T07:21:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[신도시 광역철도, 어긋난 궤도] 건설비도 운영적자도 지자체 몫으로…동탄트램의 구조적 재정 부담",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscFhFYnFpNE1LSGNTbXoyWmZmV3hucDJ1Q2VxVE5JUzRJSXIxVXZiQUk3SDRpdnlOVHRLSkZNbG5CZ3pvcXpseGxidXE5MVVTUm16ekZQM2tTWld3aGJBdDZn?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-30T08:40:19.000Z",
         "isToday": false
       },
       {
@@ -21909,11 +21895,25 @@
         "source": "매일경제",
         "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
+      },
+      {
+        "title": "\"17년 기다림 끝에 첫 삽\"…화성시, 동탄 트램 우선시공분 착수",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kQkgydTloY0Y4NDlJUWFacXJiRWxvRldEUjlkODN6ZjVPSzlxdzJIVnZ4RTMtODhYZnR5SGl4cnZudW1OaWRuWmJUTTEwT1NqNWRJem9ub1I0Zw?oc=5",
+        "source": "파이낸셜뉴스",
+        "time": "2026-11-02T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "트램이 초래할 동탄신도시 지각변동…교통사각지대 서·남동탄 단지도 들썩",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mc054TEtsT0VGZEdjZTZadUR2UU1rVXA5NldNaEphcU9VWEpuemVNTGM1R1EtM1lQaVlaQjd1blpzRnFSMTdDalgxZHVvVFVWOExNWFZaSFNKQ3d0d1o4WXJON3dIdHpRbzgzSVQ5T3gzUzl4U1MwcjZld19ISG_SAXNBVV95cUxQYTZBb1h6bE9qZ0E1TkRfQUUxQWlnTG5rcXVXNFRvNzM1Q1Z2cTRiWldQc3lYbTRjd0h3LWRMcnNpUVhlZDdyNGZERUUyanByZHVZUEoteVcwYzU2bno0OXZRMW5Xd3Y2dHhCUWxTMjFjSzZB?oc=5",
+        "source": "땅집고",
+        "time": "2026-11-02T08:00:00.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T18:27:20.797Z",
+    "fetchedAt": "2026-12-04T19:27:15.613Z",
     "today": "2026-12-05",
     "items": [
       {
