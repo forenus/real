@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:58:02.086Z",
+  "generatedAt": "2026-12-04T02:29:08.798Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-04",
-    "lastFetchedAt": "2026-12-04T01:57:35.777Z",
+    "lastFetchedAt": "2026-12-04T02:28:30.460Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 99,
-      "recent24h": 505,
-      "frequent": 64,
-      "new": 11,
-      "fetchedAt": "2026-12-04T01:57:55.370Z"
+      "realtime": 106,
+      "recent24h": 510,
+      "frequent": 68,
+      "new": 12,
+      "fetchedAt": "2026-12-04T02:28:55.714Z"
     },
     "prevDate": "2026-12-03",
     "rows": [
@@ -18069,10 +18069,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 최근 12주간 5~7건 수준에서 횡보하다 이번 주 **10건으로 늘어 30일 최고치**를 기록했습니다(7일 전 대비 +4건). 33평은 12주 전 66건에서 **90건까지 꾸준히 증가**해 매도 물량이 점차 쌓이는 흐름으로 보이며, 최근 3주는 88~90건에서 다소 주춤한 모습입니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준이며, 1년 전 무렵(6억 4,300만 원)과 비교하면 **약 2억 6천만 원 높은 가격대**가 유지되고 있습니다. 25평은 최근 30일 3건, 평균 **7억 5,700만 원으로 1년 전(5억 3,900만 원)보다 크게 올랐고**, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 다만 25평은 거래 건수가 적어 층수 등에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "25평 매물은 12주간 5~7건 수준에서 움직이다 **최근 한 주 사이 10건으로 늘어** 30일 최고치를 기록했습니다. 33평은 **12주 전 66건에서 90건으로 꾸준히 증가**했고, 최근 3주는 88~90건에서 횡보하고 있습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 평균은 9억 300만 원(5건)으로 그전 30일 9억 2,000만 원보다 소폭 낮지만, **1년 전 무렵 6억 4,300만 원 대비 크게 오른 수준**입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로, **올해 상반기 5억 원대 후반에서 7억 원대로 올라섰습니다**. 다만 25평은 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T01:58:00.908Z"
+      "generatedAt": "2026-12-04T02:29:05.627Z"
     },
     "history": [
       {
@@ -19059,6 +19059,38 @@
       "relisted": [
         {
           "before": {
+            "no": "2665399314",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261202",
+            "desc": "",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 9,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665933476",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261204",
+            "desc": "전자계약가능 입주가능 488동 803호 84B 남서향 조망최고 특급매",
+            "bldg": "488동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 10,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2665620989",
             "pyeong": 33,
             "excl": 84,
@@ -19138,18 +19170,50 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2665891728",
+            "no": "2665933011",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 4,000",
             "floor": "13/15",
             "dir": "남서향",
             "confirm": "20261204",
-            "desc": "공실  정문상가인접동 잔금일협의가능  시에4대 강마루 중문 인테리어",
+            "desc": "전자계약가능 84B 남서향 시시템에어컨 4대 강마루 중문 등 인테리어",
             "bldg": "482동",
-            "realtor": "동탄부자공인중개사사무소",
+            "realtor": "포레탑공인중개사사무소",
             "firstSeen": "2026-09-10",
             "days": 85,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2665780613",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "2/15",
+            "dir": "남동향",
+            "confirm": "20261203",
+            "desc": "84A,입주,시에5대,중문,화장실2곳 수리,정원뷰,주인거주 집상태최상",
+            "bldg": "482동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-08",
+            "days": 86,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665933734",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "2/15",
+            "dir": "남동향",
+            "confirm": "20261204",
+            "desc": "전자계약가능 84A 남동향 입주가능 시스템에어컨5  집상태최고 조망굿 ",
+            "bldg": "482동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-09-08",
+            "days": 87,
             "beforeStart": false
           }
         },
@@ -19234,16 +19298,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2665891751",
+            "no": "2665934747",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 5,000",
             "floor": "9/15",
             "dir": "남동향",
             "confirm": "20261204",
-            "desc": "치동천,상록골프장뷰 잔금일 협의가능",
+            "desc": "전자계약가능 488동902호 84C 남동향 , 조망최고,입주민이 운영",
             "bldg": "488동",
-            "realtor": "동탄부자공인중개사사무소",
+            "realtor": "포레탑공인중개사사무소",
             "firstSeen": "2026-07-02",
             "days": 155,
             "beforeStart": false
@@ -19466,16 +19530,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665399314",
+          "no": "2665933476",
           "pyeong": 33,
           "excl": 84,
           "price": "9억",
           "floor": "8/15",
           "dir": "남서향",
-          "confirm": "20261202",
-          "desc": "",
+          "confirm": "20261204",
+          "desc": "전자계약가능 입주가능 488동 803호 84B 남서향 조망최고 특급매",
           "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-11-24",
           "days": 10,
           "beforeStart": false
@@ -20126,31 +20190,31 @@
           "beforeStart": false
         },
         {
-          "no": "2665891728",
+          "no": "2665933011",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "13/15",
           "dir": "남서향",
           "confirm": "20261204",
-          "desc": "공실  정문상가인접동 잔금일협의가능  시에4대 강마루 중문 인테리어",
+          "desc": "전자계약가능 84B 남서향 시시템에어컨 4대 강마루 중문 등 인테리어",
           "bldg": "482동",
-          "realtor": "동탄부자공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 85,
           "beforeStart": false
         },
         {
-          "no": "2665780613",
+          "no": "2665933734",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 3,000",
           "floor": "2/15",
           "dir": "남동향",
-          "confirm": "20261203",
-          "desc": "84A,입주,시에5대,중문,화장실2곳 수리,정원뷰,주인거주 집상태최상",
+          "confirm": "20261204",
+          "desc": "전자계약가능 84A 남동향 입주가능 시스템에어컨5  집상태최고 조망굿 ",
           "bldg": "482동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-09-08",
           "days": 87,
           "beforeStart": false
@@ -20351,16 +20415,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665891751",
+          "no": "2665934747",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "9/15",
           "dir": "남동향",
           "confirm": "20261204",
-          "desc": "치동천,상록골프장뷰 잔금일 협의가능",
+          "desc": "전자계약가능 488동902호 84C 남동향 , 조망최고,입주민이 운영",
           "bldg": "488동",
-          "realtor": "동탄부자공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-07-02",
           "days": 155,
           "beforeStart": false
@@ -22021,7 +22085,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T01:58:01.991Z",
+    "fetchedAt": "2026-12-04T02:29:08.797Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22097,7 +22161,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T01:58:02.085Z",
+    "fetchedAt": "2026-12-04T02:29:08.768Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22112,13 +22176,6 @@
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTmp0Y3JJbk1oeXphZHE2UDRveTZBdENNVU0tRi04VmFFMTRfTlZIQ1VBT1IxWnRNa2QwakRONEVvclk3SWdhX3REb25CWlIxbGs1czZkVEJhWkdnWUFpaWhZaHljLW1UR0JZSW5n?oc=5",
         "source": "국제뉴스",
         "time": "2026-12-03T14:11:03.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-03T09:34:55.000Z",
         "isToday": false
       },
       {
@@ -22150,6 +22207,13 @@
         "isToday": false
       },
       {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZVJabWVSbnpFaVk2MnZmQzg0Z2VReG4wY2w3Mzl5RXlMc2wxTG10RjRuWkZHMHJGdERxX1B4VXNoQ05nSVE4bmdWTVlrWXZwMWM3ajg3QS16ZzRveDFnMm9pQ2xRQ1hfVmc?oc=5",
+        "source": "탐사일보",
+        "time": "2026-12-03T01:03:10.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성 동탄구보건소, 동탄권 사업장 이동금연클리닉 운영",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZ01ZV2t6aDdJY2V4a3QzVHdoTFl0TzgyalRqT3laWXVkWXA5MWItQTlvcUU5M3Z6dXpBMGxNeFJmcmthS08zU0swY21NYzhfUXVBWWxHdkNsSE1INUp6RVNLNmo1aWw2RG5TVDVPam0?oc=5",
         "source": "인천일보",
@@ -22164,10 +22228,10 @@
         "isToday": false
       },
       {
-        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
-        "source": "일간경인",
-        "time": "2026-12-01T09:17:00.000Z",
+        "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yd0NGbjQtSFc5Y2VYdHFVN1F5WW50UFlzLVdFdl9RWG9DNjhLV08zYUl2X3M2T3I4X04tdzk3Q3RCTjZVSlhCQXVWV1BSWm0tdnRXZ1VqbTdwRV8wdzY3ZnlSaGU1S0g3SjA2TUdNQdIBc0FVX3lxTFBQUG9fUVNPYktOSjE3TXgtTWdmWDYwY21YakRYMEx6Smk2bFI2dUpYUlFZVk1BZDFKOUwwS3FxZ0xPNHg2VWZlbXk3QTYtcVN0OFNLaUFsQUNxZzE0aVJfOHgwekZxTFloSklHbzlHaGhzb2c?oc=5",
+        "source": "뉴스웍스",
+        "time": "2026-12-01T08:35:16.000Z",
         "isToday": false
       }
     ]
