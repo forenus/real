@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:57:07.393Z",
+  "generatedAt": "2026-12-04T18:27:20.802Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-04T17:56:47.618Z",
+    "lastFetchedAt": "2026-12-04T18:26:58.872Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 36,
-      "recent24h": 428,
-      "frequent": 13,
-      "new": 16,
-      "fetchedAt": "2026-12-04T17:57:00.372Z"
+      "realtime": 27,
+      "recent24h": 427,
+      "frequent": 11,
+      "new": 11,
+      "fetchedAt": "2026-12-04T18:27:13.734Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18078,10 +18078,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 **92건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 7건 많아 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**했습니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래돼 그전 30일(9억 2,000만 원)과 비슷한 수준을 유지했고, 1년 전 무렵 6억 4,400만 원보다는 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 3건이 평균 7억 5,700만 원에 거래되며 **1년 전 5억 3,900만 원보다 크게 올랐지만**, 거래 건수가 적어 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 **92건으로 꾸준히 늘어** 30일 내 최고치를 기록하고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**해 30일 최고치를 기록했습니다.",
+      "real": "33평은 최근 30일 5건의 평균이 **9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준**이며, 1년 전 무렵 평균 6억 4,400만 원보다는 크게 높습니다. 25평은 최근 30일 3건의 평균이 7억 5,700만 원으로 **1년 전 무렵(5억 3,900만 원) 대비 뚜렷하게 올랐고**, 11월에 역대 최고 7억 9,000만 원 거래도 있었습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T17:57:06.168Z"
+      "generatedAt": "2026-12-04T18:27:19.041Z"
     },
     "history": [
       {
@@ -21837,7 +21837,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T17:57:07.392Z",
+    "fetchedAt": "2026-12-04T18:27:20.678Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -21869,51 +21869,51 @@
         "isToday": false
       },
       {
-        "title": "경기도의회 신미숙 의원, 외국인노동자 지원사업 중단·동탄트램 지연 책임 추궁",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjNSZWV0eFJQc2tiRXRSc2pHbkdRZmRhMzM1VjdGOV95OU9SbjNLQW9hczlJampmX1F0VTV1NkVuX1VvYmc0cGlCNmg0RzF4Y2NqQkV0OExsRDdLR01jQ1g1WkVKT1VR?oc=5",
-        "source": "경인매일",
-        "time": "2026-11-20T08:00:00.000Z",
+        "title": "동탄 트램 우선시공분 착수…\"17년 기다림 끝에 첫 삽\"",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVkFuN3VYUzU5WUZNMDd5clJIUF96eXdqaGQxTFc4bE5SamNNb05nbUJrNEVpbDR3YnUzcWRWcnJSWnFvcXBscHFuOEpueEdEMkwtSU0xMWQteE9kQVVLSVl4TFhjd0RUSUJn?oc=5",
+        "source": "철도경제신문",
+        "time": "2026-11-04T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연...“경기도 약속 이행 책임져야”",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBLREx3S2Q1Y1Fqb3JzTkNzc1hoUWNMSWJNUW1lU1lySUxOb1VmcHNPMW1QYndlM1d1VWpEMml6aF9RRkE?oc=5",
-        "source": "성남포커스",
-        "time": "2026-11-19T09:03:00.000Z",
+        "title": "2031년 목표로 '동탄 트램' 첫 삽…서·남동탄 부동산 기대감",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUGFZc0ROVWIxT195amxDZzkwTGgwSlIzUFFwQ29adThOUTR1Q2JhX1hlVnlISGdxVk5CRmFTVGtEQ25GdkNaZGFuS0xpWlB4MjkwVGp4YWlVcklUWjhiN9IBeEFVX3lxTE5JaXRwY0luOEMxYXVqTHI4aEl0MmhPWC1qN1BRV3V4ckJPRVFIdDc2d2pmdXpYOVZFSVRscVBJc1ZWaU1XWEw2U1pfbDJtYTEtLW53OFFpeDNZUnB1ODQ2al8wakRqZW5FYXlEZnplMW8xX3MyV2hHXw?oc=5",
+        "source": "뉴시스",
+        "time": "2026-11-04T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "신미숙 경기도의원, 외국인노동자 지원센터 중단과 동탄트램 지연 지적",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYXRMWHV0TFV2NjJhWXM0aXN4M3VpN3dqb1cwdmxKZF94SC14YzZ0VGUySmdvb25wOE5yd1lSU005cXA0LWVFMHN0RldsZ29BWDRaTEs1ZjFqRDdCajFva01lRC0?oc=5",
-        "source": "매일일보",
-        "time": "2026-11-19T08:00:00.000Z",
+        "title": "17년 기다린 동탄 트램 첫삽..내년 8월 본공사 돌입",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUk1TllCMTV2WkJzSGhRbFNBLUNOSHBYX3kyeHcyZU9fZl93RGpBLTlmQ0FwYUJqaXc3cDB4a1ZHZ2NoYTBiNklaQy1SdzZnUXZJWnExR3k0blBHMTJmakNjNFA5UndKbHNDcWxzc2NjNjNjMkdqVFpabFZtNFBaVA?oc=5",
+        "source": "이데일리",
+        "time": "2026-11-03T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "신미숙 경기도의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연…“경기도 약속 이행 책임져야”",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoU2dGb1VndUJHS2hNVDBEMHR3eklxVHFqaDF5VjZEc2k0ckdXcWltY2hpUTlERnFoVXFSMTdTNWRzS3g0WVpWcHFjQmdkYTM0bk1zdGNZWUZKWTdPUXlJX25qd3ZMUQ?oc=5",
-        "source": "화성저널",
-        "time": "2026-11-19T08:00:00.000Z",
+        "title": "화성시, 동탄트램 실시설계·준비공사 착수…17년 만에 본궤도",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1a2FQamI5cGNiQ0F5WGdiVFJYeldVbUIxcHVCT0ZYUE5DbVlxZFZCYWtFQjZJTDU4WlFrTFVFaWpoQlhFZzhjRk1oQlNIYTBjYTZiZ0ItQnRPNnfSAWBBVV95cUxOd0J0M181WC1SbW5GV09iQTRwX3BncGNZeVJyOEJXODlkM3Brd0lqSnBxWGg5RFlScWFFQy1oeXJXTFdFdzA3TXpiUm5RaVVSajRIUHl5OGNPYkdOR2pkeWg?oc=5",
+        "source": "연합뉴스",
+        "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터 중단과 동탄트램 지연 문제 지적",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXVlZRaFFwaFdWNUZLMDlfMFk2WjV5NUFtMXBoT1ZaXzFINVNZYkxwa1htUHFSeVpraUhZQTU1eEFWSTBnMlFsY21qTV8?oc=5",
-        "source": "모닝투데이",
-        "time": "2026-11-19T08:00:00.000Z",
+        "title": "정명근 화성특례시장 “17년 기다림 끝”…동탄 트램 첫 삽",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCb3JTNUVJTUNpaUtuOXdNd0hNTDcxYlk3U3JqbHAzQmZvWWtrRGhQSHlFSnBpZnlJc2dCRGkxemk3OFhwckE1U1kyUFFrOHNNOGpJdA?oc=5",
+        "source": "이투데이",
+        "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "17년만에…동탄트램 '착수'",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
+        "title": "화성 동탄 트램 17년만에 첫삽",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmMi1fNGw5b1p4ZXpmS2RhNEZua1htVG9XbHVfdzh1RFBIWjdwZF9qdlFKQ0NGaXMwNDQtTTM0aTR5ZFNEOHhTT2o2SHZLMW1sZThtai1yRFk?oc=5",
         "source": "매일경제",
-        "time": "2026-11-10T08:00:00.000Z",
+        "time": "2026-11-02T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T17:57:07.389Z",
+    "fetchedAt": "2026-12-04T18:27:20.797Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -21931,13 +21931,6 @@
         "isToday": false
       },
       {
-        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-03T09:34:55.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 선정",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcTY3MnlfdlBlOFVlYmVSSi1Tbk1HS2wtazBCS0R4LUl5WFItaWc4Smt5bVJWT1hIUklRc3ZZYlZPZGM1dl96SUIxYkxPdU5UOWduOWFmM2lCMzlzZV9BeENR?oc=5",
         "source": "경기신문",
@@ -21952,17 +21945,17 @@
         "isToday": false
       },
       {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZVJabWVSbnpFaVk2MnZmQzg0Z2VReG4wY2w3Mzl5RXlMc2wxTG10RjRuWkZHMHJGdERxX1B4VXNoQ05nSVE4bmdWTVlrWXZwMWM3ajg3QS16ZzRveDFnMm9pQ2xRQ1hfVmc?oc=5",
+        "source": "탐사일보",
+        "time": "2026-12-03T07:03:11.000Z",
+        "isToday": false
+      },
+      {
         "title": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTTZ5X2hTUTNrVFpMcVhtdTU5UHBQNVhhRHlodE9sMWdnNGMwU01SZ0ZncThiRFRGbDZBTTVTUnhrZ2ZOQlo2NmpXOVQ2VWZDSXpUWjNR?oc=5",
         "source": "뉴스1",
         "time": "2026-12-03T06:17:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄경찰서, 민·관·경 합동순찰 16차례 마무리…주민 체감 치안 강화",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUHlXWjRydmpfRHVEQjN2QVJIM0Z2MHZ6MlJESk56OGhLY3NMNTQzRlNZbFNVczJHRFA3a2owb3NPUVNnNkViOWFrV2Z2Z2V2VmVCSnowUFo5U2I5Y25oSGxWc1JOaE1lOG5v?oc=5",
-        "source": "프레시안",
-        "time": "2026-12-03T02:27:00.000Z",
         "isToday": false
       },
       {
@@ -21980,10 +21973,17 @@
         "isToday": false
       },
       {
-        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
-        "source": "일간경인",
-        "time": "2026-12-01T09:17:00.000Z",
+        "title": "화성 동탄2신도시~강남역 광역버스 신설 확정",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wc3AtRmJVOG44aEN1ZWZYU0pRU1pvWThkaTVOUjViUGdUZlYtTXBWRWV1YS1vdjNVTDFNa2Utc1FVd01XTzQ2MmVqLXN5Nl9oNG96YlJETzlnZ2R3SElUUE9R?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-01T08:29:18.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시, 동탄2신도시 강남행 광역버스 확충···2027년 하반기 운행",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40OVA5WVJHQUtSdWRvRXI3ME9IUlhFREVBb0w4bXRkZXVvSXBBMElSNVhRN1ZWUFlqX0VWTTkxWnZUd0t0cG1DNVBGY2h1VHMtYTdZSlI0b1lZQ0ZKWkJrdTFqWGhqd0RK?oc=5",
+        "source": "경인매일",
+        "time": "2026-12-01T07:00:41.000Z",
         "isToday": false
       }
     ]
