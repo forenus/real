@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:57:10.405Z",
+  "generatedAt": "2026-12-04T10:27:14.279Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-04",
-    "lastFetchedAt": "2026-12-04T09:56:48.597Z",
+    "lastFetchedAt": "2026-12-04T10:26:46.970Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 83,
-      "recent24h": 468,
-      "frequent": 51,
-      "new": 16,
-      "fetchedAt": "2026-12-04T09:57:04.392Z"
+      "realtime": 81,
+      "recent24h": 461,
+      "frequent": 50,
+      "new": 17,
+      "fetchedAt": "2026-12-04T10:27:05.234Z"
     },
     "prevDate": "2026-12-03",
     "rows": [
@@ -18069,10 +18069,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 92건으로 30일 최고치를 기록했고, 최근 12주 동안 **66건에서 92건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 이번 주 **10건으로 급증**했으며, 7일 전보다 4건 늘었습니다. 두 평형 모두 매물이 늘어나는 방향이라 당분간 추이를 지켜볼 필요가 있어 보입니다.",
-      "real": "33평은 최근 30일 평균이 9억 300만 원(5건)으로 그전 30일 9억 2,000만 원과 비슷한 수준이지만, **1년 전 6억 4,300만 원 대비 크게 오른 상태**입니다. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 1년 전 5억 3,900만 원보다 높고, 11월 10일 **7억 9,000만 원으로 역대 최고**를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있고, 두 평형 모두 평균 호가가 최근 실거래가보다 4천~6천만 원가량 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 오늘 92건으로 30일 최고치를 기록했고, 최근 12주 동안 **66건에서 92건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 이번 주 **10건으로 늘어** 30일 전보다 4건 많아졌습니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 300만 원으로 직전 30일(9억 2,000만 원)과 비슷한 수준이며, **1년 전 무렵 평균 6억 4,300만 원보다 크게 높아졌습니다**. 25평은 최근 30일 3건 평균 7억 5,700만 원으로 **1년 전 5억 3,900만 원 대비 상승**했고, 11월 10일에는 역대 최고 7억 9,000만 원 거래도 있었습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T09:57:09.950Z"
+      "generatedAt": "2026-12-04T10:27:12.704Z"
     },
     "history": [
       {
@@ -22497,7 +22497,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T09:27:18.963Z",
+    "fetchedAt": "2026-12-04T10:27:14.258Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22573,7 +22573,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T09:27:19.084Z",
+    "fetchedAt": "2026-12-04T10:27:14.272Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22640,10 +22640,10 @@
         "isToday": false
       },
       {
-        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
-        "source": "일간경인",
-        "time": "2026-12-01T09:17:00.000Z",
+        "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yd0NGbjQtSFc5Y2VYdHFVN1F5WW50UFlzLVdFdl9RWG9DNjhLV08zYUl2X3M2T3I4X04tdzk3Q3RCTjZVSlhCQXVWV1BSWm0tdnRXZ1VqbTdwRV8wdzY3ZnlSaGU1S0g3SjA2TUdNQdIBc0FVX3lxTFBQUG9fUVNPYktOSjE3TXgtTWdmWDYwY21YakRYMEx6Smk2bFI2dUpYUlFZVk1BZDFKOUwwS3FxZ0xPNHg2VWZlbXk3QTYtcVN0OFNLaUFsQUNxZzE0aVJfOHgwekZxTFloSklHbzlHaGhzb2c?oc=5",
+        "source": "뉴스웍스",
+        "time": "2026-12-01T08:35:16.000Z",
         "isToday": false
       }
     ]
