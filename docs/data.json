@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:58:41.819Z",
+  "generatedAt": "2026-12-04T04:28:39.078Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15888,15 +15888,15 @@
       ]
     },
     "todayDate": "2026-12-04",
-    "lastFetchedAt": "2026-12-04T03:57:56.992Z",
+    "lastFetchedAt": "2026-12-04T04:27:47.115Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 99,
-      "recent24h": 490,
-      "frequent": 74,
-      "new": 10,
-      "fetchedAt": "2026-12-04T03:54:20.002Z"
+      "realtime": 105,
+      "recent24h": 489,
+      "frequent": 72,
+      "new": 15,
+      "fetchedAt": "2026-12-04T04:27:34.841Z"
     },
     "prevDate": "2026-12-03",
     "rows": [
@@ -18069,10 +18069,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 **90건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 몇 주는 88~91건 사이에서 다소 주춤한 모습입니다. 25평은 5~7건 수준을 유지하다 이번 주 **10건으로 급증**해 7일 전보다 4건 늘었고, 이는 30일 내 최고치입니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준이지만, **1년 전 무렵 6억 4,300만 원보다 크게 높은** 가격대입니다. 다만 거래 건수는 1년 전 무렵 32건에서 최근 30일 5건으로 줄었습니다. 25평은 최근 30일 3건, 평균 **7억 5,700만 원**으로 상반기 5억 원대 후반보다 높아졌고 11월 10일 7억 9,000만 원으로 역대 최고를 기록했으나, 거래가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "25평 매물은 12주간 5~7건 수준에서 머물다 최근 한 주 만에 **10건으로 늘어 30일 최고치**를 기록했습니다. 33평은 12주 전 66건에서 **꾸준히 늘어 현재 90건**으로, 최근 몇 주는 88~91건 사이에서 정체되는 모습입니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 300만 원으로 그 전 30일(9억 2,000만 원)보다 소폭 낮지만, 1년 전 무렵(6억 4,300만 원)과 비교하면 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 3건이 평균 7억 5,700만 원에 거래되어 **상반기 5억 후반대에서 7억대로 올라섰습니다**. 다만 25평은 거래가 적고 층별 편차가 커 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-04T03:58:40.970Z"
+      "generatedAt": "2026-12-04T04:28:32.355Z"
     },
     "history": [
       {
@@ -19251,6 +19251,38 @@
         },
         {
           "before": {
+            "no": "2665781596",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261203",
+            "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
+            "bldg": "486동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 71,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2665980833",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261204",
+            "desc": " 단지뷰 치동천뷰가 예쁘게나오며 접근성이편리한 로얄동 오전부터햇볕이들어옴",
+            "bldg": "486동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 72,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2665685828",
             "pyeong": 33,
             "excl": 84,
@@ -20196,16 +20228,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665781596",
+          "no": "2665980833",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "6/15",
           "dir": "남동향",
-          "confirm": "20261203",
-          "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
+          "confirm": "20261204",
+          "desc": " 단지뷰 치동천뷰가 예쁘게나오며 접근성이편리한 로얄동 오전부터햇볕이들어옴",
           "bldg": "486동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-09-23",
           "days": 72,
           "beforeStart": false
@@ -22181,7 +22213,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-04T03:28:53.454Z",
+    "fetchedAt": "2026-12-04T04:28:39.073Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22248,16 +22280,16 @@
         "isToday": false
       },
       {
-        "title": "17년만에…동탄트램 '착수'",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
-        "source": "매일경제",
-        "time": "2026-11-10T08:00:00.000Z",
+        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
+        "source": "충청뉴스큐",
+        "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-04T03:28:53.450Z",
+    "fetchedAt": "2026-12-04T04:28:39.076Z",
     "today": "2026-12-04",
     "items": [
       {
@@ -22272,6 +22304,13 @@
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTmp0Y3JJbk1oeXphZHE2UDRveTZBdENNVU0tRi04VmFFMTRfTlZIQ1VBT1IxWnRNa2QwakRONEVvclk3SWdhX3REb25CWlIxbGs1czZkVEJhWkdnWUFpaWhZaHljLW1UR0JZSW5n?oc=5",
         "source": "국제뉴스",
         "time": "2026-12-03T14:11:03.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-03T09:34:55.000Z",
         "isToday": false
       },
       {
@@ -22303,13 +22342,6 @@
         "isToday": false
       },
       {
-        "title": "화성동탄署, 16번의 밤길 순찰 대장정 마무리, 주민목소리 담은 ‘민‧관‧경 협력치안’ 한 획",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZVJabWVSbnpFaVk2MnZmQzg0Z2VReG4wY2w3Mzl5RXlMc2wxTG10RjRuWkZHMHJGdERxX1B4VXNoQ05nSVE4bmdWTVlrWXZwMWM3ajg3QS16ZzRveDFnMm9pQ2xRQ1hfVmc?oc=5",
-        "source": "탐사일보",
-        "time": "2026-12-03T01:03:10.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄구보건소, 동탄권 사업장 이동금연클리닉 운영",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZ01ZV2t6aDdJY2V4a3QzVHdoTFl0TzgyalRqT3laWXVkWXA5MWItQTlvcUU5M3Z6dXpBMGxNeFJmcmthS08zU0swY21NYzhfUXVBWWxHdkNsSE1INUp6RVNLNmo1aWw2RG5TVDVPam0?oc=5",
         "source": "인천일보",
@@ -22324,10 +22356,10 @@
         "isToday": false
       },
       {
-        "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yd0NGbjQtSFc5Y2VYdHFVN1F5WW50UFlzLVdFdl9RWG9DNjhLV08zYUl2X3M2T3I4X04tdzk3Q3RCTjZVSlhCQXVWV1BSWm0tdnRXZ1VqbTdwRV8wdzY3ZnlSaGU1S0g3SjA2TUdNQdIBc0FVX3lxTFBQUG9fUVNPYktOSjE3TXgtTWdmWDYwY21YakRYMEx6Smk2bFI2dUpYUlFZVk1BZDFKOUwwS3FxZ0xPNHg2VWZlbXk3QTYtcVN0OFNLaUFsQUNxZzE0aVJfOHgwekZxTFloSklHbzlHaGhzb2c?oc=5",
-        "source": "뉴스웍스",
-        "time": "2026-12-01T08:35:16.000Z",
+        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
+        "source": "일간경인",
+        "time": "2026-12-01T09:17:00.000Z",
         "isToday": false
       }
     ]
