@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:57:24.330Z",
+  "generatedAt": "2026-12-05T10:27:30.826Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-05T09:57:02.795Z",
+    "lastFetchedAt": "2026-12-05T10:27:04.015Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 228,
-      "recent24h": 609,
-      "frequent": 147,
-      "new": 39,
-      "fetchedAt": "2026-12-05T09:57:17.557Z"
+      "realtime": 233,
+      "recent24h": 617,
+      "frequent": 151,
+      "new": 41,
+      "fetchedAt": "2026-12-05T10:27:23.212Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18110,10 +18110,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 늘었고, 오늘 **92건으로 30일 최고치**를 기록해 매도 물량이 꾸준히 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 마지막 주에 **10건으로 급증**했으며, 7일 전보다 4건 많습니다. 두 평형 모두 평균 호가(25평 8억 3,600, 33평 9억 9,700)가 최근 실거래 평균보다 높게 형성되어 있습니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300으로 그전 30일(9억 2,000)과 비슷한 수준이지만, **1년 전 무렵 평균 6억 4,400보다 크게 오른** 상태입니다. 25평은 최근 30일 4건, 평균 7억 5,300으로 **1년 전 무렵 5억 3,900 대비 높은 수준**이며, 11월 10일 7억 9,000에 역대 최고가를 기록했습니다. 다만 25평은 거래 건수가 적고 그전 30일에는 거래가 없어 평균이 쉽게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 늘었고, 오늘 **92건으로 30일 최고치**를 기록해 매도 물량이 꾸준히 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**해 30일 최고치에 올랐습니다. 두 평형 모두 평균호가(25평 8억 3,600, 33평 9억 9,700)가 최근 실거래 평균보다 높게 형성되어 있습니다.",
+      "real": "25평은 최근 30일간 4건이 평균 7억 5,300에 거래되어 **1년 전 무렵 평균 5억 3,900보다 크게 높은 수준**이며, 11월 10일 7억 9,000으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 300으로 그전 30일(9억 2,000)과 비슷해 **9억 원대 초반에서 횡보**하는 모습이지만, 1년 전 무렵(6억 4,400)과 비교하면 높은 수준입니다. 다만 거래 건수가 4~5건으로 적어 층수에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T09:57:23.034Z"
+      "generatedAt": "2026-12-05T10:27:29.446Z"
     },
     "history": [
       {
@@ -22254,7 +22254,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T09:57:24.249Z",
+    "fetchedAt": "2026-12-05T10:27:30.825Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22330,7 +22330,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T09:57:24.329Z",
+    "fetchedAt": "2026-12-05T10:27:30.787Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22341,17 +22341,10 @@
         "isToday": true
       },
       {
-        "title": "“평온한 밤 뒤엔 평범하지 않은 수고가 있다”…화성특례시의회, 동탄 자율방범연합대 첫 수장 교체 축하",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NFVScVREeVZRRzE1c0NKLU9TZU9sYzFPeDJNSm96bmpKVjh5YjVHQkJuYTJCMEpxNWR6bEZzeW5yenYwYUtSMU5KYlZ6S0I5UU9DLU1ZNjRLcjFDa09PSkpwZ2VDQ2pXd2NF?oc=5",
-        "source": "경기타임스 e",
-        "time": "2026-12-05T08:05:47.000Z",
-        "isToday": true
-      },
-      {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임 축하",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anFaVklIbUlvQnpJMnZQcDlvb0pDc3M5eEtUaUZUb0luaUdoa2RCT0kzdUpSNEJud0tvd09KZlVpMkFZNTQ2VVJCZTJFbENfR28wc2Z1NWo5ZzByLUpaVFpEOXQtVENjZHJWMW5FWXrSAXRBVV95cUxOZmZpTnFjcGxqYmRIUTNtWXdaTkt5dnpQUE15NzYzUEx1VXZSZm9qZEF1Y2RzeDZBRWRlbFhWWlpZZFNjLVhVcWRtNkJmQ2JBY3BBM2lTMlJHMVBSLURWbV9KNVFpWDVkNkZndXVwVEpKcXRQSw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZmlOcWNwbGpiZEhRM21Zd1pOS3l2elBQTXk3NjNQTHVVdlJmb2pkQXVjZHN4NkFFZGVsWFZaWllkU2MtWFVxZG02QmZDYkFjcEEzaVMyUkcxUFItRFZtX0o1UWlYNWQ2Rmd1dXBUSkpxdFBL0gF0QVVfeXFMTmZmaU5xY3BsamJkSFEzbVl3Wk5LeXZ6UFBNeTc2M1BMdVV2UmZvamRBdWNkc3g2QUVkZWxYVlpaWWRTYy1YVXFkbTZCZkNiQWNwQTNpUzJSRzFQUi1EVm1fSjVRaVg1ZDZGZ3V1cFRKSnF0UEs?oc=5",
         "source": "이뉴스투데이",
-        "time": "2026-12-05T06:00:00.000Z",
+        "time": "2026-12-05T08:28:17.000Z",
         "isToday": true
       },
       {
@@ -22401,6 +22394,13 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUHlXWjRydmpfRHVEQjN2QVJIM0Z2MHZ6MlJESk56OGhLY3NMNTQzRlNZbFNVczJHRFA3a2owb3NPUVNnNkViOWFrV2Z2Z2V2VmVCSnowUFo5U2I5Y25oSGxWc1JOaE1lOG5v?oc=5",
         "source": "프레시안",
         "time": "2026-12-03T02:27:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄구보건소, 동탄권 사업장 이동금연클리닉 운영",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZ01ZV2t6aDdJY2V4a3QzVHdoTFl0TzgyalRqT3laWXVkWXA5MWItQTlvcUU5M3Z6dXpBMGxNeFJmcmthS08zU0swY21NYzhfUXVBWWxHdkNsSE1INUp6RVNLNmo1aWw2RG5TVDVPam0?oc=5",
+        "source": "인천일보",
+        "time": "2026-12-03T00:01:00.000Z",
         "isToday": false
       }
     ]
