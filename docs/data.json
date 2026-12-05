@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:57:25.058Z",
+  "generatedAt": "2026-12-05T23:27:18.812Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15892,15 +15892,15 @@
       ]
     },
     "todayDate": "2026-12-06",
-    "lastFetchedAt": "2026-12-05T22:57:00.970Z",
+    "lastFetchedAt": "2026-12-05T23:26:53.656Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 26,
-      "recent24h": 607,
-      "frequent": 12,
-      "new": 10,
-      "fetchedAt": "2026-12-05T22:57:18.597Z"
+      "realtime": 36,
+      "recent24h": 605,
+      "frequent": 19,
+      "new": 14,
+      "fetchedAt": "2026-12-05T23:27:10.755Z"
     },
     "prevDate": "2026-12-05",
     "rows": [
@@ -18099,10 +18099,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 91건으로 **꾸준히 늘어나는 흐름**이며, 30일 사이에도 85건에서 92건까지 올라 매도 물량이 쌓이는 모습으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 늘어** 30일 최고치를 기록했습니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래돼 그전 30일(9억 2,000만 원)과 비슷한 수준을 유지했으며, 1년 전 무렵 평균 6억 4,400만 원보다는 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래돼 상반기 5억 후반~6억 초반 거래보다 **크게 오른 수준**이지만, 거래 건수가 적어 평균이 흔들릴 수 있습니다. 두 평형 모두 평균 호가(25평 8억 3,600만 원, 33평 9억 9,700만 원)가 최근 실거래가보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 12주 전 66건에서 오늘 91건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 6건 많아 매도 물량이 쌓이고 있는 것으로 보입니다. 25평은 석 달 가까이 5~7건 수준에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 늘어** 30일 최고치를 기록했습니다.",
+      "real": "33평은 최근 30일 5건 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준이지만, 1년 전 무렵 평균 6억 4,400만 원과 비교하면 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 4건이 7억 1,000만~7억 9,000만 원에 거래되어 평균 7억 5,300만 원으로, 상반기 5억 후반~6억 초반 거래보다 **뚜렷하게 오른 가격대**를 보입니다. 다만 25평은 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T22:57:24.657Z"
+      "generatedAt": "2026-12-05T23:27:16.388Z"
     },
     "history": [
       {
@@ -21863,7 +21863,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T22:27:29.425Z",
+    "fetchedAt": "2026-12-05T23:27:18.808Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21939,9 +21939,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T22:27:29.267Z",
+    "fetchedAt": "2026-12-05T23:27:18.805Z",
     "today": "2026-12-06",
     "items": [
+      {
+        "title": "화성동탄자율방범연합대 제2대 연합대장 취임",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVEtZYTNFeVJOY0lWVjFwU2lxdzlsdjM4ZGFWRnRweVNPeDZMYUlKNDAwXzF5czFoZkZhenljQnlqdGhhVWpVblVuVl9FZTVVR2dxTUhUSnBmWTBSSFBBVUhOZy0xWWU3Nkdv0gFrQVVfeXFMTTNUS1lhM0V5Uk5jSVZWMXBTaXF3OWx2MzhkYVZGdHB5U094NkxhSUo0MDBfMXlzMWhmRmF6eWNCeWp0aGFValVuVW5WX0VlNVVHZ3FNSFRKcGZZMFJIUEFVSE5nLTFZZTc2R28?oc=5",
+        "source": "뉴스잡",
+        "time": "2026-12-05T21:38:51.000Z",
+        "isToday": true
+      },
       {
         "title": "화성특례시의회, 자율방범대 안전한 봉사환경 조성 뒷받침",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOU3hRdVB2YlJvdGJ0QVd0UExOTENrWWYwNGxsRS1MSGJFN3QyUUw0dWExR3p3LW9hZVVWWTRCX0E3TjRoWlV5UlA2TXJCR0pCRGpIOTB4RjU2Q2J2RUQwQlVNQ0lLTXZrT3RfaXdwUdIBb0FVX3lxTFBOU3hRdVB2YlJvdGJ0QVd0UExOTENrWWYwNGxsRS1MSGJFN3QyUUw0dWExR3p3LW9hZVVWWTRCX0E3TjRoWlV5UlA2TXJCR0pCRGpIOTB4RjU2Q2J2RUQwQlVNQ0lLTXZrT3RfaXdwUQ?oc=5",
@@ -21951,9 +21958,9 @@
       },
       {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04Mk9DTDVDMGVreG1oandTRWx3eFBOak44ZzNXMzN4T2tuX296Q0lKaHp4WEZyanE1eUxfdUJvekgycXo0c0pzY0RPYng0R0RWTXhlUlV6TUpSaklsQXNZSTR5dmRSWkU?oc=5",
-        "source": "일간대한뉴스",
-        "time": "2026-12-05T11:46:34.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zSkU2YU9PZ090UkZGN1pBWEdLNC1najdxSzJXTUFTRi1GZTFJN0d4NEpJbjdwR2dLSTBfc0FES1l4QXA5azlpMVoyLXAtZVVlLXhNR1ZuSmRrQ1ZXWC1XcW9pMNIBY0FVX3lxTE9zSkU2YU9PZ090UkZGN1pBWEdLNC1najdxSzJXTUFTRi1GZTFJN0d4NEpJbjdwR2dLSTBfc0FES1l4QXA5azlpMVoyLXAtZVVlLXhNR1ZuSmRrQ1ZXWC1XcW9pMA?oc=5",
+        "source": "뉴스인오늘",
+        "time": "2026-12-05T10:58:29.000Z",
         "isToday": false
       },
       {
@@ -22003,13 +22010,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZExOWnllODh4UldOaGcwRDdKdG9uamRmTjhidnd3Z1NFeS0tVXAyajZKMFhDX1RXUWh2Zm1Ba0ZwV0dsN2JURmxMOWZYZzA2TUUwYmZ3eVEtd09zTnZEYkxn?oc=5",
         "source": "경기신문",
         "time": "2026-12-03T07:57:26.000Z",
-        "isToday": false
-      },
-      {
-        "title": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTTZ5X2hTUTNrVFpMcVhtdTU5UHBQNVhhRHlodE9sMWdnNGMwU01SZ0ZncThiRFRGbDZBTTVTUnhrZ2ZOQlo2NmpXOVQ2VWZDSXpUWjNR?oc=5",
-        "source": "뉴스1",
-        "time": "2026-12-03T06:17:00.000Z",
         "isToday": false
       }
     ]
