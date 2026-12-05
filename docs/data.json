@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:57:13.669Z",
+  "generatedAt": "2026-12-05T02:29:18.596Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-05T01:56:52.157Z",
+    "lastFetchedAt": "2026-12-05T02:28:23.136Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 175,
-      "recent24h": 482,
-      "frequent": 112,
-      "new": 25,
-      "fetchedAt": "2026-12-05T01:57:06.891Z"
+      "realtime": 178,
+      "recent24h": 487,
+      "frequent": 114,
+      "new": 23,
+      "fetchedAt": "2026-12-05T02:24:55.837Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18110,10 +18110,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 늘어 **꾸준한 증가세**를 보였고, 오늘 92건으로 30일 최고치를 기록했습니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**했습니다. 두 평형 모두 매도 물량이 쌓이고 있는 것으로 보입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,300만원에 거래되어, 1년 전 무렵 평균 5억 3,900만원보다 **2억원 이상 높은 수준**입니다. 33평은 최근 30일 평균이 9억 300만원으로 그전 30일의 9억 2,000만원보다 **소폭 낮아졌습니다**. 다만 거래가 5건 안팎으로 적고 층별 가격 차이가 커서 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 늘었고, 오늘 **92건으로 30일 최고치**를 기록해 매도 물량이 꾸준히 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 마지막 주에 **10건으로 급증**해 7일 전보다 4건 많아졌습니다. 두 평형 모두 매물이 늘어나는 방향이라 당분간 추이를 지켜볼 필요가 있어 보입니다.",
+      "real": "33평은 최근 30일 5건의 평균이 9억 300만 원으로, 그전 30일(9억 2,000만 원)보다 소폭 낮지만 1년 전 무렵 6억 4,400만 원과 비교하면 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 4건의 평균이 7억 5,300만 원으로 1년 전 무렵 5억 3,900만 원보다 크게 올랐고, 11월 **7억 9,000만 원 역대 최고가**도 나왔습니다. 다만 25평은 거래 건수가 적어 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T01:57:12.309Z"
+      "generatedAt": "2026-12-05T02:29:10.977Z"
     },
     "history": [
       {
@@ -22190,7 +22190,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T01:57:13.667Z",
+    "fetchedAt": "2026-12-05T02:29:18.592Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22266,7 +22266,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T01:57:13.663Z",
+    "fetchedAt": "2026-12-05T02:29:18.454Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22326,17 +22326,17 @@
         "isToday": false
       },
       {
-        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
-        "source": "데일리경기신문",
-        "time": "2026-12-02T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄~서울 강남 광역버스 노선 생긴다",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTjQ0UkNpY0oyelE3NHpvWHM3X3o0SkMtYUl1UWtRaVZXLURJMXQySC1wMXpUSnNUOFBUY1RaT1piWVkwdThVY0R0N0pYWlJtbUxJY1dOVmhSalZwczJlYURVUktETG1xaUd5T21zSjl2QVZXdnfSAWZBVV95cUxOVWtMMFlLUlEwWU5yRDNITWJyZjdaNC04R1lDSFpuc21XbW9tV2I3WC01WE5vNW5McHFkdEoxbE96UVlpOVFVWTlqSkFhcjBBOTZwdWVaT2dsZVhRcGhsU01zWk1CNFE?oc=5",
         "source": "동아일보",
         "time": "2026-12-01T19:30:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "`동탄2신도시~신동~강남역` 향하는 광역버스 운행에 들어가",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSndweGFQU3J6TUg3NlpkcmN5N2ZGM3ZiRlhOcVU1QktYVGZ3cUFUaE9GbUpKRHRlQngtMlp5d1FNUEU3?oc=5",
+        "source": "일간경인",
+        "time": "2026-12-01T09:17:00.000Z",
         "isToday": false
       }
     ]
