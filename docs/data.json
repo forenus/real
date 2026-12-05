@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:27:21.130Z",
+  "generatedAt": "2026-12-05T19:57:32.944Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15892,15 +15892,15 @@
       ]
     },
     "todayDate": "2026-12-06",
-    "lastFetchedAt": "2026-12-05T19:26:57.458Z",
+    "lastFetchedAt": "2026-12-05T19:57:11.200Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
       "realtime": 17,
-      "recent24h": 602,
-      "frequent": 11,
-      "new": 4,
-      "fetchedAt": "2026-12-05T19:27:14.505Z"
+      "recent24h": 603,
+      "frequent": 12,
+      "new": 3,
+      "fetchedAt": "2026-12-05T19:57:26.670Z"
     },
     "prevDate": "2026-12-05",
     "rows": [
@@ -18099,10 +18099,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 91건으로, 최근 12주 동안 66건에서 **91건까지 꾸준히 늘어** 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 한 주 사이 **4건 늘어 10건**으로 30일 최고치를 기록했습니다.",
-      "real": "33평은 최근 30일 5건, 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,400만 원보다는 **약 2억 6천만 원 높은 가격대**가 유지되고 있습니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 상반기 5억 후반~6억 초반 거래보다 **7억 원대로 올라선 모습**입니다. 다만 25평은 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 91건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 6건 많아 매도 물량이 조금씩 쌓이는 것으로 보입니다. 25평은 12주간 4~7건 사이에서 횡보하다가 **최근 일주일 새 6건에서 10건으로 늘어** 30일 중 최고치 수준입니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래돼 **1년 전 무렵 평균 5억 3,900만 원보다 크게 오른 수준**입니다. 다만 거래 건수가 적어 평균이 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 **9억 원대 초반에서 횡보**하고 있으며, 10월 말 역대 최고 10억 원 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T19:27:19.986Z"
+      "generatedAt": "2026-12-05T19:57:31.692Z"
     },
     "history": [
       {
@@ -21863,7 +21863,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T19:27:21.129Z",
+    "fetchedAt": "2026-12-05T19:57:32.842Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21888,6 +21888,13 @@
         "isToday": false
       },
       {
+        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연...“경기도 약속 이행 책임져야”",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBLREx3S2Q1Y1Fqb3JzTkNzc1hoUWNMSWJNUW1lU1lySUxOb1VmcHNPMW1QYndlM1d1VWpEMml6aF9RRkE?oc=5",
+        "source": "성남포커스",
+        "time": "2026-11-19T09:03:00.000Z",
+        "isToday": false
+      },
+      {
         "title": "신미숙 경기도의원, 외국인노동자 지원센터 중단과 동탄트램 지연 지적",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYXRMWHV0TFV2NjJhWXM0aXN4M3VpN3dqb1cwdmxKZF94SC14YzZ0VGUySmdvb25wOE5yd1lSU005cXA0LWVFMHN0RldsZ29BWDRaTEs1ZjFqRDdCajFva01lRC0?oc=5",
         "source": "매일일보",
@@ -21909,24 +21916,10 @@
         "isToday": false
       },
       {
-        "title": "경기도, 외국인노동자 지원센터 중단·동탄트램 지연…신미숙 의원, 도정 신뢰도 문제 제기",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52cW45MldGZVJUOU5iSHZBZzlSMkI3TWJiVW1UdjYyd2FyWjA3Y1JOWjFXOEtsYnd0OHNJWE9MVjBmQmZrc0NBYWNRZVhROEFacWx3ZnN1RFdoaGlhYlE?oc=5",
-        "source": "충청뉴스큐",
-        "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "17년만에…동탄트램 '착수'",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SUV2VlUzMF9XUzhmVzJtdGxGUWRvbHlVNFU1Y2pXMUNhR1N3UHkwOHpmSVd2R2kwU1VBZXREZkY2OFdOQV83dDVaSElUUjNzbEpYR1lyWklxcVN2T2hJ?oc=5",
         "source": "매일경제",
         "time": "2026-11-10T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 트램 17년 만에 첫 삽…2031년 개통 목표",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNGtRVGpRWmx4NGNNUkQtTkJRNERuaXpEd1lqYW1iZC1jTFBGUHNtTDM2bDl1MXUtU195eUt1MTRpYUNJb0laMmkzWVJNUm0wMTIwS1l5VTNEN0VENGhma1JKTEdwVjQ3VDA1aXF3?oc=5",
-        "source": "OBS경인TV",
-        "time": "2026-11-07T08:00:00.000Z",
         "isToday": false
       },
       {
@@ -21935,11 +21928,18 @@
         "source": "화성신문",
         "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
+      },
+      {
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SNGJ2ajZxUmlPeEhfd0N0X2hNRWNDY2VNMG9kaVR5RnVGRzI3Z2Q4VVN5RWtKeVo5cW95dGFINGZOUQ?oc=5",
+        "source": "화성신문",
+        "time": "2026-11-06T08:00:00.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T19:27:21.045Z",
+    "fetchedAt": "2026-12-05T19:57:32.942Z",
     "today": "2026-12-06",
     "items": [
       {
