@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:57:25.709Z",
+  "generatedAt": "2026-12-05T22:27:29.429Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15892,15 +15892,15 @@
       ]
     },
     "todayDate": "2026-12-06",
-    "lastFetchedAt": "2026-12-05T21:57:02.590Z",
+    "lastFetchedAt": "2026-12-05T22:27:04.385Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 22,
-      "recent24h": 609,
-      "frequent": 14,
-      "new": 5,
-      "fetchedAt": "2026-12-05T21:57:18.697Z"
+      "realtime": 24,
+      "recent24h": 608,
+      "frequent": 12,
+      "new": 8,
+      "fetchedAt": "2026-12-05T22:27:21.996Z"
     },
     "prevDate": "2026-12-05",
     "rows": [
@@ -18099,10 +18099,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 91건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 6건 많아 매도 물량이 점차 쌓이는 것으로 보입니다. 25평은 5~7건 선에서 횡보하다가 최근 **일주일 새 4건 늘어 10건**으로 30일 최고치를 기록했습니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래돼 그전 30일(9억 2,000만 원)과 비슷한 수준이지만, **1년 전 무렵 평균 6억 4,400만 원보다 크게 오른** 상태입니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래돼 **1년 전 5억 3,900만 원 대비 높은 수준**을 보였습니다. 다만 25평은 거래 건수가 적어 층수 등에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "25평 매물은 12주간 4~7건 수준에서 횡보하다 최근 주에 **10건으로 급증**해 30일 최고치를 기록했습니다. 33평은 12주 전 66건에서 꾸준히 늘어 **오늘 91건으로 30일 전보다 6건 증가**했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 평균은 9억 300만원(5건)으로 그전 30일 9억 2,000만원보다 소폭 낮지만, **1년 전 6억 4,400만원 대비 크게 오른 수준**입니다. 25평은 최근 30일 4건 평균 7억 5,300만원으로 **1년 전 5억 3,900만원보다 높게 형성**됐으나, 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다. 두 평형 모두 평균 호가가 최근 실거래 평균보다 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T21:57:25.049Z"
+      "generatedAt": "2026-12-05T22:27:27.868Z"
     },
     "history": [
       {
@@ -21863,7 +21863,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T21:27:33.337Z",
+    "fetchedAt": "2026-12-05T22:27:29.425Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21923,15 +21923,15 @@
         "isToday": false
       },
       {
-        "title": "동탄 트램 첫 삽, 주민 숙원 이번엔 풀어지나!",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LQUlBb3hnaTZGeWlRZ3g1U1Bzc2JockFWOVIzVWJSNTBIWDhXTUQzUGpHRGZOVVh0dWV4NFBUOW9EQQ?oc=5",
-        "source": "화성신문",
-        "time": "2026-11-06T08:00:00.000Z",
+        "title": "화성 동탄 트램 17년 만에 첫 삽…2031년 개통 목표",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNGtRVGpRWmx4NGNNUkQtTkJRNERuaXpEd1lqYW1iZC1jTFBGUHNtTDM2bDl1MXUtU195eUt1MTRpYUNJb0laMmkzWVJNUm0wMTIwS1l5VTNEN0VENGhma1JKTEdwVjQ3VDA1aXF3?oc=5",
+        "source": "OBS경인TV",
+        "time": "2026-11-07T08:00:00.000Z",
         "isToday": false
       },
       {
-        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SNGJ2ajZxUmlPeEhfd0N0X2hNRWNDY2VNMG9kaVR5RnVGRzI3Z2Q4VVN5RWtKeVo5cW95dGFINGZOUQ?oc=5",
+        "title": "동탄 트램 첫 삽, 주민 숙원 이번엔 풀어지나!",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LQUlBb3hnaTZGeWlRZ3g1U1Bzc2JockFWOVIzVWJSNTBIWDhXTUQzUGpHRGZOVVh0dWV4NFBUOW9EQQ?oc=5",
         "source": "화성신문",
         "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
@@ -21939,7 +21939,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T21:27:33.356Z",
+    "fetchedAt": "2026-12-05T22:27:29.267Z",
     "today": "2026-12-06",
     "items": [
       {
