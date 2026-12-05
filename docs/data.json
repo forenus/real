@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:57:12.502Z",
+  "generatedAt": "2026-12-05T07:27:20.248Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-05T06:56:52.467Z",
+    "lastFetchedAt": "2026-12-05T07:26:55.767Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 90,
-      "recent24h": 492,
-      "frequent": 44,
-      "new": 26,
-      "fetchedAt": "2026-12-05T06:57:06.341Z"
+      "realtime": 120,
+      "recent24h": 519,
+      "frequent": 67,
+      "new": 25,
+      "fetchedAt": "2026-12-05T07:27:13.453Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18110,10 +18110,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 **꾸준히 늘어 30일 최고치인 92건**에 이르렀으며, 30일 전보다 7건 많습니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **10건으로 4건 급증**했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래되어 그전 30일(9억 2,000만 원)과 비슷한 수준이며, 1년 전 무렵 6억 4,400만 원보다 **약 2억 6천만 원 높은 수준**을 유지하고 있습니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 **1년 전 무렵 5억 3,900만 원보다 크게 오른** 모습이고, 11월 10일에는 역대 최고가 7억 9,000만 원도 나왔습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 늘어 **꾸준한 증가 흐름**을 보이고 있으며, 오늘 92건으로 30일 최고치를 기록했습니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 만에 **6건에서 10건으로 늘었습니다**. 두 평형 모두 매도 물량이 쌓이는 모습으로 보입니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 **1년 전 무렵(5억 3,900만 원)보다 크게 높은 수준**이며, 11월 10일에는 역대 최고가인 7억 9,000만 원이 나왔습니다. 33평은 최근 30일 평균 9억 300만 원으로 **그전 30일(9억 2,000만 원)보다 소폭 낮아졌고**, 10억 원 거래 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되었습니다. 거래 건수가 5건 안팎으로 적어 층수에 따라 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T06:57:12.172Z"
+      "generatedAt": "2026-12-05T07:27:19.111Z"
     },
     "history": [
       {
@@ -22190,7 +22190,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T06:30:14.346Z",
+    "fetchedAt": "2026-12-05T07:27:20.246Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22257,8 +22257,8 @@
         "isToday": false
       },
       {
-        "title": "동탄 트램 첫 삽, 주민 숙원 이번엔 풀어지나!",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LQUlBb3hnaTZGeWlRZ3g1U1Bzc2JockFWOVIzVWJSNTBIWDhXTUQzUGpHRGZOVVh0dWV4NFBUOW9EQQ?oc=5",
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SNGJ2ajZxUmlPeEhfd0N0X2hNRWNDY2VNMG9kaVR5RnVGRzI3Z2Q4VVN5RWtKeVo5cW95dGFINGZOUQ?oc=5",
         "source": "화성신문",
         "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
@@ -22266,7 +22266,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T06:30:17.401Z",
+    "fetchedAt": "2026-12-05T07:27:20.179Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22326,17 +22326,17 @@
         "isToday": false
       },
       {
-        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
-        "source": "데일리경기신문",
-        "time": "2026-12-02T08:00:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄~서울 강남 광역버스 노선 생긴다",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTjQ0UkNpY0oyelE3NHpvWHM3X3o0SkMtYUl1UWtRaVZXLURJMXQySC1wMXpUSnNUOFBUY1RaT1piWVkwdThVY0R0N0pYWlJtbUxJY1dOVmhSalZwczJlYURVUktETG1xaUd5T21zSjl2QVZXdnfSAWZBVV95cUxOVWtMMFlLUlEwWU5yRDNITWJyZjdaNC04R1lDSFpuc21XbW9tV2I3WC01WE5vNW5McHFkdEoxbE96UVlpOVFVWTlqSkFhcjBBOTZwdWVaT2dsZVhRcGhsU01zWk1CNFE?oc=5",
         "source": "동아일보",
         "time": "2026-12-01T19:30:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "[화성시 소식] '공사장 가설울타리' 공공디자인 공모전 시상·동탄2신도시~신동~강남역 광역버스 노선 신설 확정·동남아 하이브리드 시장개척단 '6만6000달러 수출계약'",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yd0NGbjQtSFc5Y2VYdHFVN1F5WW50UFlzLVdFdl9RWG9DNjhLV08zYUl2X3M2T3I4X04tdzk3Q3RCTjZVSlhCQXVWV1BSWm0tdnRXZ1VqbTdwRV8wdzY3ZnlSaGU1S0g3SjA2TUdNQdIBc0FVX3lxTFBQUG9fUVNPYktOSjE3TXgtTWdmWDYwY21YakRYMEx6Smk2bFI2dUpYUlFZVk1BZDFKOUwwS3FxZ0xPNHg2VWZlbXk3QTYtcVN0OFNLaUFsQUNxZzE0aVJfOHgwekZxTFloSklHbzlHaGhzb2c?oc=5",
+        "source": "뉴스웍스",
+        "time": "2026-12-01T08:35:16.000Z",
         "isToday": false
       }
     ]
