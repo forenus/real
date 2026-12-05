@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:57:16.306Z",
+  "generatedAt": "2026-12-05T09:27:13.367Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-05",
-    "lastFetchedAt": "2026-12-05T08:56:54.671Z",
+    "lastFetchedAt": "2026-12-05T09:26:49.531Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 216,
-      "recent24h": 591,
-      "frequent": 144,
-      "new": 34,
-      "fetchedAt": "2026-12-05T08:57:08.200Z"
+      "realtime": 221,
+      "recent24h": 599,
+      "frequent": 148,
+      "new": 35,
+      "fetchedAt": "2026-12-05T09:27:06.693Z"
     },
     "prevDate": "2026-12-04",
     "rows": [
@@ -18110,10 +18110,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 66건에서 92건으로 **꾸준히 늘어 30일 최고치인 92건**에 도달했으며, 30일 전보다 7건 많습니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**해 30일 최고치를 기록했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 **1년 전 무렵(5억 3,900만 원)보다 크게 높은 수준**이며, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 300만 원으로 직전 30일(9억 2,000만 원)보다 소폭 낮아졌지만, 10월 28일 10억 원 최고가 이후 **8억 5,000만~9억 7,000만 원 범위에서 등락**하고 있습니다. 두 평형 모두 거래 건수가 5건 이하로 적어 평균이 층수 등에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 66건에서 92건으로 **꾸준히 늘어 30일 최고치인 92건**을 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 급증**했습니다. 두 평형 모두 전일 대비 변동은 없습니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,300만원에 거래되어 **1년 전 무렵 평균 5억 3,900만원보다 크게 높은 수준**이며, 11월 10일 7억 9,000만원으로 역대 최고가를 기록했습니다. 33평은 최근 30일 평균이 9억 300만원으로 **그전 30일 9억 2,000만원보다 소폭 낮아졌고**, 10월 28일 10억원 최고가 이후 8억 5,000만원~9억 7,000만원 사이에서 거래되고 있습니다. 두 평형 모두 거래 건수가 적어 층수에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-05T08:57:15.682Z"
+      "generatedAt": "2026-12-05T09:27:12.058Z"
     },
     "history": [
       {
@@ -22254,7 +22254,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-05T08:27:37.935Z",
+    "fetchedAt": "2026-12-05T09:27:13.318Z",
     "today": "2026-12-05",
     "items": [
       {
@@ -22321,8 +22321,8 @@
         "isToday": false
       },
       {
-        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SNGJ2ajZxUmlPeEhfd0N0X2hNRWNDY2VNMG9kaVR5RnVGRzI3Z2Q4VVN5RWtKeVo5cW95dGFINGZOUQ?oc=5",
+        "title": "동탄 트램 첫 삽, 주민 숙원 이번엔 풀어지나!",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LQUlBb3hnaTZGeWlRZ3g1U1Bzc2JockFWOVIzVWJSNTBIWDhXTUQzUGpHRGZOVVh0dWV4NFBUOW9EQQ?oc=5",
         "source": "화성신문",
         "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
@@ -22330,14 +22330,21 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-05T08:27:37.928Z",
+    "fetchedAt": "2026-12-05T09:27:13.366Z",
     "today": "2026-12-05",
     "items": [
       {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfMUpfNFpRZThTUU5XbGpwaUVCcEtVNHVIYWdvR0ptbFRsWVBLM3NZVV8wUmw1c2d2ejNsSEhfTV91Q2xOc2tneFRaQTZ2WUdqek9IdjAtUzhIQmFicFlOLW5yeGdaUG1SQzUydHpn?oc=5",
-        "source": "서프라이즈뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaZTVMYkVVRFNfZnpBX3RvTDVnRVlTTkpad0UxVHdRUC1IZFdZWXhBVk9taTFqMHBxYjRQczZCZzRTSnZsS2g5ODExOEEybjRBMWllMmpyNDFKY0tKQVU0YVkzRTd6SC1qbjJJTDRfbw?oc=5",
+        "source": "뉴스파이어",
         "time": "2026-12-05T07:40:39.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임 축하",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kZ0FmTGY0QnAzd1pXOFQ1WHUydUphU1Q3SkZzeHFBRFRvVlZYaWMtVTg4Q29ndE11OFhOUEhsdXNlb200bDVfcFFCSVJ3eVB4azFYNy1NU0U5R3J3ZTFlLWc1cUlBNU0yZ0RKTjlGWFF2UdIBdEFVX3lxTE5mZmlOcWNwbGpiZEhRM21Zd1pOS3l2elBQTXk3NjNQTHVVdlJmb2pkQXVjZHN4NkFFZGVsWFZaWllkU2MtWFVxZG02QmZDYkFjcEEzaVMyUkcxUFItRFZtX0o1UWlYNWQ2Rmd1dXBUSkpxdFBL?oc=5",
+        "source": "이뉴스투데이",
+        "time": "2026-12-05T06:00:00.000Z",
         "isToday": true
       },
       {
@@ -22394,13 +22401,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZ01ZV2t6aDdJY2V4a3QzVHdoTFl0TzgyalRqT3laWXVkWXA5MWItQTlvcUU5M3Z6dXpBMGxNeFJmcmthS08zU0swY21NYzhfUXVBWWxHdkNsSE1INUp6RVNLNmo1aWw2RG5TVDVPam0?oc=5",
         "source": "인천일보",
         "time": "2026-12-03T00:01:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
-        "source": "데일리경기신문",
-        "time": "2026-12-02T08:00:00.000Z",
         "isToday": false
       }
     ]
