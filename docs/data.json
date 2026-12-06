@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:57:08.027Z",
+  "generatedAt": "2026-12-06T13:27:09.950Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15892,15 +15892,15 @@
       ]
     },
     "todayDate": "2026-12-06",
-    "lastFetchedAt": "2026-12-06T12:56:48.323Z",
+    "lastFetchedAt": "2026-12-06T13:26:50.698Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 90,
-      "recent24h": 417,
-      "frequent": 51,
-      "new": 17,
-      "fetchedAt": "2026-12-06T12:57:00.675Z"
+      "realtime": 101,
+      "recent24h": 426,
+      "frequent": 55,
+      "new": 21,
+      "fetchedAt": "2026-12-06T13:27:03.143Z"
     },
     "prevDate": "2026-12-05",
     "rows": [
@@ -18099,10 +18099,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 12주간 4~7건 수준에서 횡보하다가 **최근 한 주 사이 6건에서 10건으로 늘어** 30일 최고치를 기록했습니다. 33평은 **12주 전 66건에서 91건으로 꾸준히 증가**해 매도 물량이 점차 쌓이는 흐름으로 보입니다. 다만 33평은 최근 며칠 89~92건 사이에서 움직여 증가 속도는 다소 둔해진 모습입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래돼 **1년 전 무렵(5억 3,900만 원)보다 크게 높은 수준**이며, 11월 10일 2층 7억 9,000만 원으로 역대 최고를 찍었습니다. 33평은 최근 30일 평균 9억 300만 원으로 **그전 30일(9억 2,000만 원)보다 소폭 낮아졌고**, 10월 28일 10억 원 최고가 이후 8억 5,000만~9억 7,000만 원 사이에서 거래되고 있습니다. 두 평형 모두 거래 건수가 5건 이하라 층수에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 66건에서 오늘 91건으로 **꾸준히 증가하는 흐름**이며, 30일 전보다 6건 늘어 매도 물량이 쌓이고 있는 것으로 보입니다. 25평은 석 달 가까이 4~7건 수준을 유지하다가 최근 한 주 사이 **10건으로 4건 늘어** 30일 최고치를 기록했습니다.",
+      "real": "33평은 최근 30일 5건이 **평균 9억 300만 원**에 거래되어 그전 30일(9억 2,000만 원)과 비슷한 수준이며, 1년 전 무렵 평균 6억 4,400만 원보다는 크게 높습니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 1년 전 무렵(5억 3,900만 원)보다 **약 2억 원 높은 수준**이지만, 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-06T12:57:06.627Z"
+      "generatedAt": "2026-12-06T13:27:07.936Z"
     },
     "history": [
       {
@@ -21863,7 +21863,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-06T12:57:08.024Z",
+    "fetchedAt": "2026-12-06T13:27:09.949Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21939,7 +21939,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-06T12:57:07.964Z",
+    "fetchedAt": "2026-12-06T13:27:09.798Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21957,13 +21957,6 @@
         "isToday": true
       },
       {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrRU51Uk5FdUtXQVFuYWN4NHk4dEhOQkVlS3BUZnRGMGJzV0pycTJqQ0RuVk80a015ZHZhMjBSa1V1MWVkNnlFbkg0SE15MER4a09JUF9GUDJjS0FyeVN4VkREa0l5VGkyVEVz?oc=5",
-        "source": "투데이경제",
-        "time": "2026-12-06T11:11:16.000Z",
-        "isToday": true
-      },
-      {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ0U1Zk4wR0RCemFmcTVSMnl4SjQ5Wk1oZjE5ckZRNjFxT1prTjVvaGRza0xqTTJYSHAwaXNpN0R4b1VDWW9HSWIzZUNqSElxTEpFSXdJdXFPdHFWbmc0Q216RGxXeXFBSXVlZFUxOHpnUQ?oc=5",
         "source": "웹이코노미",
@@ -21975,6 +21968,20 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nWl83bUtYLTVoVFRTaTVzWDk0MU5UQnYzWmxQLWxnWFBfZVVrMzUxdHNvUlhmWjFBWGZiNThvQmpaOG5xMWZoYWRWanR4YU5hTXJlc2oxdGh3Y1hSeWQ1ajNB?oc=5",
         "source": "경인미래신문",
         "time": "2026-12-06T07:11:58.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yNzJhM1pFVzNTRHBqOE15LWhPUTVKMTB2bzNmeFEwSE8tYlBNS3dTN1Z4bHBtNmNmQ1BCSUdPTlo5SHdVbTFSSUFn?oc=5",
+        "source": "경기평화신문",
+        "time": "2026-12-06T03:45:00.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성동탄 자율방범연합대 새 নেতৃত্ব 출범…화성특례시의회 격려",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1ZEZZdGxDZGZDcE8taHg5ZEpsOThyOHV1UVJ2VndyNmZLdEJEVm1hemJIVW1vbUMyV25IcEEwMWhINjFiN3hTS1N3?oc=5",
+        "source": "미디어이슈",
+        "time": "2026-12-06T03:45:00.000Z",
         "isToday": true
       },
       {
@@ -21992,13 +21999,6 @@
         "isToday": false
       },
       {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임 축하",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZmlOcWNwbGpiZEhRM21Zd1pOS3l2elBQTXk3NjNQTHVVdlJmb2pkQXVjZHN4NkFFZGVsWFZaWllkU2MtWFVxZG02QmZDYkFjcEEzaVMyUkcxUFItRFZtX0o1UWlYNWQ2Rmd1dXBUSkpxdFBL0gF0QVVfeXFMTmZmaU5xY3BsamJkSFEzbVl3Wk5LeXZ6UFBNeTc2M1BMdVV2UmZvamRBdWNkc3g2QUVkZWxYVlpaWWRTYy1YVXFkbTZCZkNiQWNwQTNpUzJSRzFQUi1EVm1fSjVRaVg1ZDZGZ3V1cFRKSnF0UEs?oc=5",
-        "source": "이뉴스투데이",
-        "time": "2026-12-05T08:28:17.000Z",
-        "isToday": false
-      },
-      {
         "title": "“평온한 밤 뒤엔 평범하지 않은 수고가 있다”…화성특례시의회, 동탄 자율방범연합대 첫 수장 교체 축하",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91WDdKUHZrMVMtcm1SUWtsa2dudzZrOW9lZTYwMEhPeVVVam9VWVpXaDBLTXhZZTBPTzBTMnc5NlpvY1NoVTVPaGV2RTlyN3MtS1Y3QTNhdS12U1lnU1JVVWhkeTN3cXJiODBHNg?oc=5",
         "source": "경기타임스 e",
@@ -22006,10 +22006,10 @@
         "isToday": false
       },
       {
-        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 표창",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pMTZxVWdfZWNMYXloa2ZtOUt4N1lEZVVQUHlsVzFseElMSWNmZHRHUnBleUNEeUYyNXJFTGNZOXhxaGx2UHFOUFJZdlJDcHg5MnN6LXFTQXpoYS1UaS04SF9aSEc?oc=5",
-        "source": "매일일보",
-        "time": "2026-12-03T22:18:46.000Z",
+        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임 축하",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anFaVklIbUlvQnpJMnZQcDlvb0pDc3M5eEtUaUZUb0luaUdoa2RCT0kzdUpSNEJud0tvd09KZlVpMkFZNTQ2VVJCZTJFbENfR28wc2Z1NWo5ZzByLUpaVFpEOXQtVENjZHJWMW5FWXrSAXRBVV95cUxOZmZpTnFjcGxqYmRIUTNtWXdaTkt5dnpQUE15NzYzUEx1VXZSZm9qZEF1Y2RzeDZBRWRlbFhWWlpZZFNjLVhVcWRtNkJmQ2JBY3BBM2lTMlJHMVBSLURWbV9KNVFpWDVkNkZndXVwVEpKcXRQSw?oc=5",
+        "source": "이뉴스투데이",
+        "time": "2026-12-05T06:00:00.000Z",
         "isToday": false
       }
     ]
