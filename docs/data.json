@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:28:15.220Z",
+  "generatedAt": "2026-12-06T02:58:18.519Z",
   "collectUrl": "https://income-mpegs-finished-continually.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15892,15 +15892,15 @@
       ]
     },
     "todayDate": "2026-12-06",
-    "lastFetchedAt": "2026-12-06T02:27:36.736Z",
+    "lastFetchedAt": "2026-12-06T02:57:44.803Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 89,
+      "realtime": 95,
       "recent24h": 550,
       "frequent": 59,
-      "new": 17,
-      "fetchedAt": "2026-12-06T02:28:05.480Z"
+      "new": 22,
+      "fetchedAt": "2026-12-06T02:58:04.888Z"
     },
     "prevDate": "2026-12-05",
     "rows": [
@@ -18099,10 +18099,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 66건에서 오늘 91건으로 **꾸준히 증가하는 흐름**이며, 30일 전보다 6건 늘어 매도 물량이 점차 쌓이는 모습으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 **일주일 새 4건 늘어 10건**으로 30일 최고치를 기록했습니다.",
-      "real": "33평은 최근 30일 5건이 평균 9억 300만 원에 거래되어 그전 30일(9억 2,000만 원)과 비슷한 수준이며, 1년 전 무렵 6억 4,400만 원보다는 **약 2억 6천만 원 높은 수준**입니다. 25평은 최근 30일 4건이 평균 7억 5,300만 원에 거래되어 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, 11월 10일 7억 9,000만 원으로 **역대 최고가**를 기록했습니다. 다만 25평은 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 오늘 91건으로, 최근 12주간 66건에서 **91건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 한 주 사이 **6건에서 10건으로 늘어** 30일 최고치를 기록했습니다. 두 평형 모두 30일 전보다 매물이 많은 상태입니다.",
+      "real": "25평은 최근 30일간 4건이 평균 7억 5,300만 원에 거래되어 1년 전 무렵 평균 5억 3,900만 원보다 **약 2억 원 높은 수준**입니다. 33평은 최근 30일 평균 9억 300만 원으로 그전 30일(9억 2,000만 원)과 비슷한 수준을 유지하고 있으며, 1년 전 무렵 6억 4,400만 원보다는 크게 올랐지만 10월 말 10억 원 최고가 이후 **9억 원 안팎에서 횡보**하는 모습입니다. 다만 거래 건수가 적어 층에 따라 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-06T02:28:12.948Z"
+      "generatedAt": "2026-12-06T02:58:16.236Z"
     },
     "history": [
       {
@@ -21863,7 +21863,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-06T02:28:15.219Z",
+    "fetchedAt": "2026-12-06T02:58:18.517Z",
     "today": "2026-12-06",
     "items": [
       {
@@ -21939,9 +21939,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-06T02:28:15.216Z",
+    "fetchedAt": "2026-12-06T02:58:18.492Z",
     "today": "2026-12-06",
     "items": [
+      {
+        "title": "화성특례시 동탄 방범대 '2기' 출범… 기틀 닦은 초대 대장 떠나고 신동선 대장 바통",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBubzhoMDEtcXVOSUtCOEhLTWZuSWlic2x2XzNDWDJHUTlzMzhsT2lmMXkzX05sRUhkUE9IRlpwdDdVelJOQ0pHUkVTc1laaFMtZzU3c0lwYUJQWElHMWZ1SHNsQjJzWDBiQ3ktag?oc=5",
+        "source": "경기타임스 e",
+        "time": "2026-12-06T00:48:50.000Z",
+        "isToday": true
+      },
       {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vT182WjB4OHpuTmVNSTlWMXJvUWw5dkFTQ2Y0VlExaFhPMEZkOEN4X0FkdVc1RDYtX2RCcG11YW5EVllNVU9xUkpvNjR3d3NpYUNfVm15ZlhtandCLU52WWN4YjJjdw?oc=5",
@@ -22003,13 +22010,6 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAyd9IBckFVX3lxTFAzbmdjRWdqc1Y0RmtSUVA2cUFRQ0RKOVpBOGtVX3lUcDJjY2xhRDVOQnUyX0N2aFFwNzhwNGNzMERLLXMxTnlxVEdWMUFBekRxVS1GaGpMNlo2SXFIa3JMS1dDTlRvN0IycUtUbkhtenAydw?oc=5",
         "source": "뉴스 따옴",
         "time": "2026-12-03T09:34:55.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 선정",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcTY3MnlfdlBlOFVlYmVSSi1Tbk1HS2wtazBCS0R4LUl5WFItaWc4Smt5bVJWT1hIUklRc3ZZYlZPZGM1dl96SUIxYkxPdU5UOWduOWFmM2lCMzlzZV9BeENR?oc=5",
-        "source": "경기신문",
-        "time": "2026-12-03T08:31:58.000Z",
         "isToday": false
       }
     ]
