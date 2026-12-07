@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:57:39.295Z",
+  "generatedAt": "2026-12-07T03:27:40.418Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15876,15 +15876,15 @@
       ]
     },
     "todayDate": "2026-12-07",
-    "lastFetchedAt": "2026-12-07T02:57:17.367Z",
+    "lastFetchedAt": "2026-12-07T03:27:12.712Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 248,
-      "recent24h": 573,
-      "frequent": 188,
+      "realtime": 260,
+      "recent24h": 584,
+      "frequent": 197,
       "new": 24,
-      "fetchedAt": "2026-12-07T02:57:32.726Z"
+      "fetchedAt": "2026-12-07T03:27:30.524Z"
     },
     "prevDate": "2026-12-06",
     "rows": [
@@ -18096,10 +18096,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 오늘 10건으로 30일 전보다 4건, 7일 전보다 3건 늘었으며, 최근 12주 동안 5~7건 사이에서 횡보하다가 **마지막 주에 10건으로 급증**했습니다. 33평은 91건으로 30일 최고치(92건)에 근접해 있으며, **12주 전 68건에서 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 두 평형 모두 전일 대비 변동은 없습니다.",
-      "real": "25평은 최근 30일간 4건이 평균 7억 5,300만 원에 거래되어 **1년 전 무렵(5억 3,900만 원)보다 크게 높은 수준**이며, 11월 10일 7억 9,000만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 3건의 평균이 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)보다 소폭 올랐고, 10월 28일에 **역대 최고 10억 원**이 나왔습니다. 다만 최근 거래 건수가 적고 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커서 평균이 흔들릴 수 있습니다.",
+      "listing": "25평 매물은 오늘 10건으로 30일 전보다 4건, 7일 전보다 3건 늘었고, 12주간 5~7건 수준에서 횡보하다 **최근 한 주 사이 10건으로 급증**했습니다. 33평은 91건으로 **12주 전 68건에서 꾸준히 늘어** 30일 최고치(92건)에 근접해 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,300만원에 거래되어 **1년 전 무렵 평균 5억 3,900만원보다 크게 높은 수준**이며, 11월 10일 7억 9,000만원으로 역대 최고를 기록했습니다. 33평은 최근 30일 3건 평균 9억 2,200만원으로 그전 30일(7건, 9억 700만원)보다 소폭 올랐고, **1년 전 6억 4,500만원 대비 큰 폭의 상승**을 보이고 있습니다. 다만 최근 거래 건수가 적어 층별 가격 차이(8억 5,000만~9억 7,000만원)에 따라 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-07T02:57:38.701Z"
+      "generatedAt": "2026-12-07T03:27:36.604Z"
     },
     "history": [
       {
@@ -22187,7 +22187,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-07T02:27:44.022Z",
+    "fetchedAt": "2026-12-07T03:27:40.416Z",
     "today": "2026-12-07",
     "items": [
       {
@@ -22263,7 +22263,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-07T02:27:44.004Z",
+    "fetchedAt": "2026-12-07T03:27:40.249Z",
     "today": "2026-12-07",
     "items": [
       {
@@ -22274,17 +22274,10 @@
         "isToday": false
       },
       {
-        "title": "화성동탄자율방범연합대 제2대 연합대장 취임",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByd1J6OUZfRUU3akFsU3Jid3RRRW10S3JYSFlkOWxrT2pYM3MzNXRnMVlGWDQwMXB0Z3Z4V3MwbElQaHRZSTZQcUt6UTdjWExFUFlmV3FBS1JKaEVDSWE5VXFEMFg3LUxnVUVaWWhiMzJPdHpy?oc=5",
-        "source": "경기종합뉴스",
-        "time": "2026-12-06T11:55:38.000Z",
-        "isToday": false
-      },
-      {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ0U1Zk4wR0RCemFmcTVSMnl4SjQ5Wk1oZjE5ckZRNjFxT1prTjVvaGRza0xqTTJYSHAwaXNpN0R4b1VDWW9HSWIzZUNqSElxTEpFSXdJdXFPdHFWbmc0Q216RGxXeXFBSXVlZFUxOHpnUQ?oc=5",
-        "source": "웹이코노미",
-        "time": "2026-12-06T08:16:12.000Z",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxd9IBckFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxdw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-06T08:34:13.000Z",
         "isToday": false
       },
       {
@@ -22292,6 +22285,13 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nWl83bUtYLTVoVFRTaTVzWDk0MU5UQnYzWmxQLWxnWFBfZVVrMzUxdHNvUlhmWjFBWGZiNThvQmpaOG5xMWZoYWRWanR4YU5hTXJlc2oxdGh3Y1hSeWQ1ajNB?oc=5",
         "source": "경인미래신문",
         "time": "2026-12-06T07:11:58.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성동탄자율방범연합대 제2대 연합대장 취임",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVEtZYTNFeVJOY0lWVjFwU2lxdzlsdjM4ZGFWRnRweVNPeDZMYUlKNDAwXzF5czFoZkZhenljQnlqdGhhVWpVblVuVl9FZTVVR2dxTUhUSnBmWTBSSFBBVUhOZy0xWWU3Nkdv0gFrQVVfeXFMTTNUS1lhM0V5Uk5jSVZWMXBTaXF3OWx2MzhkYVZGdHB5U094NkxhSUo0MDBfMXlzMWhmRmF6eWNCeWp0aGFValVuVW5WX0VlNVVHZ3FNSFRKcGZZMFJIUEFVSE5nLTFZZTc2R28?oc=5",
+        "source": "뉴스잡",
+        "time": "2026-12-05T21:38:51.000Z",
         "isToday": false
       },
       {
