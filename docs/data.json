@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:27:02.930Z",
+  "generatedAt": "2026-12-07T01:57:12.544Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15202,7 +15202,7 @@
         },
         {
           "name": "472동",
-          "count": 11,
+          "count": 12,
           "real": {
             "count": 11,
             "manual": 1,
@@ -15234,9 +15234,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 11,
-              "price": 96500,
-              "priceText": "9억 6,500"
+              "count": 12,
+              "price": 96208,
+              "priceText": "9억 6,200"
             }
           ]
         },
@@ -15876,15 +15876,15 @@
       ]
     },
     "todayDate": "2026-12-07",
-    "lastFetchedAt": "2026-12-07T01:26:43.829Z",
+    "lastFetchedAt": "2026-12-07T01:56:53.131Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 195,
-      "recent24h": 546,
-      "frequent": 160,
-      "new": 11,
-      "fetchedAt": "2026-12-07T01:26:56.513Z"
+      "realtime": 225,
+      "recent24h": 563,
+      "frequent": 178,
+      "new": 17,
+      "fetchedAt": "2026-12-07T01:57:06.083Z"
     },
     "prevDate": "2026-12-06",
     "rows": [
@@ -15907,9 +15907,9 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 91,
-        "today": 91,
-        "diff": 0,
-        "avgPrice": "9억 9,700",
+        "today": 92,
+        "diff": 1,
+        "avgPrice": "9억 9,600",
         "realPrice": "9억 7,000",
         "realCount": 1,
         "realDays": 10,
@@ -16448,7 +16448,7 @@
             92,
             92,
             91,
-            91
+            92
           ]
         }
       ],
@@ -16619,7 +16619,7 @@
         102,
         102,
         101,
-        101
+        102
       ]
     },
     "realChart": {
@@ -18096,10 +18096,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 오늘 10건으로 30일 전보다 4건, 7일 전보다 3건 늘었습니다. 최근 12주 동안 5~7건 사이에서 횡보하다가 **마지막 주에 10건으로 급증**했습니다. 33평은 91건으로 12주 전 68건에서 **꾸준히 늘어 30일 최고치에 근접**해 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,300만원에 거래되어 **1년 전 무렵 평균 5억 3,900만원보다 크게 높은 수준**입니다. 다만 그전 30일에는 거래가 없었고 표본이 적어 평균이 흔들릴 수 있습니다. 33평은 최근 30일 평균 9억 2,200만원(3건)으로 그전 30일 9억 700만원보다 소폭 올랐으며, **10월 28일 역대 최고 10억 이후 8억 5,000만~9억 7,000만원 사이**에서 거래되고 있습니다.",
+      "listing": "25평 매물은 12주간 5~7건 수준에서 횡보하다가 최근 **10건으로 급증**해 30일 최저(5건, 11월 9일)의 두 배가 됐습니다. 33평은 12주 전 68건에서 꾸준히 늘어 **92건으로 30일 최고치**를 기록 중이며, 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "25평 최근 30일 실거래 평균은 7억 5,300만원(4건)으로, 1년 전 무렵 5억 3,900만원보다 **약 2억 1,400만원 높은 수준**이며 11월 10일 7억 9,000만원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만원(3건)으로 그전 30일(9억 700만원, 7건)보다 소폭 올랐고, 1년 전 6억 4,500만원 대비 **크게 상승한 흐름**입니다. 다만 최근 거래 건수가 적어 층에 따라 8억 5,000만원~9억 7,000만원으로 편차가 커, 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-07T01:27:01.475Z"
+      "generatedAt": "2026-12-07T01:57:11.220Z"
     },
     "history": [
       {
@@ -18768,7 +18768,7 @@
       },
       {
         "date": "2026-12-07",
-        "total": 101
+        "total": 102
       }
     ]
   },
@@ -19126,7 +19126,23 @@
       "todayDate": "2026-12-07",
       "prevDate": "2026-12-06",
       "pyeong": 33,
-      "added": [],
+      "added": [
+        {
+          "no": "2666366460",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 3,000",
+          "floor": "고/25",
+          "dir": "남동향",
+          "confirm": "20261207",
+          "desc": "숲세권 산조망,월세승계조건",
+          "bldg": "472동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-07",
+          "days": 0,
+          "beforeStart": false
+        }
+      ],
       "sold": [],
       "relisted": [
         {
@@ -19195,6 +19211,21 @@
         }
       ],
       "current": [
+        {
+          "no": "2666366460",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 3,000",
+          "floor": "고/25",
+          "dir": "남동향",
+          "confirm": "20261207",
+          "desc": "숲세권 산조망,월세승계조건",
+          "bldg": "472동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-07",
+          "days": 0,
+          "beforeStart": false
+        },
         {
           "no": "2666003128",
           "pyeong": 33,
@@ -21931,7 +21962,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-07T01:27:02.899Z",
+    "fetchedAt": "2026-12-07T01:57:12.542Z",
     "today": "2026-12-07",
     "items": [
       {
@@ -21960,13 +21991,6 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjNSZWV0eFJQc2tiRXRSc2pHbkdRZmRhMzM1VjdGOV95OU9SbjNLQW9hczlJampmX1F0VTV1NkVuX1VvYmc0cGlCNmg0RzF4Y2NqQkV0OExsRDdLR01jQ1g1WkVKT1VR?oc=5",
         "source": "경인매일",
         "time": "2026-11-20T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "경기도의회 신미숙 의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연...“경기도 약속 이행 책임져야”",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBLREx3S2Q1Y1Fqb3JzTkNzc1hoUWNMSWJNUW1lU1lySUxOb1VmcHNPMW1QYndlM1d1VWpEMml6aF9RRkE?oc=5",
-        "source": "성남포커스",
-        "time": "2026-11-19T09:03:00.000Z",
         "isToday": false
       },
       {
@@ -22003,20 +22027,20 @@
         "source": "화성신문",
         "time": "2026-11-06T08:00:00.000Z",
         "isToday": false
+      },
+      {
+        "title": "신미숙 경기도의원, 동탄트램 우선시공 착수 환영",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SNGJ2ajZxUmlPeEhfd0N0X2hNRWNDY2VNMG9kaVR5RnVGRzI3Z2Q4VVN5RWtKeVo5cW95dGFINGZOUQ?oc=5",
+        "source": "화성신문",
+        "time": "2026-11-06T08:00:00.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-07T01:27:02.925Z",
+    "fetchedAt": "2026-12-07T01:57:12.225Z",
     "today": "2026-12-07",
     "items": [
-      {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FNFR3WkpqS3ZwSTd6a24xV3BNc1F3R2JCSGJLRlJNVzZ2Q1hzaWl6VFRnSV9hRU1ZdGF4cXA1RGxvenlSMXY3cTlJR1dkTy15?oc=5",
-        "source": "경남포스트",
-        "time": "2026-12-07T00:04:00.000Z",
-        "isToday": true
-      },
       {
         "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVHdSVnBYUHdMdHYzZDc3Mm5FRDA5LXNMQ3ZTcHpJT2dSem9hLU8xWUNpdENrOXl0WnlKNV9PakVvTll6LXpiRnRZQ3hGN1Q3WF9BeXVPTmZLLWV4NUpEeHhub20?oc=5",
@@ -22078,6 +22102,13 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pMTZxVWdfZWNMYXloa2ZtOUt4N1lEZVVQUHlsVzFseElMSWNmZHRHUnBleUNEeUYyNXJFTGNZOXhxaGx2UHFOUFJZdlJDcHg5MnN6LXFTQXpoYS1UaS04SF9aSEc?oc=5",
         "source": "매일일보",
         "time": "2026-12-03T22:18:46.000Z",
+        "isToday": false
+      },
+      {
+        "title": "진보당 화성, 동탄서 전작권 환수 서명운동…군사주권 회복 촉구",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTmp0Y3JJbk1oeXphZHE2UDRveTZBdENNVU0tRi04VmFFMTRfTlZIQ1VBT1IxWnRNa2QwakRONEVvclk3SWdhX3REb25CWlIxbGs1czZkVEJhWkdnWUFpaWhZaHljLW1UR0JZSW5n?oc=5",
+        "source": "국제뉴스",
+        "time": "2026-12-03T14:11:03.000Z",
         "isToday": false
       }
     ]
