@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:26:58.342Z",
+  "generatedAt": "2026-12-08T02:57:35.791Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T02:26:47.515Z",
+    "lastFetchedAt": "2026-12-08T02:57:11.802Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 251,
-      "recent24h": 667,
-      "frequent": 153,
-      "new": 47,
-      "fetchedAt": "2026-12-08T02:23:30.077Z"
+      "realtime": 266,
+      "recent24h": 670,
+      "frequent": 158,
+      "new": 48,
+      "fetchedAt": "2026-12-08T02:57:28.193Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 꾸준히 늘어 **오늘 92건으로 30일 최고치**를 기록했으며, 30일 전보다 7건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **7건에서 10건으로 늘어** 눈에 띄는 증가를 보였습니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100에 거래되어 1년 전 무렵(5억 3,900)보다 크게 올랐고, 12월 5일 **7억 9,500으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 700)보다 소폭 높지만, 건수가 7건에서 **3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 호가(25평 8억 3,600, 33평 9억 9,600)가 실거래 평균보다 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 68건에서 92건으로 늘어 **꾸준한 증가 흐름**을 보이고 있으며, 오늘 92건으로 30일 최고치를 기록했습니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **7건에서 10건으로 늘어** 30일 최고 수준입니다. 두 평형 모두 매도 물량이 점차 쌓이고 있는 것으로 보입니다.",
+      "real": "25평은 최근 30일 5건이 **평균 7억 6,100**에 거래되어 1년 전 무렵(5억 3,900)보다 크게 높고, 12월 5일 7억 9,500으로 역대 최고를 경신했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 700)보다 소폭 올랐고, 1년 전 무렵 6억 4,600과 비교하면 **상승 폭이 뚜렷합니다**. 다만 최근 거래가 3건에 불과하고 층에 따라 8억 5,000~9억 7,000으로 편차가 커 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T02:26:56.581Z"
+      "generatedAt": "2026-12-08T02:57:34.428Z"
     },
     "history": [
       {
@@ -19147,6 +19147,38 @@
       "relisted": [
         {
           "before": {
+            "no": "2666500618",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "급매. 전면동, 탁트인 치동천 뷰, 입주가. 로얄동호수, 일조권굿",
+            "bldg": "488동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 13,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666685472",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 14,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2666486933",
             "pyeong": 33,
             "excl": 84,
@@ -19226,16 +19258,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2666689205",
+            "no": "2666703438",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 1,000",
             "floor": "13/15",
             "dir": "남서향",
             "confirm": "20261208",
-            "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
+            "desc": "공실, 늦은잔금가능, 최신 시에4대, 강마루, 중문 등 깔끔한 인테리어",
             "bldg": "482동",
-            "realtor": "포레너스유성공인중개사사무소",
+            "realtor": "예스포레너스공인중개사사무소",
             "firstSeen": "2026-09-10",
             "days": 89,
             "beforeStart": false
@@ -19614,16 +19646,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666500618",
+          "no": "2666685472",
           "pyeong": 33,
           "excl": 84,
           "price": "9억",
           "floor": "8/15",
           "dir": "남서향",
-          "confirm": "20261207",
-          "desc": "급매. 전면동, 탁트인 치동천 뷰, 입주가. 로얄동호수, 일조권굿",
+          "confirm": "20261208",
+          "desc": "",
           "bldg": "488동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-11-24",
           "days": 14,
           "beforeStart": false
@@ -20244,16 +20276,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666689205",
+          "no": "2666703438",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 1,000",
           "floor": "13/15",
           "dir": "남서향",
           "confirm": "20261208",
-          "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
+          "desc": "공실, 늦은잔금가능, 최신 시에4대, 강마루, 중문 등 깔끔한 인테리어",
           "bldg": "482동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 89,
           "beforeStart": false
@@ -22169,14 +22201,14 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T02:26:58.341Z",
+    "fetchedAt": "2026-12-08T02:57:35.790Z",
     "today": "2026-12-08",
     "items": [
       {
         "title": "오문섭 화성특례시의회 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15QS1UanF1UG16Z3RTN3JJREtwNWZWQmlUUkZlRV9wZnYwS1NzdDA1UGRFUGVFYmVaU0hMNjliV1g1MFZ4UUNSek5keFIxYlF6WWtWa0thMlBDMUdZRkVTYkVIQ1g0dw?oc=5",
-        "source": "화성저널",
-        "time": "2026-12-08T01:48:33.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hWmZ3ZDI3RW9QSXlFdVhHdVVLNHVxMHU0dkxPYzBvQXJ3eW1YdUtNVFIweHllZnU1ZktMc2ZGbXRteHZHWGYyRmliQ2tQWkQxamxNSzc5eTlUb1phZjNWMTY3bjhiRl82?oc=5",
+        "source": "경기시사투데이",
+        "time": "2026-12-08T01:38:09.000Z",
         "isToday": true
       },
       {
@@ -22245,9 +22277,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T02:26:58.309Z",
+    "fetchedAt": "2026-12-08T02:57:35.782Z",
     "today": "2026-12-08",
     "items": [
+      {
+        "title": "팀홀튼, 화성 동탄에 첫 매장…경기 남부 출점 확대",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QUFRfa2RDYXEzUDhobTJfQWdyQ1BaY0ZRMHMtT3ZwZUdnNVRJRmxhdGR0RTdZSC1jVDVHTWRCWFJYTGJIbkdmU0NkWmswNFVvVWJLVVlKaVlRVUFjT1NYbGNXUkZlYzA0c0pPZW1WazRyV1ZGeXFMMjBR?oc=5",
+        "source": "로이슈",
+        "time": "2026-12-08T02:50:55.000Z",
+        "isToday": true
+      },
       {
         "title": "팀홀튼, 화성 동탄에 첫 매장…연내 국내 50호점 목표",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yWTR5VEtobnp0S0Y4VXNvcnNlVHZNYUctVjFfWkZTblZVMjBxVUt5R1R1UU9SZkgwd2t2WEhRYWlrME5jd2NmN1pGM09La3VMQktVSm5qeHVvbzDSAWBBVV95cUxPdWQ1OFphczFJdjJfakRiN1RMQWcwRm8teHdDV2JENFlhWnd1MkIyVVBTSGhXdWlESDNyUnBpS0lzY0tDNXBfb0w2Q3NJd3I3aWozWl9iTXlMVGNFY3dXTUw?oc=5",
@@ -22309,13 +22348,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anFaVklIbUlvQnpJMnZQcDlvb0pDc3M5eEtUaUZUb0luaUdoa2RCT0kzdUpSNEJud0tvd09KZlVpMkFZNTQ2VVJCZTJFbENfR28wc2Z1NWo5ZzByLUpaVFpEOXQtVENjZHJWMW5FWXrSAXRBVV95cUxOZmZpTnFjcGxqYmRIUTNtWXdaTkt5dnpQUE15NzYzUEx1VXZSZm9qZEF1Y2RzeDZBRWRlbFhWWlpZZFNjLVhVcWRtNkJmQ2JBY3BBM2lTMlJHMVBSLURWbV9KNVFpWDVkNkZndXVwVEpKcXRQSw?oc=5",
         "source": "이뉴스투데이",
         "time": "2026-12-05T06:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 표창",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pMTZxVWdfZWNMYXloa2ZtOUt4N1lEZVVQUHlsVzFseElMSWNmZHRHUnBleUNEeUYyNXJFTGNZOXhxaGx2UHFOUFJZdlJDcHg5MnN6LXFTQXpoYS1UaS04SF9aSEc?oc=5",
-        "source": "매일일보",
-        "time": "2026-12-03T22:18:46.000Z",
         "isToday": false
       }
     ]
