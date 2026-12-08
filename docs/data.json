@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:57:02.398Z",
+  "generatedAt": "2026-12-08T01:27:35.298Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T00:56:45.626Z",
+    "lastFetchedAt": "2026-12-08T01:27:16.006Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 199,
-      "recent24h": 703,
-      "frequent": 122,
-      "new": 37,
-      "fetchedAt": "2026-12-08T00:56:57.016Z"
+      "realtime": 222,
+      "recent24h": 674,
+      "frequent": 134,
+      "new": 40,
+      "fetchedAt": "2026-12-08T01:27:28.267Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 68건에서 92건으로 **꾸준히 늘어 현재 30일 최고치인 92건**이며, 30일 전보다 7건 많습니다. 25평은 5~7건 수준에서 움직이다가 최근 한 주 사이 **10건으로 급증**했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래되었으며, 1년 전 무렵 평균 5억 3,900만 원보다 **2억 원 넘게 높은 수준**입니다. 12월 5일에는 역대 최고인 7억 9,500만 원 거래도 나왔습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐지만 **거래가 3건으로 줄어** 평균이 크게 흔들릴 수 있는 점에 유의가 필요합니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 **92건까지 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 7건 많습니다. 25평도 5~7건대에서 횡보하다 최근 한 주 사이 **10건으로 3건 늘었습니다**. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 5건, 평균 7억 6,100만 원으로 1년 전 무렵(5억 3,900만 원)보다 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐으나, 거래가 **7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균호가(9억 9,600만 원)는 최근 실거래보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T00:57:01.949Z"
+      "generatedAt": "2026-12-08T01:27:33.863Z"
     },
     "history": [
       {
@@ -21945,7 +21945,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T00:27:04.008Z",
+    "fetchedAt": "2026-12-08T01:27:35.247Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22021,9 +22021,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T00:27:04.041Z",
+    "fetchedAt": "2026-12-08T01:27:35.297Z",
     "today": "2026-12-08",
     "items": [
+      {
+        "title": "팀홀튼, 화성 동탄에 첫 매장…연내 국내 50호점 목표",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yWTR5VEtobnp0S0Y4VXNvcnNlVHZNYUctVjFfWkZTblZVMjBxVUt5R1R1UU9SZkgwd2t2WEhRYWlrME5jd2NmN1pGM09La3VMQktVSm5qeHVvbzDSAWBBVV95cUxPdWQ1OFphczFJdjJfakRiN1RMQWcwRm8teHdDV2JENFlhWnd1MkIyVVBTSGhXdWlESDNyUnBpS0lzY0tDNXBfb0w2Q3NJd3I3aWozWl9iTXlMVGNFY3dXTUw?oc=5",
+        "source": "연합뉴스",
+        "time": "2026-12-08T00:49:04.000Z",
+        "isToday": true
+      },
       {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wdlhkeXVicTBrZW9YRDRWcl9EdFRiQW9STXoxZURtUU5fZlJHR3dlU052aG1HSzlLVjczT0dDVFgxUGkzMHBQdERkd1dEaTA0NTZvUk83bU8yd3c1ZUNhSTQyZDdsd9IBakFVX3lxTE1DdTRiUlFCdF9JdGV6Q0lJWGFaUVBjYkluUXRuQmY2eDh0Tm9YRXU2NHloaGxNWjBUc2NYZVBaLTFfbmR1OFdrWWFkZkVDM0dLMXFuWDNKT09HWVEyU0ZPUXhVbDJwM0RqRUE?oc=5",
@@ -22085,13 +22092,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anFaVklIbUlvQnpJMnZQcDlvb0pDc3M5eEtUaUZUb0luaUdoa2RCT0kzdUpSNEJud0tvd09KZlVpMkFZNTQ2VVJCZTJFbENfR28wc2Z1NWo5ZzByLUpaVFpEOXQtVENjZHJWMW5FWXrSAXRBVV95cUxOZmZpTnFjcGxqYmRIUTNtWXdaTkt5dnpQUE15NzYzUEx1VXZSZm9qZEF1Y2RzeDZBRWRlbFhWWlpZZFNjLVhVcWRtNkJmQ2JBY3BBM2lTMlJHMVBSLURWbV9KNVFpWDVkNkZndXVwVEpKcXRQSw?oc=5",
         "source": "이뉴스투데이",
         "time": "2026-12-05T06:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 표창",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pMTZxVWdfZWNMYXloa2ZtOUt4N1lEZVVQUHlsVzFseElMSWNmZHRHUnBleUNEeUYyNXJFTGNZOXhxaGx2UHFOUFJZdlJDcHg5MnN6LXFTQXpoYS1UaS04SF9aSEc?oc=5",
-        "source": "매일일보",
-        "time": "2026-12-03T22:18:46.000Z",
         "isToday": false
       }
     ]
