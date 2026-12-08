@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:26:54.371Z",
+  "generatedAt": "2026-12-08T09:56:57.049Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T09:26:46.817Z",
+    "lastFetchedAt": "2026-12-08T09:56:37.121Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 121,
-      "recent24h": 659,
-      "frequent": 77,
-      "new": 14,
-      "fetchedAt": "2026-12-08T09:26:47.830Z"
+      "realtime": 115,
+      "recent24h": 653,
+      "frequent": 71,
+      "new": 18,
+      "fetchedAt": "2026-12-08T09:56:48.706Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 꾸준히 늘어 **오늘 93건으로 30일 최고치**를 기록했고, 30일 전보다 8건 많습니다. 25평도 한동안 5~7건 수준이었다가 최근 **10건으로 7일 전보다 3건 증가**했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 **1년 전 무렵 5억 3,900만 원보다 크게 높고**, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐으나 **거래가 7건에서 3건으로 줄었습니다**. 거래 건수가 적어 평균이 크게 흔들릴 수 있는 점은 감안할 필요가 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 꾸준히 늘어 **오늘 93건으로 30일 최고치**를 기록해, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다 최근 1주 사이 **3건 늘어 10건**이 되었습니다. 두 평형 모두 30일 전보다 매물이 많아진 상태입니다.",
+      "real": "25평은 최근 30일 5건이 **평균 7억 6,100**에 거래돼 1년 전 무렵(5억 3,900)보다 크게 올랐고, 12월 5일 7억 9,500으로 역대 최고를 경신했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 700)보다 소폭 높지만, **거래는 7건에서 3건으로 줄었습니다**. 건수가 적어 평균이 층·동에 따라 크게 흔들릴 수 있는 점은 감안할 필요가 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T09:26:52.914Z"
+      "generatedAt": "2026-12-08T09:56:54.567Z"
     },
     "history": [
       {
@@ -22456,14 +22456,21 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T09:26:54.256Z",
+    "fetchedAt": "2026-12-08T09:56:57.047Z",
     "today": "2026-12-08",
     "items": [
       {
         "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02X1hPZ2J1ZWFhZktERHNlWXhILURsVFJnSG51MldZR2wyTmlaclJFU1FQV1dIM1ZYTkJEaDhlTXdxeGR4Y1pWWVJBU1ZCWU9LTnNrRjJFX012NllfX3pFc2t0Z0t1Y1JUdjBUZ2YxNkxxaGPSAXdBVV95cUxPWFdJQk5TNFBsQlBpczZ4djlkcUluc1VZN2RuQTdsS3hMRW1SbFpWN3ZoZmcxYzBxTTBIaGxueXByNmUzbWVKLXMzekhsZnpCV0NFVWdXZmtCZVM3YU1WUVhaNHZ2ZVBuRXBYY1dfVXlwM0pxNmtQSQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
         "source": "뉴스프리존",
-        "time": "2026-12-08T08:24:53.000Z",
+        "time": "2026-12-08T08:32:59.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회, 서부권 균형발전부터 동탄트램까지 현안 점검…공무원 148명 증원 조례 의결",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42MTdMYmN3SEZ1a1Q0OGx1ZnQ4b0IzVDY5cjJRc2lXUW9oTHdaSDRYOWliTU5rSnhDQi1Jb2RxVGJMNXlaWWxYbmpXdkRmalVkNGExREZmWDBDdUF0UHJDVm5Hc3U5UlJwM2ZJ?oc=5",
+        "source": "경기타임스 e",
+        "time": "2026-12-08T07:23:46.000Z",
         "isToday": true
       },
       {
@@ -22521,18 +22528,11 @@
         "source": "매일일보",
         "time": "2026-11-19T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "신미숙 경기도의원, 외국인노동자 지원센터는 협약 후 중단·동탄트램은 지연…“경기도 약속 이행 책임져야”",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoU2dGb1VndUJHS2hNVDBEMHR3eklxVHFqaDF5VjZEc2k0ckdXcWltY2hpUTlERnFoVXFSMTdTNWRzS3g0WVpWcHFjQmdkYTM0bk1zdGNZWUZKWTdPUXlJX25qd3ZMUQ?oc=5",
-        "source": "화성저널",
-        "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T09:26:54.367Z",
+    "fetchedAt": "2026-12-08T09:56:55.751Z",
     "today": "2026-12-08",
     "items": [
       {
