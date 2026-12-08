@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:56:45.712Z",
+  "generatedAt": "2026-12-08T17:26:46.248Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-08T16:56:31.352Z",
+    "lastFetchedAt": "2026-12-08T17:26:29.538Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 76,
-      "recent24h": 712,
-      "frequent": 26,
-      "new": 33,
-      "fetchedAt": "2026-12-08T16:56:40.431Z"
+      "realtime": 61,
+      "recent24h": 709,
+      "frequent": 18,
+      "new": 30,
+      "fetchedAt": "2026-12-08T17:26:39.672Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 **93건으로 꾸준히 늘어** 30일 최고치를 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 30일 전 5건에서 **최근 2주 사이 10건으로 두 배** 늘었습니다. 두 평형 모두 매물이 증가하는 방향입니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 **1년 전 무렵 5억 3,900만 원보다 크게 높은 수준**이며, 12월 5일 7억 9,500만 원으로 역대 최고가를 기록했습니다. 33평은 최근 30일 3건 평균 **9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷한 수준**을 보였습니다. 다만 최근 거래 건수가 적어 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커서 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 68건에서 93건으로 늘어 **꾸준한 증가 흐름**을 보이며, 오늘 93건으로 30일 내 최고치입니다. 25평은 5~8건 사이에서 횡보하다가 최근 2주 **10건으로 두 배 가까이 늘어**, 두 평형 모두 매도 물량이 쌓이는 모습으로 보입니다.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 1년 전 무렵 평균 5억 3,900만 원보다 **2억 원 넘게 높은 수준**이며, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷하지만, 거래가 **7건에서 3건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가는 9억 9,500만 원으로 최근 실거래가보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T16:56:45.414Z"
+      "generatedAt": "2026-12-08T17:26:45.089Z"
     },
     "history": [
       {
@@ -21959,7 +21959,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T16:26:50.493Z",
+    "fetchedAt": "2026-12-08T17:26:46.129Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -21977,17 +21977,17 @@
         "isToday": false
       },
       {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZ9IBckFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-08T06:16:35.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성특례시의회 오문섭 위원, 동탄트램 사업 및 교통환경 집중 점검",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QW5BMl9PTGRKM1BxNWVVN2dkZTJqRVJHRDEyUWZkVzJySGhmaVBBR21USW9xZHZCY2xyWFpmUFFRZmNsLUVBS0RFWHpvdWRxZ1A0MFFteTJzbk53VEtlaVNmeU0zLTNYZnNGS3FYTzFoUQ?oc=5",
         "source": "웹이코노미",
         "time": "2026-12-08T06:13:48.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tdHVVNWJkckgzTFdhajYwSVVBRWNRdGFqdlY1Z0lmdmxnUUNyYVY0cklEZndTLTM3c3dGbHp6TjVuMlhMWHBlQnJn?oc=5",
+        "source": "경기평화신문",
+        "time": "2026-12-08T03:41:00.000Z",
         "isToday": false
       },
       {
@@ -22035,7 +22035,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T16:26:50.563Z",
+    "fetchedAt": "2026-12-08T17:26:46.246Z",
     "today": "2026-12-09",
     "items": [
       {
