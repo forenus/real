@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:57:11.359Z",
+  "generatedAt": "2026-12-08T02:26:58.342Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15667,8 +15667,8 @@
             {
               "pyeong": 33,
               "count": 7,
-              "price": 96714,
-              "priceText": "9억 6,700"
+              "price": 96286,
+              "priceText": "9억 6,300"
             }
           ]
         },
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T01:56:54.037Z",
+    "lastFetchedAt": "2026-12-08T02:26:47.515Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 239,
-      "recent24h": 669,
-      "frequent": 145,
-      "new": 44,
-      "fetchedAt": "2026-12-08T01:57:05.700Z"
+      "realtime": 251,
+      "recent24h": 667,
+      "frequent": 153,
+      "new": 47,
+      "fetchedAt": "2026-12-08T02:23:30.077Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 68건에서 92건으로 꾸준히 늘어 **30일 전보다 7건 많은 92건**으로 30일 최고치를 기록 중이며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 **최근 한 주 사이 10건으로 늘어** 30일 최고치에 올라섰습니다. 두 평형 모두 전일 대비 변화는 없습니다.",
-      "real": "33평은 최근 30일 3건의 평균이 **9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높고**, 1년 전 무렵 평균 6억 4,600만 원과 비교하면 크게 오른 수준입니다. 25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래되었고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 꾸준히 늘어 **오늘 92건으로 30일 최고치**를 기록했으며, 30일 전보다 7건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **7건에서 10건으로 늘어** 눈에 띄는 증가를 보였습니다.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100에 거래되어 1년 전 무렵(5억 3,900)보다 크게 올랐고, 12월 5일 **7억 9,500으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 700)보다 소폭 높지만, 건수가 7건에서 **3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 호가(25평 8억 3,600, 33평 9억 9,600)가 실거래 평균보다 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T01:57:11.022Z"
+      "generatedAt": "2026-12-08T02:26:56.581Z"
     },
     "history": [
       {
@@ -19147,6 +19147,230 @@
       "relisted": [
         {
           "before": {
+            "no": "2666486933",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "84A 입주가능 선호하는 동 시스템AC4대",
+            "bldg": "475동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 19,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678705",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
+            "bldg": "475동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 20,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666397287",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261207",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 34,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678841",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261208",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 35,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666503115",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "84B 정상입주 시스템AC 4대 강마루 ㄷ주방 중문",
+            "bldg": "482동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 88,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666689205",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
+            "bldg": "482동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 89,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666397269",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "저/15",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "입주협의 치동천뷰최고  관리잘된 집  학세권",
+            "bldg": "487동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-08-19",
+            "days": 110,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678855",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "저/15",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "입주협의 치동천뷰최고  관리잘된 집  학세권",
+            "bldg": "487동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-08-19",
+            "days": 111,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666397311",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 6,000",
+            "floor": "중/15",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "동바로앞 동탄역버스정거장 치동천뷰최고  집상태최상",
+            "bldg": "485동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-08-08",
+            "days": 121,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678832",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 6,000",
+            "floor": "중/15",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "동바로앞 동탄역버스정거장 치동천뷰최고  집상태최상",
+            "bldg": "485동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-08-08",
+            "days": 122,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666527674",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261207",
+            "desc": "치동천뷰 무봉산뷰 뷰맛집 입주물  단지앞한백초중고 치동천공원",
+            "bldg": "488동",
+            "realtor": "반도2차동탄골드공인중개사사무소",
+            "firstSeen": "2026-07-02",
+            "days": 158,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678787",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261208",
+            "desc": "치동천,상록골프장뷰 잔금일 협의가능",
+            "bldg": "488동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-07-02",
+            "days": 159,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666523649",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261207",
+            "desc": "84A타입, 드레드룸넓은구조, 탄성중문 입주협의",
+            "bldg": "480동",
+            "realtor": "반도114공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 167,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666678744",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261208",
+            "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
+            "bldg": "480동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 168,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2660366510",
             "pyeong": 33,
             "excl": 84,
@@ -19435,16 +19659,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666486933",
+          "no": "2666678705",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "10/25",
           "dir": "남서향",
-          "confirm": "20261207",
-          "desc": "84A 입주가능 선호하는 동 시스템AC4대",
+          "confirm": "20261208",
+          "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
           "bldg": "475동",
-          "realtor": "아이공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-11-18",
           "days": 20,
           "beforeStart": false
@@ -19615,13 +19839,13 @@
           "beforeStart": false
         },
         {
-          "no": "2666397287",
+          "no": "2666678841",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
           "dir": "남동향",
-          "confirm": "20261207",
+          "confirm": "20261208",
           "desc": "84A타입 산조망 숲세권 잔금일협의가능",
           "bldg": "472동",
           "realtor": "동탄부자공인중개사사무소",
@@ -20020,16 +20244,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666503115",
+          "no": "2666689205",
           "pyeong": 33,
           "excl": 84,
-          "price": "9억 4,000",
+          "price": "9억 1,000",
           "floor": "13/15",
           "dir": "남서향",
-          "confirm": "20261207",
-          "desc": "84B 정상입주 시스템AC 4대 강마루 ㄷ주방 중문",
+          "confirm": "20261208",
+          "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
           "bldg": "482동",
-          "realtor": "아이공인중개사사무소",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 89,
           "beforeStart": false
@@ -20155,13 +20379,13 @@
           "beforeStart": false
         },
         {
-          "no": "2666397269",
+          "no": "2666678855",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "저/15",
           "dir": "남서향",
-          "confirm": "20261207",
+          "confirm": "20261208",
           "desc": "입주협의 치동천뷰최고  관리잘된 집  학세권",
           "bldg": "487동",
           "realtor": "동탄부자공인중개사사무소",
@@ -20200,13 +20424,13 @@
           "beforeStart": false
         },
         {
-          "no": "2666397311",
+          "no": "2666678832",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 6,000",
           "floor": "중/15",
           "dir": "남서향",
-          "confirm": "20261207",
+          "confirm": "20261208",
           "desc": "동바로앞 동탄역버스정거장 치동천뷰최고  집상태최상",
           "bldg": "485동",
           "realtor": "동탄부자공인중개사사무소",
@@ -20245,16 +20469,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666527674",
+          "no": "2666678787",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "9/15",
           "dir": "남동향",
-          "confirm": "20261207",
-          "desc": "치동천뷰 무봉산뷰 뷰맛집 입주물  단지앞한백초중고 치동천공원",
+          "confirm": "20261208",
+          "desc": "치동천,상록골프장뷰 잔금일 협의가능",
           "bldg": "488동",
-          "realtor": "반도2차동탄골드공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-07-02",
           "days": 159,
           "beforeStart": false
@@ -20305,6 +20529,21 @@
           "beforeStart": false
         },
         {
+          "no": "2666678744",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 2,000",
+          "floor": "고/15",
+          "dir": "남동향",
+          "confirm": "20261208",
+          "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
+          "bldg": "480동",
+          "realtor": "동탄부자공인중개사사무소",
+          "firstSeen": "2026-06-23",
+          "days": 168,
+          "beforeStart": false
+        },
+        {
           "no": "2666630881",
           "pyeong": 33,
           "excl": 84,
@@ -20315,21 +20554,6 @@
           "desc": "전자계약가능 84A  조망최고 집상태좋아요 , 입주민이 운영",
           "bldg": "487동",
           "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-06-23",
-          "days": 168,
-          "beforeStart": false
-        },
-        {
-          "no": "2666523649",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 2,000",
-          "floor": "고/15",
-          "dir": "남동향",
-          "confirm": "20261207",
-          "desc": "84A타입, 드레드룸넓은구조, 탄성중문 입주협의",
-          "bldg": "480동",
-          "realtor": "반도114공인중개사사무소",
           "firstSeen": "2026-06-23",
           "days": 168,
           "beforeStart": false
@@ -21945,9 +22169,16 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T01:27:35.247Z",
+    "fetchedAt": "2026-12-08T02:26:58.341Z",
     "today": "2026-12-08",
     "items": [
+      {
+        "title": "오문섭 화성특례시의회 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15QS1UanF1UG16Z3RTN3JJREtwNWZWQmlUUkZlRV9wZnYwS1NzdDA1UGRFUGVFYmVaU0hMNjliV1g1MFZ4UUNSek5keFIxYlF6WWtWa0thMlBDMUdZRkVTYkVIQ1g0dw?oc=5",
+        "source": "화성저널",
+        "time": "2026-12-08T01:48:33.000Z",
+        "isToday": true
+      },
       {
         "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
@@ -22010,18 +22241,11 @@
         "source": "매일경제",
         "time": "2026-11-10T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "동탄 트램 첫 삽, 주민 숙원 이번엔 풀어지나!",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LQUlBb3hnaTZGeWlRZ3g1U1Bzc2JockFWOVIzVWJSNTBIWDhXTUQzUGpHRGZOVVh0dWV4NFBUOW9EQQ?oc=5",
-        "source": "화성신문",
-        "time": "2026-11-06T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T01:27:35.297Z",
+    "fetchedAt": "2026-12-08T02:26:58.309Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22032,17 +22256,17 @@
         "isToday": true
       },
       {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wdlhkeXVicTBrZW9YRDRWcl9EdFRiQW9STXoxZURtUU5fZlJHR3dlU052aG1HSzlLVjczT0dDVFgxUGkzMHBQdERkd1dEaTA0NTZvUk83bU8yd3c1ZUNhSTQyZDdsd9IBakFVX3lxTE1DdTRiUlFCdF9JdGV6Q0lJWGFaUVBjYkluUXRuQmY2eDh0Tm9YRXU2NHloaGxNWjBUc2NYZVBaLTFfbmR1OFdrWWFkZkVDM0dLMXFuWDNKT09HWVEyU0ZPUXhVbDJwM0RqRUE?oc=5",
-        "source": "새한일보",
-        "time": "2026-12-07T02:10:26.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HV2RHVVNmSDl6S0xRckQwUjBmNWVvQjFfWVpaNjlPLVJoVHhyV1NWMTFEczl1eU5WMTJybUVaaXdLdEhkbGJjTXdsNzRNaHNTYUdkYmt1Ui14bU5hamEzeVNKMTJBZw?oc=5",
         "source": "열린뉴스통신",
         "time": "2026-12-06T12:05:59.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiZy1mV1diSDBXbk9FUVZWMjQ4UDRXTWIyTlotSlhzTzhQd05Ja3ZqdTVydlJ1WmlxaDhlTlJ0bkpsODh4b0Q5MkZUUXo2NjZNQ1lXSHpUS0x0bWpkaF9POUFSMNIBY0FVX3lxTFBiZy1mV1diSDBXbk9FUVZWMjQ4UDRXTWIyTlotSlhzTzhQd05Ja3ZqdTVydlJ1WmlxaDhlTlJ0bkpsODh4b0Q5MkZUUXo2NjZNQ1lXSHpUS0x0bWpkaF9POUFSMA?oc=5",
+        "source": "뉴스인오늘",
+        "time": "2026-12-06T10:57:09.000Z",
         "isToday": false
       },
       {
@@ -22057,13 +22281,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nWl83bUtYLTVoVFRTaTVzWDk0MU5UQnYzWmxQLWxnWFBfZVVrMzUxdHNvUlhmWjFBWGZiNThvQmpaOG5xMWZoYWRWanR4YU5hTXJlc2oxdGh3Y1hSeWQ1ajNB?oc=5",
         "source": "경인미래신문",
         "time": "2026-12-06T07:11:58.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZzFPYm1NN2xKT1Y4ZEkycVkwRjk4OGtMajhRYl9GLUFkOXpnN0d4MUFpV3hBYy1mR2czSGtsN0xqdVREbnRxa0l6RXpJR1FPd2dWX01XNVZ4UlNfU3fSAV5BVV95cUxQZmcxT2JtTTdsSk9WOGRJMnFZMEY5ODhrTGo4UWJfRi1BZDl6ZzdHeDFBaVd4QWMtZkdnM0hrbDdManVURG50cWtJekV6SUdRT3dnVl9NVzVWeFJTX1N3?oc=5",
-        "source": "세계로컬타임즈",
-        "time": "2026-12-06T06:45:26.000Z",
         "isToday": false
       },
       {
@@ -22092,6 +22309,13 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anFaVklIbUlvQnpJMnZQcDlvb0pDc3M5eEtUaUZUb0luaUdoa2RCT0kzdUpSNEJud0tvd09KZlVpMkFZNTQ2VVJCZTJFbENfR28wc2Z1NWo5ZzByLUpaVFpEOXQtVENjZHJWMW5FWXrSAXRBVV95cUxOZmZpTnFjcGxqYmRIUTNtWXdaTkt5dnpQUE15NzYzUEx1VXZSZm9qZEF1Y2RzeDZBRWRlbFhWWlpZZFNjLVhVcWRtNkJmQ2JBY3BBM2lTMlJHMVBSLURWbV9KNVFpWDVkNkZndXVwVEpKcXRQSw?oc=5",
         "source": "이뉴스투데이",
         "time": "2026-12-05T06:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄구보건소, 경기도 지역사회중심재활사업 우수기관 표창",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pMTZxVWdfZWNMYXloa2ZtOUt4N1lEZVVQUHlsVzFseElMSWNmZHRHUnBleUNEeUYyNXJFTGNZOXhxaGx2UHFOUFJZdlJDcHg5MnN6LXFTQXpoYS1UaS04SF9aSEc?oc=5",
+        "source": "매일일보",
+        "time": "2026-12-03T22:18:46.000Z",
         "isToday": false
       }
     ]
