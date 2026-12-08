@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:56:54.789Z",
+  "generatedAt": "2026-12-08T08:26:55.697Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T07:56:35.788Z",
+    "lastFetchedAt": "2026-12-08T08:26:38.035Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 103,
-      "recent24h": 641,
-      "frequent": 56,
+      "realtime": 114,
+      "recent24h": 648,
+      "frequent": 67,
       "new": 19,
-      "fetchedAt": "2026-12-08T07:56:47.887Z"
+      "fetchedAt": "2026-12-08T08:26:48.747Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 68건에서 93건으로 **꾸준히 늘어 오늘 30일 최고치인 93건**을 기록했습니다. 25평도 한동안 5~7건 수준에서 횡보하다가 **최근 한 주 사이 7건에서 10건으로 증가**했습니다. 두 평형 모두 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 5건이 **평균 7억 6,100만 원**에 거래되어 1년 전 무렵 평균 5억 3,900만 원보다 크게 높고, 12월 5일에는 역대 최고인 7억 9,500만 원이 나왔습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일 평균 9억 700만 원과 비슷한 수준이며, **1년 전 무렵 평균 6억 4,600만 원 대비 높은 가격대**를 유지하고 있습니다. 다만 최근 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 68건에서 93건으로 **꾸준히 늘어 30일 최고치인 93건**을 기록해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 **최근 주에 10건으로 급증**해, 7일 전보다 3건, 30일 전보다 4건 많습니다.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 **1년 전 무렵(5억 3,900만 원)보다 크게 높고**, 12월 5일 7억 9,500만 원으로 역대 최고를 경신했습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)보다 소폭 올랐으나, 거래가 3건뿐이라 평균이 흔들릴 수 있으며 **10월 말 10억 최고가 이후 8억 5,000만~9억 7,000만 원 사이**에서 거래되고 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T07:56:53.556Z"
+      "generatedAt": "2026-12-08T08:26:54.523Z"
     },
     "history": [
       {
@@ -19473,7 +19473,7 @@
             "floor": "13/15",
             "dir": "남서향",
             "confirm": "20261208",
-            "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
+            "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
             "bldg": "482동",
             "realtor": "포레너스유성공인중개사사무소",
             "firstSeen": "2026-09-10",
@@ -20538,7 +20538,7 @@
           "floor": "13/15",
           "dir": "남서향",
           "confirm": "20261208",
-          "desc": "공실 씨템에콘4대 강마루 안방북박이장 중문  알파룸문 올인테리어 했습니다",
+          "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
           "bldg": "482동",
           "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-09-10",
@@ -22456,7 +22456,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T07:56:54.787Z",
+    "fetchedAt": "2026-12-08T08:26:55.695Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22468,8 +22468,8 @@
       },
       {
         "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9jUERYLXRQRHUyZ0RRdlIyRnY2X1F4dks4ZzM1ZkFLOGcxWlVTZjZyWXlxLXloWWJoNmY2ck85RUtxWXM?oc=5",
-        "source": "경기in",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBJZlI2ZlZMWjBMQ3B5NlBxTjR0emRyMGJTUXo4MC1Lb2RPTVM3Qkk4VVVEbmlVNFh3LTdyY1BIT0pwdw?oc=5",
+        "source": "화성인터넷신문",
         "time": "2026-12-08T03:41:00.000Z",
         "isToday": true
       },
@@ -22532,9 +22532,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T07:56:54.714Z",
+    "fetchedAt": "2026-12-08T08:26:55.631Z",
     "today": "2026-12-08",
     "items": [
+      {
+        "title": "화성 동탄구청 청사 임대차 ‘독소조항’ 폐기…이달 말 변경 계약",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZVktRRnRhZDVKbll0RmIzUEpTX1VxN3kwcGdHZTIwNlJDZkZuSXZJSF9Sb0pjS3NjMENYWVdYZDU0NzBlOV9HRjJhU3pZRlMtRVpub0d6TmFWR3BwOHJwNGl3?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-08T08:06:00.000Z",
+        "isToday": true
+      },
       {
         "title": "팀홀튼, 화성 동탄에 첫 매장…경기 남부 출점 확대",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QUFRfa2RDYXEzUDhobTJfQWdyQ1BaY0ZRMHMtT3ZwZUdnNVRJRmxhdGR0RTdZSC1jVDVHTWRCWFJYTGJIbkdmU0NkWmswNFVvVWJLVVlKaVlRVUFjT1NYbGNXUkZlYzA0c0pPZW1WazRyV1ZGeXFMMjBR?oc=5",
@@ -22575,13 +22582,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZzFPYm1NN2xKT1Y4ZEkycVkwRjk4OGtMajhRYl9GLUFkOXpnN0d4MUFpV3hBYy1mR2czSGtsN0xqdVREbnRxa0l6RXpJR1FPd2dWX01XNVZ4UlNfU3fSAV5BVV95cUxQZmcxT2JtTTdsSk9WOGRJMnFZMEY5ODhrTGo4UWJfRi1BZDl6ZzdHeDFBaVd4QWMtZkdnM0hrbDdManVURG50cWtJekV6SUdRT3dnVl9NVzVWeFJTX1N3?oc=5",
         "source": "세계로컬타임즈",
         "time": "2026-12-06T06:45:26.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄자율방범연합대 제2대 연합대장 취임",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVEtZYTNFeVJOY0lWVjFwU2lxdzlsdjM4ZGFWRnRweVNPeDZMYUlKNDAwXzF5czFoZkZhenljQnlqdGhhVWpVblVuVl9FZTVVR2dxTUhUSnBmWTBSSFBBVUhOZy0xWWU3Nkdv0gFrQVVfeXFMTTNUS1lhM0V5Uk5jSVZWMXBTaXF3OWx2MzhkYVZGdHB5U094NkxhSUo0MDBfMXlzMWhmRmF6eWNCeWp0aGFValVuVW5WX0VlNVVHZ3FNSFRKcGZZMFJIUEFVSE5nLTFZZTc2R28?oc=5",
-        "source": "뉴스잡",
-        "time": "2026-12-05T21:38:51.000Z",
         "isToday": false
       },
       {
