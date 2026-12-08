@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:26:50.249Z",
+  "generatedAt": "2026-12-08T11:56:52.045Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T11:26:32.062Z",
+    "lastFetchedAt": "2026-12-08T11:56:34.571Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 129,
-      "recent24h": 664,
-      "frequent": 79,
-      "new": 25,
-      "fetchedAt": "2026-12-08T11:26:43.760Z"
+      "realtime": 120,
+      "recent24h": 666,
+      "frequent": 68,
+      "new": 30,
+      "fetchedAt": "2026-12-08T11:56:45.513Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 93건으로 **꾸준히 늘어 30일 최고치를 경신**했고, 30일 전보다 8건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다 최근 **10건으로 한 주 새 3건 늘었습니다**.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 1년 전 무렵(5억 3,900만 원)보다 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷한 수준이며, 1년 전 무렵 6억 4,600만 원보다는 **3억 원 가까이 높은 수준**입니다. 다만 33평의 최근 30일 거래는 3건에 그쳐 평균이 층별 가격 차이에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 **93건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 8건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다 최근 한 주 사이 **10건으로 3건 늘었습니다**.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 1년 전 무렵 평균 5억 3,900만 원보다 크게 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐지만, **거래가 7건에서 3건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가 9억 9,500만 원은 최근 실거래 평균보다 7천만 원가량 높은 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T11:26:49.609Z"
+      "generatedAt": "2026-12-08T11:56:50.706Z"
     },
     "history": [
       {
@@ -22456,7 +22456,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T10:56:54.863Z",
+    "fetchedAt": "2026-12-08T11:56:52.043Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22532,7 +22532,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T10:56:54.855Z",
+    "fetchedAt": "2026-12-08T11:56:51.929Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22564,6 +22564,13 @@
         "isToday": false
       },
       {
+        "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HV2RHVVNmSDl6S0xRckQwUjBmNWVvQjFfWVpaNjlPLVJoVHhyV1NWMTFEczl1eU5WMTJybUVaaXdLdEhkbGJjTXdsNzRNaHNTYUdkYmt1Ui14bU5hamEzeVNKMTJBZw?oc=5",
+        "source": "열린뉴스통신",
+        "time": "2026-12-06T12:05:59.000Z",
+        "isToday": false
+      },
+      {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxd9IBckFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxdw?oc=5",
         "source": "뉴스 따옴",
@@ -22589,13 +22596,6 @@
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOU3hRdVB2YlJvdGJ0QVd0UExOTENrWWYwNGxsRS1MSGJFN3QyUUw0dWExR3p3LW9hZVVWWTRCX0E3TjRoWlV5UlA2TXJCR0pCRGpIOTB4RjU2Q2J2RUQwQlVNQ0lLTXZrT3RfaXdwUdIBb0FVX3lxTFBOU3hRdVB2YlJvdGJ0QVd0UExOTENrWWYwNGxsRS1MSGJFN3QyUUw0dWExR3p3LW9hZVVWWTRCX0E3TjRoWlV5UlA2TXJCR0pCRGpIOTB4RjU2Q2J2RUQwQlVNQ0lLTXZrT3RfaXdwUQ?oc=5",
         "source": "한스경제",
         "time": "2026-12-05T12:23:02.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임 축하",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZmlOcWNwbGpiZEhRM21Zd1pOS3l2elBQTXk3NjNQTHVVdlJmb2pkQXVjZHN4NkFFZGVsWFZaWllkU2MtWFVxZG02QmZDYkFjcEEzaVMyUkcxUFItRFZtX0o1UWlYNWQ2Rmd1dXBUSkpxdFBL0gF0QVVfeXFMTmZmaU5xY3BsamJkSFEzbVl3Wk5LeXZ6UFBNeTc2M1BMdVV2UmZvamRBdWNkc3g2QUVkZWxYVlpaWWRTYy1YVXFkbTZCZkNiQWNwQTNpUzJSRzFQUi1EVm1fSjVRaVg1ZDZGZ3V1cFRKSnF0UEs?oc=5",
-        "source": "이뉴스투데이",
-        "time": "2026-12-05T08:28:17.000Z",
         "isToday": false
       },
       {
