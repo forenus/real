@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T17:56:48.882Z",
-  "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
+  "generatedAt": "2026-12-08T18:26:20.750Z",
+  "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15912,11 +15912,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 37,
-      "recent24h": 707,
-      "frequent": 16,
-      "new": 13,
-      "fetchedAt": "2026-12-08T17:56:42.024Z"
+      "realtime": 31,
+      "recent24h": 706,
+      "frequent": 15,
+      "new": 11,
+      "fetchedAt": "2026-12-08T18:17:45.468Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -21959,7 +21959,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T17:56:48.773Z",
+    "fetchedAt": "2026-12-08T18:26:20.745Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -22035,7 +22035,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T17:56:48.880Z",
+    "fetchedAt": "2026-12-08T18:26:20.707Z",
     "today": "2026-12-09",
     "items": [
       {
