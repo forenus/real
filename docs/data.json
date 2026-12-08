@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:56:49.996Z",
+  "generatedAt": "2026-12-08T13:27:15.078Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T12:56:31.415Z",
+    "lastFetchedAt": "2026-12-08T13:26:50.735Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 133,
-      "recent24h": 678,
-      "frequent": 76,
-      "new": 38,
-      "fetchedAt": "2026-12-08T12:56:43.930Z"
+      "realtime": 149,
+      "recent24h": 688,
+      "frequent": 82,
+      "new": 41,
+      "fetchedAt": "2026-12-08T13:27:08.201Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 꾸준히 늘어 **기준일 93건으로 30일 최고치**를 기록해, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평도 최근 몇 주 5~7건대에서 횡보하다 **최근 10건으로 30일 전 대비 4건 증가**했습니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 **1년 전 무렵(5억 3,900만 원)보다 크게 높은 수준**이며, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 올랐으나** 거래가 3건으로 줄어 평균이 흔들릴 수 있습니다. 거래가는 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 93건으로 **꾸준히 늘어 30일 최고치**를 기록해, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 한 주 사이 **10건으로 늘어났습니다**(7일 전 대비 +3건).",
+      "real": "25평은 최근 30일간 5건이 평균 7억 6,100만 원에 거래됐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 1년 전 무렵 평균 5억 3,900만 원과 비교하면 크게 오른 수준이지만, 당시 거래가 2건뿐이라 비교에는 한계가 있습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높아졌으나**, 거래가 3건으로 줄어 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T12:56:49.733Z"
+      "generatedAt": "2026-12-08T13:27:13.527Z"
     },
     "history": [
       {
@@ -22456,7 +22456,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T12:26:56.959Z",
+    "fetchedAt": "2026-12-08T13:27:15.076Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22532,7 +22532,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T12:26:56.941Z",
+    "fetchedAt": "2026-12-08T13:27:14.972Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22593,9 +22593,9 @@
       },
       {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZzFPYm1NN2xKT1Y4ZEkycVkwRjk4OGtMajhRYl9GLUFkOXpnN0d4MUFpV3hBYy1mR2czSGtsN0xqdVREbnRxa0l6RXpJR1FPd2dWX01XNVZ4UlNfU3fSAV5BVV95cUxQZmcxT2JtTTdsSk9WOGRJMnFZMEY5ODhrTGo4UWJfRi1BZDl6ZzdHeDFBaVd4QWMtZkdnM0hrbDdManVURG50cWtJekV6SUdRT3dnVl9NVzVWeFJTX1N3?oc=5",
-        "source": "세계로컬타임즈",
-        "time": "2026-12-06T06:45:26.000Z",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT1ZCNklIQUpSQXdLbTgwV1drMkp4WkFmQ3V6RzJQZWppWWd3NmpwU093ZDd0Z29VY2VTUWx1N2ZSWGFhaE4xZnEzNWJQRXNaeFJCWW83MjBDWXo0ZnFIblNsNEpCU0VPSHd4VA?oc=5",
+        "source": "저널25방송",
+        "time": "2026-12-06T03:45:13.000Z",
         "isToday": false
       },
       {
