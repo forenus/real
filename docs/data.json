@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:56:51.519Z",
+  "generatedAt": "2026-12-08T14:26:58.140Z",
   "collectUrl": "https://century-ultimately-exhibits-aluminum.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-08",
-    "lastFetchedAt": "2026-12-08T13:56:36.202Z",
+    "lastFetchedAt": "2026-12-08T14:26:40.862Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 151,
-      "recent24h": 694,
-      "frequent": 80,
-      "new": 44,
-      "fetchedAt": "2026-12-08T13:56:44.723Z"
+      "realtime": 145,
+      "recent24h": 695,
+      "frequent": 79,
+      "new": 40,
+      "fetchedAt": "2026-12-08T14:26:51.100Z"
     },
     "prevDate": "2026-12-07",
     "rows": [
@@ -18141,10 +18141,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 **93건으로 꾸준히 늘어 30일 최고치**를 기록해, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다 최근 **10건으로 7일 새 3건 늘어** 눈에 띄는 변화가 나타났습니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100에 거래돼 1년 전 무렵 평균 5억 3,900보다 높고, **12월 5일 7억 9,500으로 역대 최고**를 기록했습니다. 33평은 최근 30일 3건 평균 9억 2,200으로 직전 30일(9억 700)과 비슷한 수준이나, 1년 전 무렵 평균 6억 4,600보다는 **약 2억 8천만 원 높은 수준**입니다. 다만 33평은 최근 거래가 3건에 그쳐 층에 따라 8억 5,000~9억 7,000으로 편차가 커, 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 **93건으로 꾸준히 늘어 30일 최고치**를 기록해, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다 최근 **한 주 만에 7건에서 10건으로 늘었습니다**. 두 평형 모두 30일 전보다 매물이 많아진 상태입니다.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100으로 거래됐고, 12월 5일 **7억 9,500으로 역대 최고**를 기록해 1년 전 무렵 평균 5억 3,900보다 크게 높은 수준입니다. 33평은 최근 30일 평균 9억 2,200으로 직전 30일(9억 700)보다 소폭 올랐지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균호가 9억 9,500은 최근 실거래보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T13:56:51.237Z"
+      "generatedAt": "2026-12-08T14:26:56.536Z"
     },
     "history": [
       {
@@ -22456,7 +22456,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T13:27:15.076Z",
+    "fetchedAt": "2026-12-08T14:26:58.053Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22474,17 +22474,17 @@
         "isToday": true
       },
       {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZ9IBckFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-08T06:16:35.000Z",
-        "isToday": true
-      },
-      {
         "title": "화성특례시의회 오문섭 위원, 동탄트램 사업 및 교통환경 집중 점검",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QW5BMl9PTGRKM1BxNWVVN2dkZTJqRVJHRDEyUWZkVzJySGhmaVBBR21USW9xZHZCY2xyWFpmUFFRZmNsLUVBS0RFWHpvdWRxZ1A0MFFteTJzbk53VEtlaVNmeU0zLTNYZnNGS3FYTzFoUQ?oc=5",
         "source": "웹이코노미",
         "time": "2026-12-08T06:13:48.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBJZlI2ZlZMWjBMQ3B5NlBxTjR0emRyMGJTUXo4MC1Lb2RPTVM3Qkk4VVVEbmlVNFh3LTdyY1BIT0pwdw?oc=5",
+        "source": "화성인터넷신문",
+        "time": "2026-12-08T03:41:00.000Z",
         "isToday": true
       },
       {
@@ -22532,7 +22532,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T13:27:14.972Z",
+    "fetchedAt": "2026-12-08T14:26:58.138Z",
     "today": "2026-12-08",
     "items": [
       {
@@ -22593,9 +22593,9 @@
       },
       {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT1ZCNklIQUpSQXdLbTgwV1drMkp4WkFmQ3V6RzJQZWppWWd3NmpwU093ZDd0Z29VY2VTUWx1N2ZSWGFhaE4xZnEzNWJQRXNaeFJCWW83MjBDWXo0ZnFIblNsNEpCU0VPSHd4VA?oc=5",
-        "source": "저널25방송",
-        "time": "2026-12-06T03:45:13.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZzFPYm1NN2xKT1Y4ZEkycVkwRjk4OGtMajhRYl9GLUFkOXpnN0d4MUFpV3hBYy1mR2czSGtsN0xqdVREbnRxa0l6RXpJR1FPd2dWX01XNVZ4UlNfU3fSAV5BVV95cUxQZmcxT2JtTTdsSk9WOGRJMnFZMEY5ODhrTGo4UWJfRi1BZDl6ZzdHeDFBaVd4QWMtZkdnM0hrbDdManVURG50cWtJekV6SUdRT3dnVl9NVzVWeFJTX1N3?oc=5",
+        "source": "세계로컬타임즈",
+        "time": "2026-12-06T06:45:26.000Z",
         "isToday": false
       },
       {
