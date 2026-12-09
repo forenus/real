@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:27:19.670Z",
+  "generatedAt": "2026-12-09T08:57:23.032Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15267,8 +15267,8 @@
             {
               "pyeong": 33,
               "count": 14,
-              "price": 95679,
-              "priceText": "9억 5,700"
+              "price": 95821,
+              "priceText": "9억 5,800"
             }
           ]
         },
@@ -15787,7 +15787,7 @@
         },
         {
           "name": "486동",
-          "count": 3,
+          "count": 4,
           "real": {
             "count": 8,
             "manual": 1,
@@ -15819,9 +15819,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 3,
-              "price": 97667,
-              "priceText": "9억 7,700"
+              "count": 4,
+              "price": 98250,
+              "priceText": "9억 8,300"
             }
           ]
         },
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-09T08:26:57.750Z",
+    "lastFetchedAt": "2026-12-09T08:56:59.142Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 102,
-      "recent24h": 559,
+      "realtime": 101,
+      "recent24h": 547,
       "frequent": 59,
-      "new": 27,
-      "fetchedAt": "2026-12-09T08:27:12.000Z"
+      "new": 24,
+      "fetchedAt": "2026-12-09T08:57:15.866Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -15939,8 +15939,8 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 93,
-        "today": 94,
-        "diff": 1,
+        "today": 95,
+        "diff": 2,
         "avgPrice": "9억 9,400",
         "realPrice": "",
         "realCount": 0,
@@ -16486,7 +16486,7 @@
             91,
             92,
             93,
-            94
+            95
           ]
         }
       ],
@@ -16659,7 +16659,7 @@
         101,
         102,
         103,
-        104
+        105
       ]
     },
     "realChart": {
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 **94건으로 꾸준히 늘어** 30일 최고치를 기록했으며, 30일 전보다 8건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 횡보하다가 최근 2주 사이 **10건으로 두 배 가까이 증가**했습니다. 두 평형 모두 매물이 늘어나는 방향입니다.",
-      "real": "25평은 최근 30일간 5건이 평균 7억 6,100만 원에 거래됐고, 12월 5일 **역대 최고인 7억 9,500만 원**이 나왔습니다. 1년 전 무렵 평균 5억 3,900만 원과 비교하면 크게 오른 수준이지만, 그전 30일에는 거래가 없었습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높지만**, 거래가 3건에 그쳐 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했으며, 30일 전보다 9건 많습니다. 25평은 한동안 5~8건 수준이었으나 최근 2주 사이 **10건으로 두 배 가까이 증가**했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 평균은 **9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 상승**했고, 1년 전 무렵 6억 4,600만 원과 비교하면 크게 오른 수준입니다. 다만 최근 30일 거래가 3건이고 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 흔들릴 수 있습니다. 25평은 최근 30일 5건이 **평균 7억 6,100만 원**에 거래됐고, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-09T08:27:17.731Z"
+      "generatedAt": "2026-12-09T08:57:21.626Z"
     },
     "history": [
       {
@@ -18834,7 +18834,7 @@
       },
       {
         "date": "2026-12-09",
-        "total": 104
+        "total": 105
       }
     ]
   },
@@ -18847,7 +18847,40 @@
       "pyeong": 25,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2666499178",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261207",
+            "desc": "주출입구 인접동, 생활편리한 로얄동, 동간거리 넓고 일조권 굿",
+            "bldg": "478동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 83,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667035213",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261209",
+            "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
+            "bldg": "478동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 84,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2666775675",
@@ -18970,16 +19003,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666499178",
+          "no": "2667035213",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 1,000",
           "floor": "5/15",
           "dir": "남서향",
-          "confirm": "20261207",
-          "desc": "주출입구 인접동, 생활편리한 로얄동, 동간거리 넓고 일조권 굿",
+          "confirm": "20261209",
+          "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
           "bldg": "478동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-16",
           "days": 84,
           "beforeStart": false
@@ -19161,6 +19194,21 @@
       "pyeong": 33,
       "added": [
         {
+          "no": "2667033992",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억",
+          "floor": "중/15",
+          "dir": "남서향",
+          "confirm": "20261209",
+          "desc": "치동천최고뷰,생활편리",
+          "bldg": "486동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-09",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
           "no": "2666963207",
           "pyeong": 33,
           "excl": 84,
@@ -19171,8 +19219,8 @@
           "desc": "472동1603호 84B 잔금전 인테리어 , 입주민이 운영",
           "bldg": "472동",
           "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-12-09",
-          "days": 0,
+          "firstSeen": "2026-06-22",
+          "days": 170,
           "beforeStart": false
         }
       ],
@@ -19628,6 +19676,38 @@
         },
         {
           "before": {
+            "no": "2665646838",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 7,000",
+            "floor": "16/25",
+            "dir": "남동향",
+            "confirm": "20261203",
+            "desc": "빠른입주가능 시에3대 트인뷰 초중고인접동 11자상권이용편리",
+            "bldg": "472동",
+            "realtor": "가원부동산공인중개사사무소",
+            "firstSeen": "2026-06-22",
+            "days": 169,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667033830",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 9,000",
+            "floor": "16/25",
+            "dir": "남동향",
+            "confirm": "20261209",
+            "desc": "무봉산 숲세권 최고뷰,시,에3대,입주,매가9억9천에 매도하신다고 해요",
+            "bldg": "472동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-12-09",
+            "days": 0,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2666482351",
             "pyeong": 33,
             "excl": 84,
@@ -19661,16 +19741,31 @@
       ],
       "current": [
         {
-          "no": "2666963207",
+          "no": "2667033830",
           "pyeong": 33,
           "excl": 84,
-          "price": "9억 3,000",
+          "price": "9억 9,000",
           "floor": "16/25",
+          "dir": "남동향",
+          "confirm": "20261209",
+          "desc": "무봉산 숲세권 최고뷰,시,에3대,입주,매가9억9천에 매도하신다고 해요",
+          "bldg": "472동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-09",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2667033992",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억",
+          "floor": "중/15",
           "dir": "남서향",
           "confirm": "20261209",
-          "desc": "472동1603호 84B 잔금전 인테리어 , 입주민이 운영",
-          "bldg": "472동",
-          "realtor": "포레탑공인중개사사무소",
+          "desc": "치동천최고뷰,생활편리",
+          "bldg": "486동",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-12-09",
           "days": 0,
           "beforeStart": false
@@ -20861,16 +20956,16 @@
           "beforeStart": false
         },
         {
-          "no": "2665646838",
+          "no": "2666963207",
           "pyeong": 33,
           "excl": 84,
-          "price": "9억 7,000",
+          "price": "9억 3,000",
           "floor": "16/25",
-          "dir": "남동향",
-          "confirm": "20261203",
-          "desc": "빠른입주가능 시에3대 트인뷰 초중고인접동 11자상권이용편리",
+          "dir": "남서향",
+          "confirm": "20261209",
+          "desc": "472동1603호 84B 잔금전 인테리어 , 입주민이 운영",
           "bldg": "472동",
-          "realtor": "가원부동산공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-06-22",
           "days": 170,
           "beforeStart": false
@@ -22471,7 +22566,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-09T08:27:19.668Z",
+    "fetchedAt": "2026-12-09T08:57:22.818Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -22493,6 +22588,13 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdzRXWjdGcTh2aktDQVlYSmFISnppdU95OW4zNnFxQTJHd0pLSEhOMlRHQ1g1alpLM3hFY2VmdGxqeTM0anctcXNnc0xReXdXU0ZTSlc4SDlqMW9NZGVJN01B?oc=5",
         "source": "미담플러스",
         "time": "2026-12-09T00:25:27.000Z",
+        "isToday": true
+      },
+      {
+        "title": "장철규 의원, \"동탄 트램 꼭 필요합니까?\"",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZ281Q3NwWDNYY0Vwa2N0OVJaMWNWRGw2OURQbnNQY015YnVWS250OXBaUWVWOThzY3F6eHc3ZmVhdDA3TVFHRGdubnFOQllMZFlQalpYUDFhWElGckdmWjRn?oc=5",
+        "source": "미담플러스",
+        "time": "2026-12-08T23:36:09.000Z",
         "isToday": true
       },
       {
@@ -22536,18 +22638,11 @@
         "source": "한국신용신문",
         "time": "2026-12-01T07:21:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "[신도시 광역철도, 어긋난 궤도] 건설비도 운영적자도 지자체 몫으로…동탄트램의 구조적 재정 부담",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscFhFYnFpNE1LSGNTbXoyWmZmV3hucDJ1Q2VxVE5JUzRJSXIxVXZiQUk3SDRpdnlOVHRLSkZNbG5CZ3pvcXpseGxidXE5MVVTUm16ekZQM2tTWld3aGJBdDZn?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-30T08:40:19.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-09T08:27:19.504Z",
+    "fetchedAt": "2026-12-09T08:57:23.031Z",
     "today": "2026-12-09",
     "items": [
       {
