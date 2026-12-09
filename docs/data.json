@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:00:05.552Z",
+  "generatedAt": "2026-12-09T07:27:28.929Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-09T05:59:06.873Z",
+    "lastFetchedAt": "2026-12-09T07:27:09.404Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 93,
-      "recent24h": 563,
-      "frequent": 53,
-      "new": 25,
-      "fetchedAt": "2026-12-09T05:57:21.946Z"
+      "realtime": 88,
+      "recent24h": 561,
+      "frequent": 56,
+      "new": 19,
+      "fetchedAt": "2026-12-09T07:27:18.694Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 94건으로 30일 최고치를 기록했고, 최근 12주간 **68건에서 94건으로 꾸준히 늘어** 매도 물량이 쌓이고 있는 것으로 보입니다. 25평은 5~8건 사이를 오가다 최근 2주 **10건으로 늘어** 30일 전보다 5건 많은 상태입니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래됐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록해 1년 전 무렵 평균 5억 3,900만 원보다 크게 오른 수준입니다. 33평은 최근 30일 평균 **9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 상승**했지만, 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가 9억 9,400만 원은 최근 실거래보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 오늘 94건으로 30일 전보다 8건 늘며 30일 최고치를 기록했고, 최근 12주 동안 **68건에서 94건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 11월 10일 5건까지 줄었다가 **최근 2주 사이 10건으로 두 배 늘어** 눈에 띄는 변화를 보였습니다.",
+      "real": "25평은 최근 30일간 5건이 평균 7억 6,100만원에 거래돼 **1년 전 무렵 평균 5억 3,900만원보다 크게 높은 수준**이며, 12월 5일 7억 9,500만원으로 역대 최고가를 경신했습니다. 33평은 최근 30일 평균 9억 2,200만원으로 그전 30일(9억 700만원)보다 소폭 올랐지만, 거래가 **7건에서 3건으로 줄어** 평균이 크게 흔들릴 수 있는 점은 감안할 필요가 있습니다. 두 평형 모두 평균 호가(25평 8억 3,400만원, 33평 9억 9,400만원)가 최근 실거래가보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-09T05:59:55.746Z"
+      "generatedAt": "2026-12-09T07:27:26.495Z"
     },
     "history": [
       {
@@ -22471,7 +22471,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-09T06:00:05.533Z",
+    "fetchedAt": "2026-12-09T07:27:28.908Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -22489,17 +22489,17 @@
         "isToday": true
       },
       {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZU3ZiY3NsQnlsd2MySnY5cVVjZEprS000Z1FMbUVXZXFYMWN3NVZuUE5WMGpYOWZ1TTR2THVaX0FJZHlqMHA1OEprZ0JQT3c2RDhjbF9peHF1Ynp6VXh0c0FzRGg1emE5TW1wRA?oc=5",
-        "source": "경기포커스",
-        "time": "2026-12-09T00:42:47.000Z",
+        "title": "[오피니언] 동탄트램, 주민과의 약속은 반드시 지켜져야 합니다",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdzRXWjdGcTh2aktDQVlYSmFISnppdU95OW4zNnFxQTJHd0pLSEhOMlRHQ1g1alpLM3hFY2VmdGxqeTM0anctcXNnc0xReXdXU0ZTSlc4SDlqMW9NZGVJN01B?oc=5",
+        "source": "미담플러스",
+        "time": "2026-12-09T00:25:27.000Z",
         "isToday": true
       },
       {
         "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02X1hPZ2J1ZWFhZktERHNlWXhILURsVFJnSG51MldZR2wyTmlaclJFU1FQV1dIM1ZYTkJEaDhlTXdxeGR4Y1pWWVJBU1ZCWU9LTnNrRjJFX012NllfX3pFc2t0Z0t1Y1JUdjBUZ2YxNkxxaGPSAXdBVV95cUxPWFdJQk5TNFBsQlBpczZ4djlkcUluc1VZN2RuQTdsS3hMRW1SbFpWN3ZoZmcxYzBxTTBIaGxueXByNmUzbWVKLXMzekhsZnpCV0NFVWdXZmtCZVM3YU1WUVhaNHZ2ZVBuRXBYY1dfVXlwM0pxNmtQSQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
         "source": "뉴스프리존",
-        "time": "2026-12-08T08:24:53.000Z",
+        "time": "2026-12-08T08:32:59.000Z",
         "isToday": false
       },
       {
@@ -22514,6 +22514,13 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QW5BMl9PTGRKM1BxNWVVN2dkZTJqRVJHRDEyUWZkVzJySGhmaVBBR21USW9xZHZCY2xyWFpmUFFRZmNsLUVBS0RFWHpvdWRxZ1A0MFFteTJzbk53VEtlaVNmeU0zLTNYZnNGS3FYTzFoUQ?oc=5",
         "source": "웹이코노미",
         "time": "2026-12-08T06:13:48.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZU3ZiY3NsQnlsd2MySnY5cVVjZEprS000Z1FMbUVXZXFYMWN3NVZuUE5WMGpYOWZ1TTR2THVaX0FJZHlqMHA1OEprZ0JQT3c2RDhjbF9peHF1Ynp6VXh0c0FzRGg1emE5TW1wRA?oc=5",
+        "source": "경기포커스",
+        "time": "2026-12-08T03:41:04.000Z",
         "isToday": false
       },
       {
@@ -22536,18 +22543,11 @@
         "source": "경기신문",
         "time": "2026-11-30T08:40:19.000Z",
         "isToday": false
-      },
-      {
-        "title": "[신도시 광역철도, 어긋난 궤도] ① 10년 넘게 표류한 동탄트램…불어난 청구서는 지자체 몫",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SWGNuR2Q1SjNaRjJZaEo0OFYzWWdPQ3UtMFFtNkhYeTJjSnVTM3Y3QmF2X0p6NWpNLXB4aVFqTDUzRTEtb1ZsSUpMelZQNjd2SmNfXzNZb2JUQURHNHlHcnh3?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-30T08:27:30.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-09T06:00:05.473Z",
+    "fetchedAt": "2026-12-09T07:27:28.903Z",
     "today": "2026-12-09",
     "items": [
       {
