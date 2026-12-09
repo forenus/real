@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:27:14.051Z",
+  "generatedAt": "2026-12-09T22:59:37.605Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-10",
-    "lastFetchedAt": "2026-12-09T22:26:54.913Z",
+    "lastFetchedAt": "2026-12-09T22:59:00.796Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 23,
-      "recent24h": 456,
-      "frequent": 15,
-      "new": 4,
-      "fetchedAt": "2026-12-09T22:27:08.189Z"
+      "realtime": 30,
+      "recent24h": 455,
+      "frequent": 18,
+      "new": 7,
+      "fetchedAt": "2026-12-09T22:59:30.801Z"
     },
     "prevDate": "2026-12-09",
     "rows": [
@@ -18167,10 +18167,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 **95건으로 꾸준히 늘어 30일 최고치**를 기록했으며, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~8건 사이에서 움직이다 최근 2주 사이 **10건으로 늘어 30일 전 대비 두 배**가 됐습니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,400에 거래됐고, 12월 5일 3층이 **7억 9,500으로 역대 최고**를 기록했습니다. 1년 전 무렵 평균 5억 3,900과 비교하면 높은 수준이지만, 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다. 33평은 최근 30일 3건 평균 9억 2,200으로 그전 30일(7건, 9억 700)과 비슷한 수준이나, 거래는 1년 전 무렵 30건에서 **최근 3건으로 크게 줄었습니다**.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준에서 횡보하다 최근 2주 사이 **10건으로 두 배 가까이 증가**했습니다.",
+      "real": "33평 최근 30일 평균은 9억 2,200만 원(3건)으로 직전 30일 9억 700만 원(7건)과 비슷하며, 1년 전 무렵 6억 4,600만 원보다 **약 2억 7,600만 원 높은 수준**입니다. 25평은 최근 30일 4건 평균 7억 5,400만 원이며, 12월 5일 7억 9,500만 원으로 **역대 최고가를 경신**했습니다. 다만 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-09T22:27:13.711Z"
+      "generatedAt": "2026-12-09T22:59:36.522Z"
     },
     "history": [
       {
@@ -22036,7 +22036,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-09T21:57:14.528Z",
+    "fetchedAt": "2026-12-09T22:59:37.603Z",
     "today": "2026-12-10",
     "items": [
       {
@@ -22112,7 +22112,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-09T21:57:14.531Z",
+    "fetchedAt": "2026-12-09T22:59:37.493Z",
     "today": "2026-12-10",
     "items": [
       {
@@ -22159,7 +22159,7 @@
       },
       {
         "title": "팀홀튼, 화성 동탄에 첫 매장…연내 국내 50호점 목표",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ZDU4WmFzMUl2Ml9qRGI3VExBZzBGby14d0NXYkQ0WWFad3UyQjJVUFNIaFd1aURIM3JScGlLSXNjS0M1cF9vTDZDc0l3cjdpajNaX2JNeUxUY0Vjd1dNTNIBYEFVX3lxTE91ZDU4WmFzMUl2Ml9qRGI3VExBZzBGby14d0NXYkQ0WWFad3UyQjJVUFNIaFd1aURIM3JScGlLSXNjS0M1cF9vTDZDc0l3cjdpajNaX2JNeUxUY0Vjd1dNTA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yWTR5VEtobnp0S0Y4VXNvcnNlVHZNYUctVjFfWkZTblZVMjBxVUt5R1R1UU9SZkgwd2t2WEhRYWlrME5jd2NmN1pGM09La3VMQktVSm5qeHVvbzDSAWBBVV95cUxPdWQ1OFphczFJdjJfakRiN1RMQWcwRm8teHdDV2JENFlhWnd1MkIyVVBTSGhXdWlESDNyUnBpS0lzY0tDNXBfb0w2Q3NJd3I3aWozWl9iTXlMVGNFY3dXTUw?oc=5",
         "source": "연합뉴스",
         "time": "2026-12-08T00:49:04.000Z",
         "isToday": false
@@ -22172,17 +22172,17 @@
         "isToday": false
       },
       {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZ3JtNkNxb2dhVmlKdW1zZU15T1JpcVRfdkFyaFBUelNBb1V6RDczMGlIZng3VkhBY1FJTXhTWHhMbE56Z1ZYYUVra1NOZ2ZMYkR6MDNPbkE?oc=5",
-        "source": "메트로타임즈",
-        "time": "2026-12-06T10:02:06.000Z",
-        "isToday": false
-      },
-      {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxd9IBckFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxdw?oc=5",
         "source": "뉴스 따옴",
         "time": "2026-12-06T08:34:13.000Z",
+        "isToday": false
+      },
+      {
+        "title": "김상균 화성시의원, GTX-C 동탄역 연장·경기남부 동서횡단선 조기 추진 촉구",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUVllQjdVWjdLckp6bkRDMTg4Xy0tb0lvNElkQWJ1cVFHME85c0ZyYkszOE1sS3NaSUZ4Uy0yWnU4VmhSX1NvUEpkZkNsU3RqTE90dm5EU1MwREplOXgzTVl6cHhHWGF6aXfSAW5BVV95cUxNaHA3VEVpMzR6OElQenVnU2dOT0Vfb0oxUHhnN2QtZTlDQWtnamVNbnQweGdxcHZXbjF4ZkFSZFJWM1dGdGw3aktjczZCRG5PeEh2eF9zSERWS3Q0QnowamROczVKR1RGZGtGYzl6dw?oc=5",
+        "source": "미디어와이",
+        "time": "2026-12-06T08:00:00.000Z",
         "isToday": false
       }
     ]
