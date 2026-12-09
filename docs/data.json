@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:57:02.072Z",
+  "generatedAt": "2026-12-09T00:58:19.780Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-08T23:56:45.078Z",
+    "lastFetchedAt": "2026-12-09T00:57:54.324Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 56,
-      "recent24h": 693,
-      "frequent": 32,
-      "new": 10,
-      "fetchedAt": "2026-12-08T23:56:54.843Z"
+      "realtime": 88,
+      "recent24h": 610,
+      "frequent": 53,
+      "new": 18,
+      "fetchedAt": "2026-12-09T00:58:09.302Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 93건으로 **꾸준히 늘어 30일 최고치를 기록**했으며, 30일 전보다 7건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 움직이다가 최근 2주 사이 **10건으로 늘어 30일 전 대비 두 배**가 됐습니다. 두 평형 모두 최근 일주일은 큰 변동 없이 높은 수준을 유지하고 있습니다.",
-      "real": "33평은 최근 30일 3건, 평균 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)과 비슷한 수준이지만, **1년 전 무렵 평균 6억 4,600만 원보다 크게 오른** 상태입니다. 25평은 최근 30일 5건, **평균 7억 6,100만 원**으로 1년 전 무렵(5억 3,900만 원)보다 높고, 12월 5일 7억 9,500만 원에 역대 최고가가 나왔습니다. 다만 거래 건수가 적고 층별로 8억 원대 초반부터 10억 원까지 편차가 커, 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 오늘 93건으로 30일 전보다 7건 늘었고, 최근 12주 동안 **68건에서 93건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이를 오가다 최근 2주 연속 10건으로 올라섰고, 30일 전보다 5건 늘어 **30일 최저치의 두 배 수준**입니다.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 **1년 전 무렵(5억 3,900만 원)보다 크게 높아졌고**, 12월 5일 3층 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)보다 소폭 높으며, **1년 전 6억 4,600만 원 대비 상승한 수준**에서 움직이고 있습니다. 다만 최근 거래 건수가 적어 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커서, 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-08T23:57:00.952Z"
+      "generatedAt": "2026-12-09T00:58:17.225Z"
     },
     "history": [
       {
@@ -19161,7 +19161,40 @@
       "pyeong": 33,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2660597343",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261109",
+            "desc": "단지내 전망, 밝고 깨끗, 주인거주입주협의",
+            "bldg": "482동",
+            "realtor": "월드호박공인중개사사무소",
+            "firstSeen": "2026-11-09",
+            "days": 29,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2666865380",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261209",
+            "desc": "단지내 전망, 밝고 깨끗, 주인거주입주협의",
+            "bldg": "482동",
+            "realtor": "월드호박공인중개사사무소",
+            "firstSeen": "2026-11-09",
+            "days": 30,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2666749534",
@@ -19554,13 +19587,13 @@
           "beforeStart": false
         },
         {
-          "no": "2660597343",
+          "no": "2666865380",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "9/15",
           "dir": "남동향",
-          "confirm": "20261109",
+          "confirm": "20261209",
           "desc": "단지내 전망, 밝고 깨끗, 주인거주입주협의",
           "bldg": "482동",
           "realtor": "월드호박공인중개사사무소",
@@ -21959,14 +21992,14 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-08T23:57:02.070Z",
+    "fetchedAt": "2026-12-09T00:58:19.775Z",
     "today": "2026-12-09",
     "items": [
       {
         "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02X1hPZ2J1ZWFhZktERHNlWXhILURsVFJnSG51MldZR2wyTmlaclJFU1FQV1dIM1ZYTkJEaDhlTXdxeGR4Y1pWWVJBU1ZCWU9LTnNrRjJFX012NllfX3pFc2t0Z0t1Y1JUdjBUZ2YxNkxxaGPSAXdBVV95cUxPWFdJQk5TNFBsQlBpczZ4djlkcUluc1VZN2RuQTdsS3hMRW1SbFpWN3ZoZmcxYzBxTTBIaGxueXByNmUzbWVKLXMzekhsZnpCV0NFVWdXZmtCZVM3YU1WUVhaNHZ2ZVBuRXBYY1dfVXlwM0pxNmtQSQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
         "source": "뉴스프리존",
-        "time": "2026-12-08T08:24:53.000Z",
+        "time": "2026-12-08T08:32:59.000Z",
         "isToday": false
       },
       {
@@ -22035,7 +22068,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-08T23:57:02.027Z",
+    "fetchedAt": "2026-12-09T00:58:18.552Z",
     "today": "2026-12-09",
     "items": [
       {
