@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:27:23.573Z",
+  "generatedAt": "2026-12-09T01:57:31.143Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-09T01:27:05.725Z",
+    "lastFetchedAt": "2026-12-09T01:57:10.518Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 101,
-      "recent24h": 594,
-      "frequent": 60,
+      "realtime": 103,
+      "recent24h": 580,
+      "frequent": 61,
       "new": 22,
-      "fetchedAt": "2026-12-09T01:27:18.094Z"
+      "fetchedAt": "2026-12-09T01:57:23.280Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 93건으로 12주 전 68건에서 꾸준히 늘어 **12주간 약 25건 증가**했고, 30일 최고치를 기록 중이어서 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~8건 사이에서 움직이다 최근 2주 **10건으로 뛰어올라** 30일 전(5건) 대비 두 배가 됐습니다.",
-      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래돼 1년 전 무렵(5억 3,900만 원)보다 **약 2억 2천만 원 높고**, 12월 5일 7억 9,500만 원으로 역대 최고를 경신했습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷한 수준이지만, 거래 건수가 **7건에서 3건으로 줄었습니다**. 건수가 적어 평균은 층별 가격 차이(8억 5,000만~9억 7,000만 원)에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 93건으로 **꾸준히 늘어 30일 최고치**를 기록하고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 유지하다 최근 2주 사이 **10건으로 30일 전보다 5건 늘었습니다**. 두 평형 모두 매물이 늘어나는 방향이지만, 25평은 절대 건수가 적어 소폭 변화에도 흐름이 크게 보일 수 있습니다.",
+      "real": "25평은 최근 30일간 5건이 평균 7억 6,100만 원에 거래되어 **1년 전 무렵 평균 5억 3,900만 원보다 크게 높은 수준**이며, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷한 수준을 유지했지만, **거래는 7건에서 3건으로 줄었습니다**. 33평은 거래 건수가 적고 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 있어 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-09T01:27:23.268Z"
+      "generatedAt": "2026-12-09T01:57:29.300Z"
     },
     "history": [
       {
@@ -22216,9 +22216,23 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-09T00:58:19.775Z",
+    "fetchedAt": "2026-12-09T01:57:31.141Z",
     "today": "2026-12-09",
     "items": [
+      {
+        "title": "동탄트램 하루 7만 명 타야 본전… 화성시 \"손실액 산출은 아직\"",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVVZYZ0lXZHBaU3VXc1NjY2ItZDVmV3VkNVZDQUFrT2lVVnlLR3Fsa2JPaU9JNnRqQnZDN3d2WERFYVEzWDJldHBJenhndWZTSGt6STZTZFZOaW12cHNiM3ZrLWI5TGZ6RUI4?oc=5",
+        "source": "한국신용신문",
+        "time": "2026-12-09T01:43:00.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZU3ZiY3NsQnlsd2MySnY5cVVjZEprS000Z1FMbUVXZXFYMWN3NVZuUE5WMGpYOWZ1TTR2THVaX0FJZHlqMHA1OEprZ0JQT3c2RDhjbF9peHF1Ynp6VXh0c0FzRGg1emE5TW1wRA?oc=5",
+        "source": "경기포커스",
+        "time": "2026-12-09T00:42:47.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
@@ -22231,13 +22245,6 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42MTdMYmN3SEZ1a1Q0OGx1ZnQ4b0IzVDY5cjJRc2lXUW9oTHdaSDRYOWliTU5rSnhDQi1Jb2RxVGJMNXlaWWxYbmpXdkRmalVkNGExREZmWDBDdUF0UHJDVm5Hc3U5UlJwM2ZJ?oc=5",
         "source": "경기타임스 e",
         "time": "2026-12-08T07:23:46.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZ9IBckFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-08T06:16:35.000Z",
         "isToday": false
       },
       {
@@ -22281,18 +22288,11 @@
         "source": "경인매일",
         "time": "2026-11-20T08:00:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "신미숙 경기도의원, 외국인노동자 지원센터 중단과 동탄트램 지연 지적",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYXRMWHV0TFV2NjJhWXM0aXN4M3VpN3dqb1cwdmxKZF94SC14YzZ0VGUySmdvb25wOE5yd1lSU005cXA0LWVFMHN0RldsZ29BWDRaTEs1ZjFqRDdCajFva01lRC0?oc=5",
-        "source": "매일일보",
-        "time": "2026-11-19T08:00:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-09T00:58:18.552Z",
+    "fetchedAt": "2026-12-09T01:57:30.651Z",
     "today": "2026-12-09",
     "items": [
       {
