@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:27:09.152Z",
+  "generatedAt": "2026-12-09T10:57:11.038Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-09",
-    "lastFetchedAt": "2026-12-09T10:26:51.838Z",
+    "lastFetchedAt": "2026-12-09T10:56:52.176Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 87,
-      "recent24h": 527,
-      "frequent": 48,
-      "new": 23,
-      "fetchedAt": "2026-12-09T10:27:02.965Z"
+      "realtime": 79,
+      "recent24h": 525,
+      "frequent": 45,
+      "new": 20,
+      "fetchedAt": "2026-12-09T10:57:04.564Z"
     },
     "prevDate": "2026-12-08",
     "rows": [
@@ -18154,10 +18154,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 68건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건대에서 움직이다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**(11월 10일 5건 대비). 두 평형 모두 매물이 늘어나는 방향입니다.",
-      "real": "25평은 최근 30일 5건이 **평균 7억 6,100만원**에 거래됐고, 12월 5일 7억 9,500만원으로 역대 최고를 경신해 1년 전 무렵(5억 3,900만원)보다 크게 오른 수준입니다. 33평은 최근 30일 평균 9억 2,200만원으로 그전 30일(9억 700만원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균호가는 9억 9,400만원으로 최근 실거래보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 12주 전 68건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했으며, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 횡보하다가 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**.",
+      "real": "25평은 최근 30일 5건이 평균 7억 6,100만 원에 거래되어 1년 전 무렵(5억 3,900만 원)보다 크게 올랐고, 12월 5일 3층 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 **9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높지만**, 거래가 3건에 불과하고 건수도 7건에서 줄어 평균이 흔들릴 수 있습니다. 33평 평균호가(9억 9,400만 원)는 최근 실거래보다 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-09T10:27:08.865Z"
+      "generatedAt": "2026-12-09T10:57:09.816Z"
     },
     "history": [
       {
@@ -22566,7 +22566,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-09T09:57:12.285Z",
+    "fetchedAt": "2026-12-09T10:57:11.037Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -22591,6 +22591,13 @@
         "isToday": true
       },
       {
+        "title": "장철규 의원, \"동탄 트램 꼭 필요합니까?\"",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZ281Q3NwWDNYY0Vwa2N0OVJaMWNWRGw2OURQbnNQY015YnVWS250OXBaUWVWOThzY3F6eHc3ZmVhdDA3TVFHRGdubnFOQllMZFlQalpYUDFhWElGckdmWjRn?oc=5",
+        "source": "미담플러스",
+        "time": "2026-12-08T23:36:09.000Z",
+        "isToday": true
+      },
+      {
         "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
         "source": "뉴스프리존",
@@ -22605,17 +22612,17 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZ9IBckFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-08T06:16:35.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성특례시의회 오문섭 위원, 동탄트램 사업 및 교통환경 집중 점검",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QW5BMl9PTGRKM1BxNWVVN2dkZTJqRVJHRDEyUWZkVzJySGhmaVBBR21USW9xZHZCY2xyWFpmUFFRZmNsLUVBS0RFWHpvdWRxZ1A0MFFteTJzbk53VEtlaVNmeU0zLTNYZnNGS3FYTzFoUQ?oc=5",
         "source": "웹이코노미",
         "time": "2026-12-08T06:13:48.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZU3ZiY3NsQnlsd2MySnY5cVVjZEprS000Z1FMbUVXZXFYMWN3NVZuUE5WMGpYOWZ1TTR2THVaX0FJZHlqMHA1OEprZ0JQT3c2RDhjbF9peHF1Ynp6VXh0c0FzRGg1emE5TW1wRA?oc=5",
-        "source": "경기포커스",
-        "time": "2026-12-08T03:41:04.000Z",
         "isToday": false
       },
       {
@@ -22631,18 +22638,11 @@
         "source": "한국신용신문",
         "time": "2026-12-01T07:21:00.000Z",
         "isToday": false
-      },
-      {
-        "title": "[신도시 광역철도, 어긋난 궤도] 건설비도 운영적자도 지자체 몫으로…동탄트램의 구조적 재정 부담",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscFhFYnFpNE1LSGNTbXoyWmZmV3hucDJ1Q2VxVE5JUzRJSXIxVXZiQUk3SDRpdnlOVHRLSkZNbG5CZ3pvcXpseGxidXE5MVVTUm16ekZQM2tTWld3aGJBdDZn?oc=5",
-        "source": "경기신문",
-        "time": "2026-11-30T08:40:19.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-09T09:57:12.281Z",
+    "fetchedAt": "2026-12-09T10:57:10.949Z",
     "today": "2026-12-09",
     "items": [
       {
@@ -22695,6 +22695,13 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZ3JtNkNxb2dhVmlKdW1zZU15T1JpcVRfdkFyaFBUelNBb1V6RDczMGlIZng3VkhBY1FJTXhTWHhMbE56Z1ZYYUVra1NOZ2ZMYkR6MDNPbkE?oc=5",
+        "source": "메트로타임즈",
+        "time": "2026-12-06T10:02:06.000Z",
+        "isToday": false
+      },
+      {
         "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxd9IBckFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxdw?oc=5",
         "source": "뉴스 따옴",
@@ -22706,13 +22713,6 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUVllQjdVWjdLckp6bkRDMTg4Xy0tb0lvNElkQWJ1cVFHME85c0ZyYkszOE1sS3NaSUZ4Uy0yWnU4VmhSX1NvUEpkZkNsU3RqTE90dm5EU1MwREplOXgzTVl6cHhHWGF6aXfSAW5BVV95cUxNaHA3VEVpMzR6OElQenVnU2dOT0Vfb0oxUHhnN2QtZTlDQWtnamVNbnQweGdxcHZXbjF4ZkFSZFJWM1dGdGw3aktjczZCRG5PeEh2eF9zSERWS3Q0QnowamROczVKR1RGZGtGYzl6dw?oc=5",
         "source": "미디어와이",
         "time": "2026-12-06T08:00:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TRUVBYWJmYllTUTRGYlJiRllLNUZueG5jUFY2amQ4R09QRE9GaWt1T2Itd0xZaUJOcUVnTTE3c25Oekc3V3RmcDM0S1B1XzNBTjc0ZmpLMldNUFBSVGlDbGVRd0EzZlgyUFQ2YU15aVHSAXBBVV95cUxOU0VFQWFiZmJZU1E0RmJSYkZZSzVGbnhuY1BWNmpkOEdPUERPRmlrdU9iLXdMWWlCTnFFZ00xN3NuTnpHN1d0ZnAzNEtQdV8zQU43NGZqSzJXTVBQUlRpQ2xlUXdBM2ZYMlBUNmFNeWlR?oc=5",
-        "source": "더글로벌타임즈",
-        "time": "2026-12-06T07:25:22.000Z",
         "isToday": false
       }
     ]
