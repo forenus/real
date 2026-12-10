@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T18:57:27.233Z",
-  "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
+  "generatedAt": "2026-12-10T23:01:19.460Z",
+  "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15912,11 +15912,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 13,
+      "realtime": 14,
       "recent24h": 411,
       "frequent": 6,
       "new": 2,
-      "fetchedAt": "2026-12-10T18:57:18.359Z"
+      "fetchedAt": "2026-12-10T19:02:12.774Z"
     },
     "prevDate": "2026-12-10",
     "rows": [
@@ -22053,83 +22053,12 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-10T18:27:30.562Z",
-    "today": "2026-12-11",
-    "items": [
-      {
-        "title": "화성특례시의회, 동탄트램 본공사 전 전면 점검 촉구",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wQVVlTTBrc1JETGpJNGZXYnZRUU5PNlZBMnN5cGFaS21xaEdRSlhfMVdmOEJWNWxhbWRZTE81YTAwa0d1TmZSeGdVNlRlMUJuRC05c1VXbmFBeTV6Q3BrRXdReFp2QV9pRVhXS0RVSWdfUQ?oc=5",
-        "source": "웹이코노미",
-        "time": "2026-12-10T10:04:27.000Z",
-        "isToday": false
-      },
-      {
-        "title": "장철규 화성시의원 “17년 전 동탄트램 계획, 달라진 교통환경에 맞는지 점검해야”",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tZHU4VmQ3dHhudzhFZ3lRNm42NWFISl83MzRDTnZUMmhPSWVkai1LdHFkdWxHY1VTdzVTUWpYcWt4SDBqQVhZbUUzUVpGdlN3MDEzVC01ZkR2Zw?oc=5",
-        "source": "데일리엔뉴스",
-        "time": "2026-12-10T07:55:52.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
-        "source": "아시아투데이",
-        "time": "2026-12-10T04:46:48.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 장철규 의원 시정 질문 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\"",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ySkh5a0pMc1VVTHVHaklJM0Q3QlZ5ckxQa1VfeklXb3pGZjlCMzZ3bDA0clpNeHRXRVg1ZXhaakxfOGd4Y243Y05n?oc=5",
-        "source": "경기평화신문",
-        "time": "2026-12-10T04:39:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LcHhnRGdib1h1UlBSbm0xem45VFFXSjdJUXB3OFdDWnFHT3ZIQ3JqWFdIeEZQSDJZcXJHRGJTNmRHWHVIWDdrakt1UUNITE9aY0M4RkU4eVZObnpyVzJGVjd1emtvdzZwdFViTTllaGk?oc=5",
-        "source": "신아일보",
-        "time": "2026-12-10T03:47:38.000Z",
-        "isToday": false
-      },
-      {
-        "title": "장철규 화성시의원, “본공사 앞두고 동탄트램 점검해야 할 때”",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXN2JvWVY4aDhnU25sQm1lbmQtRloxMFc0TVNHOXlabzl4UzZLbl91ZmJQS0hwMEV4RlpVVDdZRGF5QkNRQ254M1pYLVBLQ1lHMnNfamt2d05SM09LX3JjMXFB?oc=5",
-        "source": "경기뉴스광장",
-        "time": "2026-12-10T02:10:10.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회 장철규 의원, 최초 계획 이후 17년… 달라진 교통환경 속 동탄트램, 여전히 필요한가?",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oY1ZHSWtXSUY3QV83emVYY3dhY0llSFpYOFJLazF0dGZLRFVGR05LU3J0UWRRcEI0dGlzM3NWWWVvVTlaeVZDZXZLLS1tMDFrRzBBVWFxend3bXhaSEtObkdwaw?oc=5",
-        "source": "시사미래신문",
-        "time": "2026-12-09T05:34:11.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시의회, 조직개편 의결과 동탄트램 점검",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSDkxdTRsVTRsNzJfZWpvVU5pcDQwQXkxMFBlNVhLTFgxbHFPSXprWTRTV3M0a1JMd1dXcTI1eUZ6NG43dy12MmFMWTlqeUJSaEJudExfZnVXQ1U?oc=5",
-        "source": "한국소통투데이",
-        "time": "2026-12-09T05:15:03.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄트램 하루 7만 명 타야 본전… 화성시 \"손실액 산출은 아직\"",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVVZYZ0lXZHBaU3VXc1NjY2ItZDVmV3VkNVZDQUFrT2lVVnlLR3Fsa2JPaU9JNnRqQnZDN3d2WERFYVEzWDJldHBJenhndWZTSGt6STZTZFZOaW12cHNiM3ZrLWI5TGZ6RUI4?oc=5",
-        "source": "한국신용신문",
-        "time": "2026-12-09T01:43:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[오피니언] 동탄트램, 주민과의 약속은 반드시 지켜져야 합니다",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdzRXWjdGcTh2aktDQVlYSmFISnppdU95OW4zNnFxQTJHd0pLSEhOMlRHQ1g1alpLM3hFY2VmdGxqeTM0anctcXNnc0xReXdXU0ZTSlc4SDlqMW9NZGVJN01B?oc=5",
-        "source": "미담플러스",
-        "time": "2026-12-09T00:25:27.000Z",
-        "isToday": false
-      }
-    ]
+    "fetchedAt": null,
+    "items": [],
+    "error": "뉴스 응답 오류: HTTP 429"
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-10T18:27:30.504Z",
+    "fetchedAt": "2026-12-10T23:01:19.419Z",
     "today": "2026-12-11",
     "items": [
       {
@@ -22189,17 +22118,17 @@
         "isToday": false
       },
       {
-        "title": "팀홀튼, 화성 동탄에 첫 매장…경기 남부 진출 확대",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWOUZUQmFzdFZ3M0lWRDAyaTRaS1YzRmRoeDRWZkNITUNoMlk2ZDk1NzBENEQzZXNxMmdnS3M1Qk1YbVdEVW1uNTdkOV9oS1RPNVYwY3JNaS3SAVhBVV95cUxQVjlGVEJhc3RWdzNJVkQwMmk0WktWM0ZkaHg0VmZDSE1DaDJZNmQ5NTcwRDREM2VzcTJnZ0tzNUJNWG1XRFVtbjU3ZDlfaEtUTzVWMGNyTWkt?oc=5",
-        "source": "SBS Biz",
-        "time": "2026-12-08T00:57:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wdlhkeXVicTBrZW9YRDRWcl9EdFRiQW9STXoxZURtUU5fZlJHR3dlU052aG1HSzlLVjczT0dDVFgxUGkzMHBQdERkd1dEaTA0NTZvUk83bU8yd3c1ZUNhSTQyZDdsd9IBakFVX3lxTE1DdTRiUlFCdF9JdGV6Q0lJWGFaUVBjYkluUXRuQmY2eDh0Tm9YRXU2NHloaGxNWjBUc2NYZVBaLTFfbmR1OFdrWWFkZkVDM0dLMXFuWDNKT09HWVEyU0ZPUXhVbDJwM0RqRUE?oc=5",
         "source": "새한일보",
         "time": "2026-12-07T02:10:26.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HV2RHVVNmSDl6S0xRckQwUjBmNWVvQjFfWVpaNjlPLVJoVHhyV1NWMTFEczl1eU5WMTJybUVaaXdLdEhkbGJjTXdsNzRNaHNTYUdkYmt1Ui14bU5hamEzeVNKMTJBZw?oc=5",
+        "source": "열린뉴스통신",
+        "time": "2026-12-06T12:05:59.000Z",
         "isToday": false
       }
     ]
