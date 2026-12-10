@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:27:35.604Z",
+  "generatedAt": "2026-12-10T02:29:16.481Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-10",
-    "lastFetchedAt": "2026-12-10T01:27:18.590Z",
+    "lastFetchedAt": "2026-12-10T02:28:20.282Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 81,
-      "recent24h": 435,
-      "frequent": 56,
-      "new": 15,
-      "fetchedAt": "2026-12-10T01:27:25.443Z"
+      "realtime": 94,
+      "recent24h": 434,
+      "frequent": 68,
+      "new": 12,
+      "fetchedAt": "2026-12-10T02:25:00.751Z"
     },
     "prevDate": "2026-12-09",
     "rows": [
@@ -18167,10 +18167,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 95건으로 꾸준히 늘어 **30일 최고치인 95건**을 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이를 오가다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**(30일 전 대비 +5건).",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,400에 거래됐고, 12월 5일 3층이 **역대 최고인 7억 9,500**을 기록해 1년 전 무렵(평균 5억 3,900)보다 높은 수준입니다. 33평은 최근 30일 3건 평균 **9억 2,200으로 그전 30일(9억 700)보다 소폭 올랐으나**, 거래 건수가 7건에서 3건으로 줄어 평균이 흔들릴 수 있습니다. 33평 평균호가는 9억 9,400으로 최근 실거래가보다 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 69건에서 95건으로 꾸준히 늘었고, **오늘 95건으로 30일 최고치**를 기록해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 오가다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,400에 거래됐고, 12월 5일 3층이 **7억 9,500으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 3건 평균 9억 2,200으로 그전 30일(9억 700)보다 소폭 올랐으며, **1년 전 평균 6억 4,600 대비 크게 상승**한 수준입니다. 다만 두 평형 모두 최근 거래 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-10T01:27:31.136Z"
+      "generatedAt": "2026-12-10T02:29:14.834Z"
     },
     "history": [
       {
@@ -18864,7 +18864,40 @@
       "pyeong": 25,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2667035213",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261209",
+            "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
+            "bldg": "478동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 84,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667139095",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261210",
+            "desc": "주출입구 인접동,생활편리한 로얄동,동간거리 넓고 일조권 굿,입주별도협의가",
+            "bldg": "478동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 85,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2666775675",
@@ -18987,16 +19020,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667035213",
+          "no": "2667139095",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 1,000",
           "floor": "5/15",
           "dir": "남서향",
-          "confirm": "20261209",
-          "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
+          "confirm": "20261210",
+          "desc": "주출입구 인접동,생활편리한 로얄동,동간거리 넓고 일조권 굿,입주별도협의가",
           "bldg": "478동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-09-16",
           "days": 85,
           "beforeStart": false
@@ -19178,7 +19211,104 @@
       "pyeong": 33,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2666685472",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261208",
+            "desc": "",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 15,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667136858",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261210",
+            "desc": "급매. 전면동, 탁트인 치동천 뷰, 입주가. 로얄동호수, 일조권굿",
+            "bldg": "488동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 16,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2665384024",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "5/25",
+            "dir": "남서향",
+            "confirm": "20261202",
+            "desc": "전자계약가능 84A 남서향 조망굿 , 입주민이 운영",
+            "bldg": "474동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 62,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667141780",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "5/25",
+            "dir": "남서향",
+            "confirm": "20261210",
+            "desc": "추천,입주협의, 사이드 트인뷰, 잔금전 인테리어가능,일조권 굿, 주차편리",
+            "bldg": "474동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 63,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2665165223",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 7,000",
+            "floor": "10/15",
+            "dir": "남향",
+            "confirm": "20261201",
+            "desc": "공동X 탁트인 치동천뷰 주인거주 집상태 최상 전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 178,
+            "beforeStart": true
+          },
+          "after": {
+            "no": "2667156333",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 7,000",
+            "floor": "10/15",
+            "dir": "남향",
+            "confirm": "20261210",
+            "desc": "공동X 탁트인 치동천뷰 주인거주 집상태 최상 전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 179,
+            "beforeStart": true
+          }
+        }
+      ],
       "current": [
         {
           "no": "2667033830",
@@ -19451,16 +19581,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666685472",
+          "no": "2667136858",
           "pyeong": 33,
           "excl": 84,
           "price": "9억",
           "floor": "8/15",
           "dir": "남서향",
-          "confirm": "20261208",
-          "desc": "",
+          "confirm": "20261210",
+          "desc": "급매. 전면동, 탁트인 치동천 뷰, 입주가. 로얄동호수, 일조권굿",
           "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-11-24",
           "days": 16,
           "beforeStart": false
@@ -19871,6 +20001,21 @@
           "beforeStart": false
         },
         {
+          "no": "2667141780",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "5/25",
+          "dir": "남서향",
+          "confirm": "20261210",
+          "desc": "추천,입주협의, 사이드 트인뷰, 잔금전 인테리어가능,일조권 굿, 주차편리",
+          "bldg": "474동",
+          "realtor": "예스포레너스공인중개사사무소",
+          "firstSeen": "2026-10-08",
+          "days": 63,
+          "beforeStart": false
+        },
+        {
           "no": "2666850145",
           "pyeong": 33,
           "excl": 84,
@@ -19896,21 +20041,6 @@
           "desc": "중문 단지조망 예쁨  전자계약가능",
           "bldg": "482동",
           "realtor": "포레너스유성공인중개사사무소",
-          "firstSeen": "2026-10-08",
-          "days": 63,
-          "beforeStart": false
-        },
-        {
-          "no": "2665384024",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "5/25",
-          "dir": "남서향",
-          "confirm": "20261202",
-          "desc": "전자계약가능 84A 남서향 조망굿 , 입주민이 운영",
-          "bldg": "474동",
-          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-10-08",
           "days": 63,
           "beforeStart": false
@@ -20441,6 +20571,21 @@
           "beforeStart": false
         },
         {
+          "no": "2667156333",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 7,000",
+          "floor": "10/15",
+          "dir": "남향",
+          "confirm": "20261210",
+          "desc": "공동X 탁트인 치동천뷰 주인거주 집상태 최상 전자계약가능",
+          "bldg": "488동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 179,
+          "beforeStart": true
+        },
+        {
           "no": "2666908352",
           "pyeong": 33,
           "excl": 84,
@@ -20526,21 +20671,6 @@
           "desc": "햇살좋고 3층높이감1층,아이키우기좋은집",
           "bldg": "483동",
           "realtor": "탑포레너스공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 179,
-          "beforeStart": true
-        },
-        {
-          "no": "2665165223",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 7,000",
-          "floor": "10/15",
-          "dir": "남향",
-          "confirm": "20261201",
-          "desc": "공동X 탁트인 치동천뷰 주인거주 집상태 최상 전자계약가능",
-          "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-06-14",
           "days": 179,
           "beforeStart": true
@@ -22036,9 +22166,23 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-10T01:27:35.594Z",
+    "fetchedAt": "2026-12-10T02:29:16.433Z",
     "today": "2026-12-10",
     "items": [
+      {
+        "title": "장철규 화성시의원, “본공사 앞두고 동탄트램 점검해야 할 때”",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXN2JvWVY4aDhnU25sQm1lbmQtRloxMFc0TVNHOXlabzl4UzZLbl91ZmJQS0hwMEV4RlpVVDdZRGF5QkNRQ254M1pYLVBLQ1lHMnNfamt2d05SM09LX3JjMXFB?oc=5",
+        "source": "경기뉴스광장",
+        "time": "2026-12-10T02:10:10.000Z",
+        "isToday": true
+      },
+      {
+        "title": "장철규 의원 시정 질문, “본공사를 앞둔 지금, 동탄트램을 점검해야 할 때”",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WENKSGhWcVh1by1YRlFOQk5MWW0zblM5UmFiSl96dVFDNkM3Sks5NHhTRV93QllmQndKcEdRTlZ4VGtfblZ3ZFhBaXFJSmlxMXZwWTllckV4X2c3MGlKN2dsdzlTTVZmWHBR?oc=5",
+        "source": "서울뉴스통신",
+        "time": "2026-12-10T01:52:16.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시의회, 조직개편 의결과 동탄트램 점검",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSDkxdTRsVTRsNzJfZWpvVU5pcDQwQXkxMFBlNVhLTFgxbHFPSXprWTRTV3M0a1JMd1dXcTI1eUZ6NG43dy12MmFMWTlqeUJSaEJudExfZnVXQ1U?oc=5",
@@ -22082,37 +22226,23 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZ9IBckFVX3lxTFA1aU9xUG9EMjNkQ1ZjQW83Y2FPdTlIRDc4VFB6T1FMVzF3cGNTTjdsbm9zeklkNHk5MVY5aDFuOEN2ZXVjTmpNdVllQ2pZRm9VdVBpRjJzWmhhU2RjOFVTUDFYRGZhZ0YxM3hNakx0VDRWZw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-08T06:16:35.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성특례시의회 오문섭 위원, 동탄트램 사업 및 교통환경 집중 점검",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QW5BMl9PTGRKM1BxNWVVN2dkZTJqRVJHRDEyUWZkVzJySGhmaVBBR21USW9xZHZCY2xyWFpmUFFRZmNsLUVBS0RFWHpvdWRxZ1A0MFFteTJzbk53VEtlaVNmeU0zLTNYZnNGS3FYTzFoUQ?oc=5",
         "source": "웹이코노미",
         "time": "2026-12-08T06:13:48.000Z",
         "isToday": false
-      },
-      {
-        "title": "화성특례시의회 오문섭 도시건설위원회 위원, 동탄트램 사업부터 생활밀착형 교통환경까지 집중 점검",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZU3ZiY3NsQnlsd2MySnY5cVVjZEprS000Z1FMbUVXZXFYMWN3NVZuUE5WMGpYOWZ1TTR2THVaX0FJZHlqMHA1OEprZ0JQT3c2RDhjbF9peHF1Ynp6VXh0c0FzRGg1emE5TW1wRA?oc=5",
-        "source": "경기포커스",
-        "time": "2026-12-08T03:41:04.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
-        "source": "경기신문",
-        "time": "2026-12-03T08:18:03.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eDRzTEZfOFN5MDhFQnBaNXJpTGJ6QlZPVkxpS3F1NDZsdk9sYXFxbHYtMTNYc1NkMmp6UFBFTDZIajBkOThqZHBYSlQxZndEUmFlWW1MMzlHMjBpUW4yNVZxc2NpVEVqck5v?oc=5",
-        "source": "한국신용신문",
-        "time": "2026-12-01T07:21:00.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-10T01:27:32.355Z",
+    "fetchedAt": "2026-12-10T02:29:16.480Z",
     "today": "2026-12-10",
     "items": [
       {
