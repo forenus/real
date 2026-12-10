@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:30:43.048Z",
+  "generatedAt": "2026-12-10T06:28:57.722Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-10",
-    "lastFetchedAt": "2026-12-10T05:29:36.245Z",
+    "lastFetchedAt": "2026-12-10T06:28:11.017Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 79,
-      "recent24h": 422,
-      "frequent": 51,
-      "new": 11,
-      "fetchedAt": "2026-12-10T04:46:41.221Z"
+      "realtime": 73,
+      "recent24h": 425,
+      "frequent": 41,
+      "new": 12,
+      "fetchedAt": "2026-12-10T06:28:22.503Z"
     },
     "prevDate": "2026-12-09",
     "rows": [
@@ -18167,10 +18167,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 95건으로 **꾸준히 늘어 30일 내 최고치**를 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준에서 횡보하다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**. 두 평형 모두 30일 전보다 매물이 많아진 상태입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,400만 원에 거래됐고, 12월 5일 3층이 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높으며, 1년 전 무렵 평균 6억 4,600만 원과 비교하면 **약 2억 7천만 원 오른 수준**입니다. 다만 최근 거래가 3~4건으로 적고 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 오가다 최근 2주 사이 **10건으로 급증**해 30일 전 대비 두 배가 되었습니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,400만 원에 거래되었고, 12월 5일 3층이 **7억 9,500만 원으로 역대 최고**를 경신했습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)과 비슷하며, 1년 전 무렵 6억 4,600만 원보다 **약 2억 7천만 원 높은 수준**입니다. 다만 최근 거래 건수가 적어 평균이 층·개별 거래에 따라 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-10T05:30:38.605Z"
+      "generatedAt": "2026-12-10T06:28:54.557Z"
     },
     "history": [
       {
@@ -22422,7 +22422,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-10T05:01:16.137Z",
+    "fetchedAt": "2026-12-10T06:28:57.720Z",
     "today": "2026-12-10",
     "items": [
       {
@@ -22433,17 +22433,17 @@
         "isToday": true
       },
       {
+        "title": "화성특례시의회, 장철규 의원 시정 질문 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\"",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5XSUw5Wmh2SzlUWUlpOVVEdjdxeWRrTFdYcFNCYWVFN0FvQTJJMk1LTndfa0tJazQzZEZ4Z0EwQW5mU28?oc=5",
+        "source": "경기in",
+        "time": "2026-12-10T04:39:00.000Z",
+        "isToday": true
+      },
+      {
         "title": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LcHhnRGdib1h1UlBSbm0xem45VFFXSjdJUXB3OFdDWnFHT3ZIQ3JqWFdIeEZQSDJZcXJHRGJTNmRHWHVIWDdrakt1UUNITE9aY0M4RkU4eVZObnpyVzJGVjd1emtvdzZwdFViTTllaGk?oc=5",
         "source": "신아일보",
         "time": "2026-12-10T03:47:38.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성특례시의회, 장철규 의원 시정 질문 “본공사를 앞둔 지금, 동탄트램을 점검해야 할 때”",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FTS1BOVo3cTZtXzVxcHlkM3c2TkQ0S1ktQUY2TEJ6VFplUXBYbzV1Sk9lbHlkek9IT29pMUJ6Y0t5WFc3NkJ5U3hOTzUyOXNnZlN5YzBRSzlQY19sY1RIbTFmcFFLSHM?oc=5",
-        "source": "경인신문",
-        "time": "2026-12-10T03:15:28.000Z",
         "isToday": true
       },
       {
@@ -22498,9 +22498,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-10T05:01:16.172Z",
+    "fetchedAt": "2026-12-10T06:28:57.686Z",
     "today": "2026-12-10",
     "items": [
+      {
+        "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15Z3pjZjZNVk9vWmFBN0lBaWJXS05rMWt0ZEFyVjdZZk5TRUlMS2I4RmJCTnBqRjYwcU82WXJoa1NXRkozQk5tM1FwQW8?oc=5",
+        "source": "한국IT산업뉴스",
+        "time": "2026-12-10T05:30:34.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시, 철도노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배차",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMSXVNV1oyS18xT3dQTG1lel8zaVBSbUpLLTJTUHViX0Vaa0tMbTNiWXV3eG5YWVFya3QwMmRjUDNTV2pna0ZZbURScXZwQmk2YzNkTTNiVEZPRi05ZGY5NXZCNXQ3YlJmaW81V2Fn?oc=5",
@@ -22562,13 +22569,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HV2RHVVNmSDl6S0xRckQwUjBmNWVvQjFfWVpaNjlPLVJoVHhyV1NWMTFEczl1eU5WMTJybUVaaXdLdEhkbGJjTXdsNzRNaHNTYUdkYmt1Ui14bU5hamEzeVNKMTJBZw?oc=5",
         "source": "열린뉴스통신",
         "time": "2026-12-06T12:05:59.000Z",
-        "isToday": false
-      },
-      {
-        "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxd9IBckFVX3lxTFA5WjFlVk80VVQ5NUF6S2t5VjdJX0l0azZ6NDl1dWxwZXJnSGFkcnBucmlHbW5EQWZOQUFfTmliV3pNQThQWnNjTl9fTmpveXlwcVk5OU9CWXlOdmNYMzVETUNXV1VZSlJYYnF1X0ZJdVBxdw?oc=5",
-        "source": "뉴스 따옴",
-        "time": "2026-12-06T08:34:13.000Z",
         "isToday": false
       }
     ]
