@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:27:34.243Z",
+  "generatedAt": "2026-12-10T11:59:14.345Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-10",
-    "lastFetchedAt": "2026-12-10T11:27:10.940Z",
+    "lastFetchedAt": "2026-12-10T11:58:48.677Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 85,
-      "recent24h": 421,
-      "frequent": 46,
-      "new": 22,
-      "fetchedAt": "2026-12-10T11:27:26.550Z"
+      "realtime": 93,
+      "recent24h": 424,
+      "frequent": 48,
+      "new": 26,
+      "fetchedAt": "2026-12-10T11:59:06.753Z"
     },
     "prevDate": "2026-12-09",
     "rows": [
@@ -18167,10 +18167,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 9건 많습니다. 25평은 5~8건 수준에서 움직이다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,400만 원에 거래됐고, 12월 5일 3층이 7억 9,500만 원으로 역대 최고를 기록하는 등 **1년 전 무렵(5억 3,900만 원)보다 크게 오른 수준**입니다. 33평은 최근 30일 3건의 평균이 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷하지만, 거래가 **7건에서 3건으로 줄었습니다**. 건수가 적어 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 기록했고, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 오가다 최근 2주 사이 **10건으로 두 배 가까이 증가**해 30일 전 대비 5건 늘었습니다.",
+      "real": "25평은 최근 30일 4건이 평균 7억 5,400만 원에 거래됐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 새로 썼습니다. 1년 전 무렵 평균 5억 3,900만 원과 비교하면 크게 오른 수준이지만, 거래가 적어 평균은 흔들릴 수 있습니다. 33평은 최근 30일 3건, 평균 **9억 2,200만 원으로 직전 30일(9억 700만 원)과 비슷한 수준**이며, 거래 건수는 7건에서 3건으로 줄었습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-10T11:27:32.333Z"
+      "generatedAt": "2026-12-10T11:59:12.246Z"
     },
     "history": [
       {
@@ -22454,7 +22454,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-10T11:27:34.241Z",
+    "fetchedAt": "2026-12-10T11:59:14.316Z",
     "today": "2026-12-10",
     "items": [
       {
@@ -22530,7 +22530,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-10T11:27:34.232Z",
+    "fetchedAt": "2026-12-10T11:59:13.904Z",
     "today": "2026-12-10",
     "items": [
       {
@@ -22542,10 +22542,17 @@
       },
       {
         "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84eXBJckZlLU9yT2dWd2YtdXFBc09BWE5LS0wzekFCTUd2WC1xZjk4a3FLXy0yek9UVkVKNDFoZ0QyMDA?oc=5",
-        "source": "한국공공정책신문",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15Z3pjZjZNVk9vWmFBN0lBaWJXS05rMWt0ZEFyVjdZZk5TRUlMS2I4RmJCTnBqRjYwcU82WXJoa1NXRkozQk5tM1FwQW8?oc=5",
+        "source": "한국IT산업뉴스",
         "time": "2026-12-10T05:30:34.000Z",
         "isToday": true
+      },
+      {
+        "title": "화성 동탄구 출범 첫 연말 밝히는 ‘크리스마스 점등식’ 개최",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rRGdiYlVUNThnZ3hVYkx5Nzg3Tzhybm04cUh6UEpBNGFNWEk4OGJMenlJZmlsM1ZjZ2QtZGN4MnZXTEdGTU9qTWN5OG9lU2dn?oc=5",
+        "source": "동네정치",
+        "time": "2026-12-09T14:44:00.000Z",
+        "isToday": false
       },
       {
         "title": "화성시, 철도노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배차",
@@ -22594,13 +22601,6 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yWTR5VEtobnp0S0Y4VXNvcnNlVHZNYUctVjFfWkZTblZVMjBxVUt5R1R1UU9SZkgwd2t2WEhRYWlrME5jd2NmN1pGM09La3VMQktVSm5qeHVvbzDSAWBBVV95cUxPdWQ1OFphczFJdjJfakRiN1RMQWcwRm8teHdDV2JENFlhWnd1MkIyVVBTSGhXdWlESDNyUnBpS0lzY0tDNXBfb0w2Q3NJd3I3aWozWl9iTXlMVGNFY3dXTUw?oc=5",
         "source": "연합뉴스",
         "time": "2026-12-08T00:49:04.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wdlhkeXVicTBrZW9YRDRWcl9EdFRiQW9STXoxZURtUU5fZlJHR3dlU052aG1HSzlLVjczT0dDVFgxUGkzMHBQdERkd1dEaTA0NTZvUk83bU8yd3c1ZUNhSTQyZDdsd9IBakFVX3lxTE1DdTRiUlFCdF9JdGV6Q0lJWGFaUVBjYkluUXRuQmY2eDh0Tm9YRXU2NHloaGxNWjBUc2NYZVBaLTFfbmR1OFdrWWFkZkVDM0dLMXFuWDNKT09HWVEyU0ZPUXhVbDJwM0RqRUE?oc=5",
-        "source": "새한일보",
-        "time": "2026-12-07T02:10:26.000Z",
         "isToday": false
       }
     ]
