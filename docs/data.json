@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:27:20.832Z",
+  "generatedAt": "2026-12-10T07:58:07.739Z",
   "collectUrl": "https://week-heat-derek-commerce.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-10",
-    "lastFetchedAt": "2026-12-10T07:26:57.329Z",
+    "lastFetchedAt": "2026-12-10T07:57:37.606Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 72,
-      "recent24h": 421,
-      "frequent": 42,
-      "new": 13,
-      "fetchedAt": "2026-12-10T07:27:14.719Z"
+      "realtime": 85,
+      "recent24h": 418,
+      "frequent": 52,
+      "new": 16,
+      "fetchedAt": "2026-12-10T07:57:56.202Z"
     },
     "prevDate": "2026-12-09",
     "rows": [
@@ -18167,10 +18167,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 69건에서 95건으로 꾸준히 늘어 **30일 전보다 9건 증가한 95건**으로 30일 최고치를 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이에서 머물다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**.",
-      "real": "25평은 최근 30일 4건이 평균 7억 5,400만원에 거래됐고, 12월 5일 **7억 9,500만원으로 역대 최고가**를 기록해 1년 전 무렵 평균 5억 3,900만원보다 크게 오른 수준입니다. 33평은 최근 30일 평균이 **9억 2,200만원으로 그전 30일(9억 700만원)보다 소폭 높았지만**, 거래가 3건으로 줄어 평균이 흔들릴 수 있습니다. 33평 평균호가는 9억 9,400만원으로 실거래가보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 95건으로 **꾸준히 늘어 30일 최고치**를 기록했고, 30일 전보다 9건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 오가다 최근 2주 사이 **10건으로 두 배 가까이 늘었습니다**. 25평은 매물 규모가 작아 몇 건의 변화에도 흐름이 크게 달라 보일 수 있습니다.",
+      "real": "25평은 최근 30일 4건 평균 7억 5,400으로, 1년 전 무렵 평균 5억 3,900보다 **2억 원 넘게 높은 수준**이며 12월 5일 7억 9,500에 역대 최고가를 새로 썼습니다. 33평은 최근 30일 평균 9억 2,200으로 그 전 30일(9억 700)보다 소폭 올랐으나, 거래가 **7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적고 층에 따라 8억 5,000~9억 7,000처럼 편차가 커 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-10T07:27:20.517Z"
+      "generatedAt": "2026-12-10T07:58:03.342Z"
     },
     "history": [
       {
@@ -19229,16 +19229,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2667177038",
+            "no": "2667270368",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 4,000",
             "floor": "저/25",
             "dir": "남동향",
             "confirm": "20261210",
-            "desc": "입주가, A타입, 트인 산뷰, 기준층, 초중고 인접동",
+            "desc": "전면4계절산뷰 조용 쾌적 중문 한백초중고 11자상가 치동천공원근접",
             "bldg": "472동",
-            "realtor": "예스포레너스공인중개사사무소",
+            "realtor": "반도2차동탄골드공인중개사사무소",
             "firstSeen": "2026-12-08",
             "days": 2,
             "beforeStart": false
@@ -19401,6 +19401,38 @@
             "realtor": "예스포레너스공인중개사사무소",
             "firstSeen": "2026-10-08",
             "days": 63,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2666924351",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남서향",
+            "confirm": "20261209",
+            "desc": "A타입,대단지,트여있는단지조망,27.5월입주가능",
+            "bldg": "486동",
+            "realtor": "동탄이지공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 77,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2667277417",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261210",
+            "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
+            "bldg": "486동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 78,
             "beforeStart": false
           }
         },
@@ -19597,16 +19629,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667177038",
+          "no": "2667270368",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "저/25",
           "dir": "남동향",
           "confirm": "20261210",
-          "desc": "입주가, A타입, 트인 산뷰, 기준층, 초중고 인접동",
+          "desc": "전면4계절산뷰 조용 쾌적 중문 한백초중고 11자상가 치동천공원근접",
           "bldg": "472동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "반도2차동탄골드공인중개사사무소",
           "firstSeen": "2026-12-08",
           "days": 2,
           "beforeStart": false
@@ -20377,16 +20409,16 @@
           "beforeStart": false
         },
         {
-          "no": "2666924351",
+          "no": "2667277417",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "6/15",
-          "dir": "남서향",
-          "confirm": "20261209",
-          "desc": "A타입,대단지,트여있는단지조망,27.5월입주가능",
+          "dir": "남동향",
+          "confirm": "20261210",
+          "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
           "bldg": "486동",
-          "realtor": "동탄이지공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-23",
           "days": 78,
           "beforeStart": false
@@ -22422,21 +22454,28 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-10T07:00:27.710Z",
+    "fetchedAt": "2026-12-10T07:58:07.735Z",
     "today": "2026-12-10",
     "items": [
+      {
+        "title": "장철규 화성시의원 “17년 전 동탄트램 계획, 달라진 교통환경에 맞는지 점검해야”",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tZHU4VmQ3dHhudzhFZ3lRNm42NWFISl83MzRDTnZUMmhPSWVkai1LdHFkdWxHY1VTdzVTUWpYcWt4SDBqQVhZbUUzUVpGdlN3MDEzVC01ZkR2Zw?oc=5",
+        "source": "데일리엔뉴스",
+        "time": "2026-12-10T07:55:52.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시의회, 장철규 의원, \"동탄트램 점검해야 할 때”",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUER0UVJGMngwMHZULTZMSVBIQ2lOSDJBQjN1MVFRa1lHWEhIc1RyQ3hEMGFnXzJ5RDdpQ0VKUExVbllBdXk3LUpsVXFZbmItbkJHakFHdXVCZDVrTTFkcEJ0Uy1FQjR3?oc=5",
+        "source": "뉴스피크",
+        "time": "2026-12-10T07:13:33.000Z",
+        "isToday": true
+      },
       {
         "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
         "source": "아시아투데이",
         "time": "2026-12-10T04:46:48.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성특례시의회, 장철규 의원 시정 질문 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\"",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5XSUw5Wmh2SzlUWUlpOVVEdjdxeWRrTFdYcFNCYWVFN0FvQTJJMk1LTndfa0tJazQzZEZ4Z0EwQW5mU28?oc=5",
-        "source": "경기in",
-        "time": "2026-12-10T04:39:00.000Z",
         "isToday": true
       },
       {
@@ -22452,6 +22491,13 @@
         "source": "경기뉴스광장",
         "time": "2026-12-10T02:10:10.000Z",
         "isToday": true
+      },
+      {
+        "title": "화성특례시의회 장철규 의원, 최초 계획 이후 17년… 달라진 교통환경 속 동탄트램, 여전히 필요한가?",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oY1ZHSWtXSUY3QV83emVYY3dhY0llSFpYOFJLazF0dGZLRFVGR05LU3J0UWRRcEI0dGlzM3NWWWVvVTlaeVZDZXZLLS1tMDFrRzBBVWFxend3bXhaSEtObkdwaw?oc=5",
+        "source": "시사미래신문",
+        "time": "2026-12-09T05:34:11.000Z",
+        "isToday": false
       },
       {
         "title": "화성시의회, 조직개편 의결과 동탄트램 점검",
@@ -22480,27 +22526,20 @@
         "source": "미담플러스",
         "time": "2026-12-08T23:36:09.000Z",
         "isToday": false
-      },
-      {
-        "title": "화성시의회, 동탄트램 당초 계획과 무엇이 달라졌나…장철규·정명희 의원 검증 예고",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YV0lCTlM0UGxCUGlzNnh2OWRxSW5zVVk3ZG5BN2xLeExFbVJsWlY3dmhmZzFjMHFNMEhobG55cHI2ZTNtZUotczN6SGxmekJXQ0VVZ1dma0JlUzdhTVZRWFo0dnZlUG5FcFhjV19VeXAzSnE2a1BJ0gF3QVVfeXFMT1hXSUJOUzRQbEJQaXM2eHY5ZHFJbnNVWTdkbkE3bEt4TEVtUmxaVjd2aGZnMWMwcU0wSGhsbnlwcjZlM21lSi1zM3pIbGZ6QldDRVVnV2ZrQmVTN2FNVlFYWjR2dmVQbkVwWGNXX1V5cDNKcTZrUEk?oc=5",
-        "source": "뉴스프리존",
-        "time": "2026-12-08T08:32:59.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 서부권 균형발전부터 동탄트램까지 현안 점검…공무원 148명 증원 조례 의결",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42MTdMYmN3SEZ1a1Q0OGx1ZnQ4b0IzVDY5cjJRc2lXUW9oTHdaSDRYOWliTU5rSnhDQi1Jb2RxVGJMNXlaWWxYbmpXdkRmalVkNGExREZmWDBDdUF0UHJDVm5Hc3U5UlJwM2ZJ?oc=5",
-        "source": "경기타임스 e",
-        "time": "2026-12-08T07:23:46.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-10T07:00:27.999Z",
+    "fetchedAt": "2026-12-10T07:58:07.006Z",
     "today": "2026-12-10",
     "items": [
+      {
+        "title": "화성 동탄국제고 금속탐지기·토시 착용 속 지켜낸 ‘양심시험’ 눈길",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mQXNTTmhWVmQxb1ZubGRkZXlJTFl2Z0REd2Q4cjNYOFBORTNaek5BVWt1bDc1djJXRG1pTlFTWUJNaV9vU04xbER5RUxPTlFYYy1WSjFiMTVJWldVNFhwSXpn?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-10T07:01:24.000Z",
+        "isToday": true
+      },
       {
         "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15Z3pjZjZNVk9vWmFBN0lBaWJXS05rMWt0ZEFyVjdZZk5TRUlMS2I4RmJCTnBqRjYwcU82WXJoa1NXRkozQk5tM1FwQW8?oc=5",
@@ -22562,13 +22601,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wdlhkeXVicTBrZW9YRDRWcl9EdFRiQW9STXoxZURtUU5fZlJHR3dlU052aG1HSzlLVjczT0dDVFgxUGkzMHBQdERkd1dEaTA0NTZvUk83bU8yd3c1ZUNhSTQyZDdsd9IBakFVX3lxTE1DdTRiUlFCdF9JdGV6Q0lJWGFaUVBjYkluUXRuQmY2eDh0Tm9YRXU2NHloaGxNWjBUc2NYZVBaLTFfbmR1OFdrWWFkZkVDM0dLMXFuWDNKT09HWVEyU0ZPUXhVbDJwM0RqRUE?oc=5",
         "source": "새한일보",
         "time": "2026-12-07T02:10:26.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HV2RHVVNmSDl6S0xRckQwUjBmNWVvQjFfWVpaNjlPLVJoVHhyV1NWMTFEczl1eU5WMTJybUVaaXdLdEhkbGJjTXdsNzRNaHNTYUdkYmt1Ui14bU5hamEzeVNKMTJBZw?oc=5",
-        "source": "열린뉴스통신",
-        "time": "2026-12-06T12:05:59.000Z",
         "isToday": false
       }
     ]
