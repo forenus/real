@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:31:49.138Z",
+  "generatedAt": "2026-12-11T19:01:53.705Z",
   "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-12",
-    "lastFetchedAt": "2026-12-11T18:31:34.490Z",
+    "lastFetchedAt": "2026-12-11T19:01:33.967Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 25,
-      "recent24h": 589,
-      "frequent": 12,
-      "new": 6,
-      "fetchedAt": "2026-12-11T18:31:44.443Z"
+      "realtime": 21,
+      "recent24h": 590,
+      "frequent": 10,
+      "new": 4,
+      "fetchedAt": "2026-12-11T19:01:47.034Z"
     },
     "prevDate": "2026-12-11",
     "rows": [
@@ -18201,10 +18201,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 69건에서 **94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 선에서 횡보하다 최근 2주 사이 **10건으로 늘어** 30일 전보다 5건 많습니다. 두 평형 모두 30일 최고치 부근에 머물러 있습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 3건 평균 9억 2,200만 원으로 1년 전 무렵(6억 4,700만 원)보다 **약 2억 7,500만 원 높은 수준**이지만, 거래가 7건에서 3건으로 줄었습니다. 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 69건에서 94건으로 **꾸준히 늘어 25건가량 증가**했으며, 30일 전보다도 5건 많아 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 10주가량 5~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 늘어 30일 최저(5건) 대비 두 배**가 됐습니다. 다만 25평은 물량 자체가 적어 소폭 변동도 크게 보일 수 있습니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 2,200만 원(3건)으로 그전 30일 9억 700만 원(7건)보다 소폭 올랐고, 1년 전 무렵 6억 4,700만 원과 비교하면 **약 2억 7,500만 원 높은 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 5억 4,500만 원보다 크게 올랐으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 최근 거래가 3건에 불과해 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-11T18:31:48.909Z"
+      "generatedAt": "2026-12-11T19:01:52.641Z"
     },
     "history": [
       {
@@ -22079,7 +22079,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-11T18:02:26.284Z",
+    "fetchedAt": "2026-12-11T19:01:53.705Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22111,13 +22111,6 @@
         "isToday": false
       },
       {
-        "title": "화성특례시의회, 장철규 의원 시정 질문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNkFORjJVM2kzN055U3U5S0pXZVdWd1VNVVMyRkxISDM0QnZfMEtQcmhwWDhfMkJTSkxkUTFDQ28teVExQ3g5cVg5TjVacEdHaDNZWFVlNnhVaUdkNGs4dWJveFpkVFUx?oc=5",
-        "source": "경기시사투데이",
-        "time": "2026-12-10T04:49:45.000Z",
-        "isToday": false
-      },
-      {
         "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
         "source": "아시아투데이",
@@ -22139,6 +22132,13 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회, 장철규 의원 시정 질문",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUSjVJSFlFQ0JIR0J2SU9tVjRjYmZLWEpHZjhLd2hpc3prd0JJN05HNlJ5THdhaGFUTnV3RDhGYnEyZzdoMWx5X2w2elB0X2xnMlBGbVk1S0lqdEpMZU9LSEJKREMwMG45OGhjOUdnQQ?oc=5",
+        "source": "서프라이즈뉴스",
+        "time": "2026-12-10T01:52:30.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성특례시의회 장철규 의원, 최초 계획 이후 17년… 달라진 교통환경 속 동탄트램, 여전히 필요한가?",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oY1ZHSWtXSUY3QV83emVYY3dhY0llSFpYOFJLazF0dGZLRFVGR05LU3J0UWRRcEI0dGlzM3NWWWVvVTlaeVZDZXZLLS1tMDFrRzBBVWFxend3bXhaSEtObkdwaw?oc=5",
         "source": "시사미래신문",
@@ -22155,7 +22155,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-11T18:02:26.485Z",
+    "fetchedAt": "2026-12-11T19:01:53.665Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22202,8 +22202,8 @@
       },
       {
         "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15Z3pjZjZNVk9vWmFBN0lBaWJXS05rMWt0ZEFyVjdZZk5TRUlMS2I4RmJCTnBqRjYwcU82WXJoa1NXRkozQk5tM1FwQW8?oc=5",
-        "source": "한국IT산업뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4OW8xLTNLLXo0UTRQRU1mbGlsbGVyd0ctZjZNSF9yMHB0UEo2TkhobEtGcFdCSl96eVNGSGlBM2tWQWRBZkQ5bUxNSzA0T2pBRldZ?oc=5",
+        "source": "유스연합",
         "time": "2026-12-10T05:30:34.000Z",
         "isToday": false
       },
