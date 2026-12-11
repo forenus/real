@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:31:52.773Z",
+  "generatedAt": "2026-12-11T18:02:26.486Z",
   "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-12",
-    "lastFetchedAt": "2026-12-11T17:31:34.543Z",
+    "lastFetchedAt": "2026-12-11T18:02:13.915Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 37,
-      "recent24h": 590,
-      "frequent": 16,
-      "new": 8,
-      "fetchedAt": "2026-12-11T17:31:46.685Z"
+      "realtime": 33,
+      "recent24h": 588,
+      "frequent": 15,
+      "new": 7,
+      "fetchedAt": "2026-12-11T18:02:18.890Z"
     },
     "prevDate": "2026-12-11",
     "rows": [
@@ -18201,10 +18201,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 69건에서 94건으로 **꾸준히 늘어 30일 최고치(95건)에 근접**해 있어 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 늘어 30일 전보다 5건 많은 상태**입니다. 두 평형 모두 전일 대비로는 큰 변화가 없습니다.",
-      "real": "25평 최근 30일 평균은 7억 6,800만 원으로 1년 전 무렵(5억 4,500만 원)보다 높고, 12월 5일 3층 거래가 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 올랐지만, **거래는 7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 69건에서 94건으로 **꾸준히 늘어 30일 최고치 수준**에 머물러 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 6건 안팎에서 횡보하다 최근 2주 **10건으로 늘었고** 30일 전보다 5건 많습니다. 두 평형 모두 매물이 감소보다는 증가 쪽으로 움직이고 있습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 4,500만 원보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높지만, 거래가 **7건에서 3건으로 줄었습니다**. 최근 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있으며, 33평 평균호가 9억 9,500만 원은 실거래 평균보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-11T17:31:51.684Z"
+      "generatedAt": "2026-12-11T18:02:24.957Z"
     },
     "history": [
       {
@@ -22079,7 +22079,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-11T17:31:52.772Z",
+    "fetchedAt": "2026-12-11T18:02:26.284Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22111,6 +22111,13 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회, 장철규 의원 시정 질문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNkFORjJVM2kzN055U3U5S0pXZVdWd1VNVVMyRkxISDM0QnZfMEtQcmhwWDhfMkJTSkxkUTFDQ28teVExQ3g5cVg5TjVacEdHaDNZWFVlNnhVaUdkNGs4dWJveFpkVFUx?oc=5",
+        "source": "경기시사투데이",
+        "time": "2026-12-10T04:49:45.000Z",
+        "isToday": false
+      },
+      {
         "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
         "source": "아시아투데이",
@@ -22132,13 +22139,6 @@
         "isToday": false
       },
       {
-        "title": "화성특례시의회, 장철규 의원 시정 질문",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUSjVJSFlFQ0JIR0J2SU9tVjRjYmZLWEpHZjhLd2hpc3prd0JJN05HNlJ5THdhaGFUTnV3RDhGYnEyZzdoMWx5X2w2elB0X2xnMlBGbVk1S0lqdEpMZU9LSEJKREMwMG45OGhjOUdnQQ?oc=5",
-        "source": "서프라이즈뉴스",
-        "time": "2026-12-10T01:52:30.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성특례시의회 장철규 의원, 최초 계획 이후 17년… 달라진 교통환경 속 동탄트램, 여전히 필요한가?",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oY1ZHSWtXSUY3QV83emVYY3dhY0llSFpYOFJLazF0dGZLRFVGR05LU3J0UWRRcEI0dGlzM3NWWWVvVTlaeVZDZXZLLS1tMDFrRzBBVWFxend3bXhaSEtObkdwaw?oc=5",
         "source": "시사미래신문",
@@ -22155,7 +22155,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-11T17:01:56.455Z",
+    "fetchedAt": "2026-12-11T18:02:26.485Z",
     "today": "2026-12-12",
     "items": [
       {
