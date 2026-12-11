@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:31:47.052Z",
+  "generatedAt": "2026-12-11T20:02:01.821Z",
   "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-12",
-    "lastFetchedAt": "2026-12-11T19:31:34.168Z",
+    "lastFetchedAt": "2026-12-11T20:01:45.512Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 14,
-      "recent24h": 590,
+      "realtime": 13,
+      "recent24h": 589,
       "frequent": 6,
-      "new": 3,
-      "fetchedAt": "2026-12-11T19:31:41.744Z"
+      "new": 2,
+      "fetchedAt": "2026-12-11T20:01:55.617Z"
     },
     "prevDate": "2026-12-11",
     "rows": [
@@ -18201,10 +18201,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 94건으로 **꾸준히 늘어 30일 최고치(95건) 부근**에 머물고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다 최근 2주 사이 **10건으로 늘어**, 30일 전보다 5건 많은 상태입니다.",
-      "real": "25평 최근 30일 평균은 7억 6,800으로 1년 전 무렵(5억 4,500)보다 크게 올랐고, 12월 5일에는 **역대 최고인 7억 9,500**에 거래됐습니다. 33평도 최근 30일 평균 9억 2,200으로 직전 30일(9억 700)보다 소폭 높지만, **거래는 7건에서 3건으로 줄었습니다**. 두 평형 모두 최근 거래 건수가 적어 평균이 층·개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 69건에서 94건으로 **꾸준히 늘어 매도 물량이 쌓이는 흐름**으로 보이며, 30일 사이에도 최저 87건(11/28)에서 최고 95건(12/9)까지 올라왔습니다. 25평은 5~7건 수준에서 횡보하다가 최근 2주 **10건으로 늘었습니다**. 두 평형 모두 매물이 다소 늘어난 모습입니다.",
+      "real": "25평 최근 30일 평균은 7억 6,800만 원(3건)으로 1년 전 무렵 5억 4,500만 원보다 크게 올랐고, 12월 5일에는 **역대 최고 7억 9,500만 원**이 나왔습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 **1년 전 6억 4,700만 원 대비 높은 수준**을 유지하고 있습니다. 다만 33평 거래가 그전 30일 7건에서 3건으로 줄었고 건수가 적어 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-11T19:31:46.795Z"
+      "generatedAt": "2026-12-11T20:02:00.754Z"
     },
     "history": [
       {
@@ -22079,7 +22079,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-11T19:01:53.705Z",
+    "fetchedAt": "2026-12-11T20:02:01.821Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22155,7 +22155,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-11T19:01:53.665Z",
+    "fetchedAt": "2026-12-11T20:02:01.634Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22202,8 +22202,8 @@
       },
       {
         "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4OW8xLTNLLXo0UTRQRU1mbGlsbGVyd0ctZjZNSF9yMHB0UEo2TkhobEtGcFdCSl96eVNGSGlBM2tWQWRBZkQ5bUxNSzA0T2pBRldZ?oc=5",
-        "source": "유스연합",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15Z3pjZjZNVk9vWmFBN0lBaWJXS05rMWt0ZEFyVjdZZk5TRUlMS2I4RmJCTnBqRjYwcU82WXJoa1NXRkozQk5tM1FwQW8?oc=5",
+        "source": "한국IT산업뉴스",
         "time": "2026-12-10T05:30:34.000Z",
         "isToday": false
       },
