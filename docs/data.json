@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:32:01.157Z",
+  "generatedAt": "2026-12-11T11:02:08.810Z",
   "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-11",
-    "lastFetchedAt": "2026-12-11T10:31:36.806Z",
+    "lastFetchedAt": "2026-12-11T11:01:51.576Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 223,
+      "realtime": 133,
       "recent24h": 598,
-      "frequent": 164,
-      "new": 34,
-      "fetchedAt": "2026-12-11T10:31:55.247Z"
+      "frequent": 87,
+      "new": 22,
+      "fetchedAt": "2026-12-11T11:02:01.457Z"
     },
     "prevDate": "2026-12-10",
     "rows": [
@@ -18180,10 +18180,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 95건으로 **꾸준히 늘어 30일 최고치를 기록**했으며, 30일 전보다 7건 많습니다. 25평도 최근 5~7건 수준에서 2주 전부터 10건으로 늘어 **30일 전 대비 두 배**가 됐습니다. 두 평형 모두 매도 물량이 쌓이고 있는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(7건, 9억 700만 원)보다 소폭 높고, **1년 전 무렵 6억 4,700만 원 대비 크게 오른 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 5억 4,500만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 거래가 평형별 3건뿐이라 평균이 층수 등에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 95건으로 **12주 연속에 가깝게 꾸준히 증가**했고, 30일 사이에도 87건에서 95건으로 최고치를 경신해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 한동안 5~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 두 배 가까이 늘어** 30일 전보다 5건 많은 상태입니다.",
+      "real": "25평 최근 30일 실거래 평균은 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 1년 전 무렵 5억 4,500만 원과 비교하면 **2억 원 넘게 상승**했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 1년 전 6억 4,700만 원 대비 크게 올랐지만, 거래가 **7건에서 3건으로 줄어** 11월 27일 이후 신고된 거래가 없습니다. 최근 거래가 3건 안팎이라 층에 따라 평균이 크게 흔들릴 수 있다는 점을 함께 보시는 것이 좋겠습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-11T10:32:00.811Z"
+      "generatedAt": "2026-12-11T11:02:07.346Z"
     },
     "history": [
       {
@@ -22854,7 +22854,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-11T10:02:04.186Z",
+    "fetchedAt": "2026-12-11T11:02:08.704Z",
     "today": "2026-12-11",
     "items": [
       {
@@ -22930,14 +22930,14 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-11T10:02:04.251Z",
+    "fetchedAt": "2026-12-11T11:02:08.809Z",
     "today": "2026-12-11",
     "items": [
       {
-        "title": "화성동탄경찰서, ‘2026년 녹색어머니연합회 활동보고회’ 개최",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBScXNsVm1lbTVzSmxsRElHUmc4c0dBb3NBLUdLM050WVZpUjJrYlRxdU44Ym92VVdLc2NQZmNYYnpKODMxSzd1TmxTMEloZGlrT0xleURhalZqX05meUl4bThB?oc=5",
-        "source": "경인미래신문",
-        "time": "2026-12-11T03:51:59.000Z",
+        "title": "화성동탄署, 26년 녹색어머니연합회 활동보고회 개최",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXaHdlcWZLM1FWUW85YzduWmJXQzVZQXl3Nk95YTJqRmZiVDQxX3p3b1FDLW4tdEF4ZTlqaGI0eFVDV1ExTFJNWndqaWphM3gxdWVzekVEcVRGeWJqN295a2lsV0RPeG4xY25FNVk4Y9IBckFVX3lxTE8zVk5DOUI2b0pUWWlheVlxZzZsVE1FRlpLZGpvUnVZZ2pReWtva19UREw5S0cxc0JCdTFnc1dJWE5mMjJ6OWZ5cGFVTEdMWmhaWTRab01CcGd2VFFrbTM3RGJ2TzRpTGpGcGdjOGt0V05zdw?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-11T09:00:19.000Z",
         "isToday": true
       },
       {
@@ -22948,10 +22948,10 @@
         "isToday": true
       },
       {
-        "title": "화성동탄署, 26년 녹색어머니연합회 활동보고회 개최",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VSG1CNWg3cVdkeG9iUGZ2aklDRzkwdDJ1d2c4bHZCc05hZm9HZFlMdTB5QktiNXd5NXlyay1zQ01JVmJRckxsWDNwTkRuQy02UUdmNUl6YVAzYnRkMzI3NkRGaDBYdw?oc=5",
-        "source": "화성저널",
-        "time": "2026-12-10T23:43:17.000Z",
+        "title": "동탄역 대방 디엠시티 더센텀, 스터디카페 재오픈… 상권 활성화 기대",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54TFBaTVR2MEhrVTdNdEZTcXhmZFluaE5zY3pSaFF3UG9NZGJ2Y2FTR1Z2anNTcFlZdldkNTVTQ3BUdGEwaWVjT3BQcG01RE03X0R5Q0dwMzFIUG9TdWFZTTNMZlU4XzdKYzdBaw?oc=5",
+        "source": "한경매거진",
+        "time": "2026-12-11T02:09:00.000Z",
         "isToday": true
       },
       {
