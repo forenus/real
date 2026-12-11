@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:31:53.608Z",
+  "generatedAt": "2026-12-11T21:02:02.585Z",
   "collectUrl": "https://painting-arena-tee-prix.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15916,15 +15916,15 @@
       ]
     },
     "todayDate": "2026-12-12",
-    "lastFetchedAt": "2026-12-11T20:31:38.398Z",
+    "lastFetchedAt": "2026-12-11T21:01:48.564Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 10,
-      "recent24h": 589,
-      "frequent": 4,
+      "realtime": 11,
+      "recent24h": 588,
+      "frequent": 6,
       "new": 3,
-      "fetchedAt": "2026-12-11T20:31:47.687Z"
+      "fetchedAt": "2026-12-11T21:01:55.604Z"
     },
     "prevDate": "2026-12-11",
     "rows": [
@@ -18201,10 +18201,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 69건에서 오늘 94건으로 **꾸준히 늘어 약 36% 증가**했으며, 30일 최저 87건(11/28) 이후로도 증가세가 이어져 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건대에서 횡보하다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 5건 많아졌습니다. 25평은 물량 자체가 적어 소폭 변동에도 비율 변화가 크게 나타날 수 있습니다.",
-      "real": "33평은 최근 30일 3건 평균 9억 2,200으로 그전 30일(7건, 9억 700)보다 소폭 높고, 1년 전 무렵 평균 6억 4,700과 비교하면 **약 2억 7,500 오른 수준**입니다. 25평은 최근 30일 3건 평균 7억 6,800이며, 12월 5일 3층이 **역대최고 7억 9,500**에 거래됐습니다. 다만 두 평형 모두 최근 거래가 3건뿐이라 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 69건에서 오늘 94건으로 **꾸준히 늘어 30일 최고치(95건)에 근접**해 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 5건 많아졌습니다. 다만 25평은 절대 건수가 적어 소폭 변동에도 증감 폭이 크게 보일 수 있습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 4,500만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균 호가 9억 9,500만 원은 최근 실거래가보다 높은 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-11T20:31:53.320Z"
+      "generatedAt": "2026-12-11T21:02:01.504Z"
     },
     "history": [
       {
@@ -22079,7 +22079,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-11T20:02:01.821Z",
+    "fetchedAt": "2026-12-11T21:02:02.584Z",
     "today": "2026-12-12",
     "items": [
       {
@@ -22155,14 +22155,14 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-11T20:02:01.634Z",
+    "fetchedAt": "2026-12-11T21:02:02.540Z",
     "today": "2026-12-12",
     "items": [
       {
         "title": "화성시 동탄역 ‘법무법인초록 수원동탄사무소’ 김효정 대표 변호사 “변호사에게는 하나의 사건이지만, 의뢰인에게는 자신의 인생이 걸린 문제입니다”",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mVy0tMmJLdkdzX3BYOGVjZlp4d25tTkNSQUZQaXZDSHJVUTA2ZEgzY3NkdVR5ZldCb0lHa29IbkhjXzhBb2g3XzM4TQ?oc=5",
-        "source": "전국학교운영위원연합신문",
-        "time": "2026-12-11T13:14:15.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yNFpKdzVPS042eTNlYVZLNEZISHJBV1pSYTNzaTZhRlM1SkR1a0pycGZEQ0ljTHNqb1Y3RXZNYm5tOW1tc3ZDcTVyLTRUVG00VmlN?oc=5",
+        "source": "유스연합",
+        "time": "2026-12-11T13:03:52.000Z",
         "isToday": false
       },
       {
