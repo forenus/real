@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:05:35.984Z",
+  "generatedAt": "2026-12-13T21:35:42.766Z",
   "collectUrl": "https://tonight-shanghai-selling-imperial.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-14",
-    "lastFetchedAt": "2026-12-13T21:05:19.105Z",
+    "lastFetchedAt": "2026-12-13T21:35:28.729Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 23,
-      "recent24h": 418,
-      "frequent": 11,
-      "new": 8,
-      "fetchedAt": "2026-12-13T21:05:29.547Z"
+      "realtime": 20,
+      "recent24h": 419,
+      "frequent": 9,
+      "new": 7,
+      "fetchedAt": "2026-12-13T21:35:36.154Z"
     },
     "prevDate": "2026-12-13",
     "rows": [
@@ -18219,10 +18219,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 30일 최고치인 95건**을 기록하고 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 4건 많습니다. 두 평형 모두 전일 대비 변동은 없습니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 높고, **1년 전 무렵 평균 5억 4,800만 원 대비 크게 오른 수준**입니다. 12월 5일 3층이 역대 최고인 7억 9,500만 원에 거래됐습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 그전 30일보다 약 1,500만 원 높지만**, 거래가 3건뿐이라 평균이 크게 흔들릴 수 있으며 11월 27일 이후로는 신고된 거래가 없습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 오늘 95건으로 늘어 **12주 연속 꾸준한 증가 흐름**을 보이며, 30일 최고치를 기록 중입니다. 25평도 5~7건 수준에서 최근 2주 **10건으로 늘어난 상태**가 유지되고 있어, 두 평형 모두 매도 물량이 쌓이는 모습으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 직전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일보다 다소 높지만, 거래가 **7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 1년 전 무렵(25평 5억 4,800만 원, 33평 6억 4,800만 원)보다 크게 높은 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-13T21:05:35.751Z"
+      "generatedAt": "2026-12-13T21:35:41.772Z"
     },
     "history": [
       {
@@ -22104,16 +22104,9 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-13T20:35:37.553Z",
+    "fetchedAt": "2026-12-13T21:35:42.640Z",
     "today": "2026-12-14",
     "items": [
-      {
-        "title": "화성특례시의회, 장철규 의원 시정 질문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xRlFyeWgxRllxMVNRX0p3ZU5RNlItTWpnWW92MU5hbjRqRlJ5SDg1bHA2Wm9FNFB3RC1BVElKQlNHTmxRbFJhQjZqTVJRaUJQaXM5ZVhGRk5ObldCZ0NNTkQ4aFdaZk9p?oc=5",
-        "source": "광교신문",
-        "time": "2026-12-12T19:50:50.000Z",
-        "isToday": false
-      },
       {
         "title": "꿈꾸던 교통수단이 될 건가요? 동탄트램, 걱정과 기대",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtT29UMmxMbW15SmhEalYwbXhDMkVaRTIzeElIWnF2Y0RWdUlMdGE4TUpmVnlvTDVRaU1xdTdJam5HdGNoOHhia0pDSGx2cmZYcU5kSExfbXZ5cTJWRy1ELVF3?oc=5",
@@ -22133,6 +22126,13 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tZHU4VmQ3dHhudzhFZ3lRNm42NWFISl83MzRDTnZUMmhPSWVkai1LdHFkdWxHY1VTdzVTUWpYcWt4SDBqQVhZbUUzUVpGdlN3MDEzVC01ZkR2Zw?oc=5",
         "source": "데일리엔뉴스",
         "time": "2026-12-10T07:55:52.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시의회, 장철규 의원, \"동탄트램 점검해야 할 때”",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sa0QtYUFmdHRuZ0xKV3F3NnpQb0tsVmhDSnZHV3VRbVBIODVfamJFRDlUdm5mNmFXbXM4MzVXOGFqbWh3T0NpUDhpQzIzSTJ1SjhrSlM3VlkzV0U5UFZnRi1zQ2VxbUpOS0E?oc=5",
+        "source": "뉴스피크",
+        "time": "2026-12-10T07:13:33.000Z",
         "isToday": false
       },
       {
@@ -22164,10 +22164,10 @@
         "isToday": false
       },
       {
-        "title": "장철규 의원 시정 질문, “본공사를 앞둔 지금, 동탄트램을 점검해야 할 때”",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WENKSGhWcVh1by1YRlFOQk5MWW0zblM5UmFiSl96dVFDNkM3Sks5NHhTRV93QllmQndKcEdRTlZ4VGtfblZ3ZFhBaXFJSmlxMXZwWTllckV4X2c3MGlKN2dsdzlTTVZmWHBR?oc=5",
-        "source": "서울뉴스통신",
-        "time": "2026-12-10T01:52:16.000Z",
+        "title": "화성특례시의회, 장철규 의원 시정 질문",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUSjVJSFlFQ0JIR0J2SU9tVjRjYmZLWEpHZjhLd2hpc3prd0JJN05HNlJ5THdhaGFUTnV3RDhGYnEyZzdoMWx5X2w2elB0X2xnMlBGbVk1S0lqdEpMZU9LSEJKREMwMG45OGhjOUdnQQ?oc=5",
+        "source": "서프라이즈뉴스",
+        "time": "2026-12-10T01:52:30.000Z",
         "isToday": false
       },
       {
@@ -22180,7 +22180,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-13T20:35:37.482Z",
+    "fetchedAt": "2026-12-13T21:35:42.765Z",
     "today": "2026-12-14",
     "items": [
       {
