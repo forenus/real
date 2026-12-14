@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T18:05:45.711Z",
-  "collectUrl": "https://tonight-shanghai-selling-imperial.trycloudflare.com",
+  "generatedAt": "2026-12-14T18:23:54.760Z",
+  "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15912,11 +15912,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 23,
+      "realtime": 20,
       "recent24h": 438,
-      "frequent": 9,
-      "new": 10,
-      "fetchedAt": "2026-12-14T18:05:38.771Z"
+      "frequent": 7,
+      "new": 9,
+      "fetchedAt": "2026-12-14T18:14:08.620Z"
     },
     "prevDate": "2026-12-14",
     "rows": [
@@ -22123,7 +22123,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-14T18:05:45.711Z",
+    "fetchedAt": "2026-12-14T18:23:54.750Z",
     "today": "2026-12-15",
     "items": [
       {
@@ -22199,7 +22199,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-14T18:05:45.553Z",
+    "fetchedAt": "2026-12-14T18:23:54.758Z",
     "today": "2026-12-15",
     "items": [
       {
