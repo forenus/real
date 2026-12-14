@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:35:47.496Z",
+  "generatedAt": "2026-12-14T01:05:43.592Z",
   "collectUrl": "https://tonight-shanghai-selling-imperial.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-14",
-    "lastFetchedAt": "2026-12-14T00:35:29.351Z",
+    "lastFetchedAt": "2026-12-14T01:05:25.352Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 62,
+      "realtime": 72,
       "recent24h": 427,
-      "frequent": 45,
-      "new": 10,
-      "fetchedAt": "2026-12-14T00:35:40.192Z"
+      "frequent": 52,
+      "new": 12,
+      "fetchedAt": "2026-12-14T01:05:35.910Z"
     },
     "prevDate": "2026-12-13",
     "rows": [
@@ -18219,10 +18219,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 꾸준히 늘었고, 오늘 **95건으로 30일 최고치**를 기록해 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 움직이다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 4건 많습니다. 두 평형 모두 매물이 늘어나는 방향이지만, 25평은 물량 자체가 적어 소폭 변동에도 증감 폭이 크게 보일 수 있습니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 6,800만 원으로 1년 전 무렵 평균 5억 4,800만 원보다 크게 올랐고, 12월 5일에는 **역대 최고 7억 9,500만 원**에 거래됐습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)과 비슷하지만, 거래가 **7건에서 3건으로 줄었습니다**. 최근 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있으며, 33평 평균 호가 9억 9,500만 원은 최근 실거래 평균보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 꾸준히 늘어 **30일 내 최고치인 95건**을 기록하고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 움직이다가 최근 2주 사이 **10건으로 급증**했고, 30일 전보다 4건 많습니다. 두 평형 모두 매물이 늘어나는 쪽으로 움직이고 있습니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로 1년 전 무렵(5억 4,800만 원)보다 크게 올랐으며, 12월 5일 3층이 **역대 최고인 7억 9,500만 원**에 거래됐습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 상승**했지만, 거래가 3건으로 줄어 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가 9억 9,500만 원은 최근 실거래 수준보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-14T00:35:47.034Z"
+      "generatedAt": "2026-12-14T01:05:42.387Z"
     },
     "history": [
       {
@@ -22104,7 +22104,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-14T00:05:50.575Z",
+    "fetchedAt": "2026-12-14T01:05:43.592Z",
     "today": "2026-12-14",
     "items": [
       {
@@ -22180,7 +22180,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-14T00:05:50.467Z",
+    "fetchedAt": "2026-12-14T01:05:43.446Z",
     "today": "2026-12-14",
     "items": [
       {
@@ -22195,13 +22195,6 @@
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXaHdlcWZLM1FWUW85YzduWmJXQzVZQXl3Nk95YTJqRmZiVDQxX3p3b1FDLW4tdEF4ZTlqaGI0eFVDV1ExTFJNWndqaWphM3gxdWVzekVEcVRGeWJqN295a2lsV0RPeG4xY25FNVk4Y9IBckFVX3lxTE8zVk5DOUI2b0pUWWlheVlxZzZsVE1FRlpLZGpvUnVZZ2pReWtva19UREw5S0cxc0JCdTFnc1dJWE5mMjJ6OWZ5cGFVTEdMWmhaWTRab01CcGd2VFFrbTM3RGJ2TzRpTGpGcGdjOGt0V05zdw?oc=5",
         "source": "뉴스 따옴",
         "time": "2026-12-11T09:00:19.000Z",
-        "isToday": false
-      },
-      {
-        "title": "신동선 제2대 화성동탄자율방범연합대 대장 취임",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE05M1ZIY3dGMmFWdWtCaG8xSTE3clVua3JCbE9WWXpjSWlmSG9PazlQX19IRTNxOGpyOUtMVGRORUFTdw?oc=5",
-        "source": "화성신문",
-        "time": "2026-12-11T06:38:00.000Z",
         "isToday": false
       },
       {
@@ -22251,6 +22244,13 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSWZ0SnhRRmdrSXp0RHZzbWZ1UUxFT0xrV2JGUERvQkVtZzJ2aHMwcGRsM2owN0hCbXNKZVhtTUxqQkxsT3ZybGZndmZXQnlkdzdTWTBoRXBUYjMwcDhYT1VZdU1vVzU1WVZUZjFXdjA?oc=5",
         "source": "SK브로드밴드 회사소개",
         "time": "2026-12-09T04:13:05.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄구청 청사 임대차 ‘독소조항’ 폐기…이달 말 변경 계약",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZVktRRnRhZDVKbll0RmIzUEpTX1VxN3kwcGdHZTIwNlJDZkZuSXZJSF9Sb0pjS3NjMENYWVdYZDU0NzBlOV9HRjJhU3pZRlMtRVpub0d6TmFWR3BwOHJwNGl3?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-08T08:06:00.000Z",
         "isToday": false
       }
     ]
