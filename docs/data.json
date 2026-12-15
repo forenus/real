@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:25:56.182Z",
+  "generatedAt": "2026-12-15T04:55:32.651Z",
   "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-15",
-    "lastFetchedAt": "2026-12-15T04:25:40.937Z",
+    "lastFetchedAt": "2026-12-15T04:55:00.842Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 78,
+      "realtime": 77,
       "recent24h": 455,
-      "frequent": 45,
+      "frequent": 43,
       "new": 17,
-      "fetchedAt": "2026-12-15T04:25:48.527Z"
+      "fetchedAt": "2026-12-15T04:55:24.192Z"
     },
     "prevDate": "2026-12-14",
     "rows": [
@@ -18232,10 +18232,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 **95건까지 꾸준히 늘어** 30일 최고치를 기록하고 있어, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 4건 많아졌습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 새로 썼습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균 호가 9억 9,400만 원은 최근 실거래 수준보다 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 95건으로 꾸준히 늘어 **12주 연속에 가까운 증가세로 95건**까지 쌓였으며, 30일 전보다 6건 많습니다. 25평은 5~7건 수준에서 움직이다 최근 2주 사이 **10건으로 급증**해 30일 최저(5건, 11월 16일) 대비 두 배가 됐습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건, 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높지만, **거래는 7건에서 3건으로 줄었습니다**. 건수가 적어 평균이 층수 등에 따라 크게 흔들릴 수 있다는 점을 함께 보시는 것이 좋겠습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-15T04:25:55.122Z"
+      "generatedAt": "2026-12-15T04:55:30.821Z"
     },
     "history": [
       {
@@ -19743,6 +19743,38 @@
         },
         {
           "before": {
+            "no": "2667326716",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "12억",
+            "floor": "고/25",
+            "dir": "남서향",
+            "confirm": "20261211",
+            "desc": "A타입. 탁트인 뷰. 남서향으로 일조량 매우 좋음. ",
+            "bldg": "474동",
+            "realtor": "포레너스대표공인중개사사무소",
+            "firstSeen": "2026-08-12",
+            "days": 124,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668235828",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "12억",
+            "floor": "고/25",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "로얄동 입주협의가능 일조량최상동",
+            "bldg": "474동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-08-12",
+            "days": 125,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2663933572",
             "pyeong": 33,
             "excl": 84,
@@ -20858,16 +20890,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667326716",
+          "no": "2668235828",
           "pyeong": 33,
           "excl": 84,
           "price": "12억",
           "floor": "고/25",
           "dir": "남서향",
-          "confirm": "20261211",
-          "desc": "A타입. 탁트인 뷰. 남서향으로 일조량 매우 좋음. ",
+          "confirm": "20261215",
+          "desc": "로얄동 입주협의가능 일조량최상동",
           "bldg": "474동",
-          "realtor": "포레너스대표공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-08-12",
           "days": 125,
           "beforeStart": false
@@ -22663,9 +22695,37 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T03:56:32.257Z",
+    "fetchedAt": "2026-12-15T04:55:32.554Z",
     "today": "2026-12-15",
     "items": [
+      {
+        "title": "정명근 화성시장 “동탄트램, 2027년 하반기 반드시 첫 삽 뜬다”",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oTFptcGRZZmtjaFZ4alAtY0NVZEw5VUpDWlBKcUs1T1JnVGJFclRQYmlfWmRpVlR5YzA2eDY2WUpDeXlSRjlnallaYVhBbnNFZklwUHZMeDctMUhlTmFvZQ?oc=5",
+        "source": "아시아경제",
+        "time": "2026-12-15T04:49:47.000Z",
+        "isToday": true
+      },
+      {
+        "title": "[위클리오늘] 동탄트램 1단계 실시설계 일정 점검",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZ1J5TVBOZ3pjemNudmdrelU0VURrRl9lUGxwNlp5dV9OM0V0d1pUQUhOckswWVI0dmUyQnBPM0E2d0JKNVpqcEdSRlJVX2pZRHBDeXh4Q1dIN3ZWVVJkU01Xb2ppYlRVR05nZnFn?oc=5",
+        "source": "위클리오늘",
+        "time": "2026-12-15T04:38:48.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성 동탄트램 1단계 실시설계 본격화…2027년 하반기 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VTDFFNWN2azd4cTlISTRTWlBReThubDdKQlJCdWRKY3VCS3ptbms3SjE4M25MOXluMlM5MFZ5NHJ0a21tWGpUVi1QRHdsY3hzRlpxN1RESjhGZlJQOHhYUkl3?oc=5",
+        "source": "경기뉴스광장",
+        "time": "2026-12-15T04:33:57.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성시 동탄트램 밑그림 그리기 돌입...1단계 실시설계 착수보고회",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OVDh5TlJwaVVpMUVLSlpJdXJrQUs4ZEIwd2g0VWM3bU1yaVRnSWZDeWJBUWRacWdtcS12NTR4bzBkSnE2SEpYM2o3d1pOVVFSelFYVzdPcUxrRHN4NW90dVpn?oc=5",
+        "source": "경기신문",
+        "time": "2026-12-15T04:33:36.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄트램, 6차례 유찰 딛고 본궤도..2027년 하반기 본공사 목표",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkN2YyQVo0SThUMGxFQVJqZDB5UVdpT2owSjVwTVJkdnlURks1V1NrampYQS1sdnp2eWxwNnhHbDJWTXBnSnNNVmlIYnhuUkVobkFCT25DSWJHdURBenB3WENJdmtwMF92?oc=5",
@@ -22707,39 +22767,11 @@
         "source": "웹이코노미",
         "time": "2026-12-10T10:04:27.000Z",
         "isToday": false
-      },
-      {
-        "title": "장철규 화성시의원 “17년 전 동탄트램 계획, 달라진 교통환경에 맞는지 점검해야”",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tZHU4VmQ3dHhudzhFZ3lRNm42NWFISl83MzRDTnZUMmhPSWVkai1LdHFkdWxHY1VTdzVTUWpYcWt4SDBqQVhZbUUzUVpGdlN3MDEzVC01ZkR2Zw?oc=5",
-        "source": "데일리엔뉴스",
-        "time": "2026-12-10T07:55:52.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시의회, 장철규 의원 시정 질문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBabHM1MW0xUUpzTUtMYk5YaTFvcnZ2WG1Fd0NQUWJJX3RkUGF0VTB0bGpJMjQ4YmZZdnVhRUpHZ05vVDl2T0lMOGxPcTRKa2Y1anJkNmpBdnRsMUVqV0hKTlhNR184amNJ?oc=5",
-        "source": "경기남부저널",
-        "time": "2026-12-10T06:26:39.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
-        "source": "아시아투데이",
-        "time": "2026-12-10T04:46:48.000Z",
-        "isToday": false
-      },
-      {
-        "title": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LcHhnRGdib1h1UlBSbm0xem45VFFXSjdJUXB3OFdDWnFHT3ZIQ3JqWFdIeEZQSDJZcXJHRGJTNmRHWHVIWDdrakt1UUNITE9aY0M4RkU4eVZObnpyVzJGVjd1emtvdzZwdFViTTllaGk?oc=5",
-        "source": "신아일보",
-        "time": "2026-12-10T03:47:38.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T03:56:32.177Z",
+    "fetchedAt": "2026-12-15T04:55:32.650Z",
     "today": "2026-12-15",
     "items": [
       {
