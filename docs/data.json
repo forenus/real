@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:26:25.141Z",
+  "generatedAt": "2026-12-15T06:55:14.235Z",
   "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-15",
-    "lastFetchedAt": "2026-12-15T06:26:05.858Z",
+    "lastFetchedAt": "2026-12-15T06:54:59.494Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
       "realtime": 77,
-      "recent24h": 457,
-      "frequent": 48,
-      "new": 11,
-      "fetchedAt": "2026-12-15T06:26:17.320Z"
+      "recent24h": 459,
+      "frequent": 45,
+      "new": 12,
+      "fetchedAt": "2026-12-15T06:55:05.928Z"
     },
     "prevDate": "2026-12-14",
     "rows": [
@@ -18232,10 +18232,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 30일 최고치인 95건**에 이르렀습니다. 25평도 11월 중순 5건에서 **최근 2주 사이 10건으로 두 배**가 되어, 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 며칠은 전일 대비 변동이 없어 증가세가 다소 주춤한 모습입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높지만, **거래는 7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적어 평균이 개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 오늘 30일 최고치인 95건**을 기록했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 급증**해 30일 전보다 4건 많아졌습니다. 두 평형 모두 30일 최저 시점 이후 증가세가 이어지고 있습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 경신했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄었고** 11월 27일 이후 신고된 거래가 없습니다. 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-15T06:26:24.246Z"
+      "generatedAt": "2026-12-15T06:55:12.584Z"
     },
     "history": [
       {
@@ -19903,6 +19903,38 @@
         },
         {
           "before": {
+            "no": "2667721006",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261212",
+            "desc": "내년5월입주가능.셔틀라인제일가까운동.동간넓고개방감아주좋음",
+            "bldg": "486동",
+            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 82,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668273049",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261215",
+            "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
+            "bldg": "486동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 83,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2661787485",
             "pyeong": 33,
             "excl": 84,
@@ -19962,6 +19994,38 @@
             "realtor": "포레너스유성공인중개사사무소",
             "firstSeen": "2026-09-10",
             "days": 96,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2667326748",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "3/15",
+            "dir": "남동향",
+            "confirm": "20261211",
+            "desc": "A타입. 입주협의가능. 치동천뷰. 산책로이용편리. 셔틀이용편리",
+            "bldg": "488동",
+            "realtor": "포레너스대표공인중개사사무소",
+            "firstSeen": "2026-09-06",
+            "days": 99,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668273331",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "3/15",
+            "dir": "남동향",
+            "confirm": "20261215",
+            "desc": "84A,입주가능,치동천뷰,거실뷰 예뻐요",
+            "bldg": "488동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-06",
+            "days": 100,
             "beforeStart": false
           }
         },
@@ -21066,16 +21130,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667721006",
+          "no": "2668273049",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "6/15",
           "dir": "남동향",
-          "confirm": "20261212",
-          "desc": "내년5월입주가능.셔틀라인제일가까운동.동간넓고개방감아주좋음",
+          "confirm": "20261215",
+          "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
           "bldg": "486동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-23",
           "days": 83,
           "beforeStart": false
@@ -21171,16 +21235,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667326748",
+          "no": "2668273331",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 3,000",
           "floor": "3/15",
           "dir": "남동향",
-          "confirm": "20261211",
-          "desc": "A타입. 입주협의가능. 치동천뷰. 산책로이용편리. 셔틀이용편리",
+          "confirm": "20261215",
+          "desc": "84A,입주가능,치동천뷰,거실뷰 예뻐요",
           "bldg": "488동",
-          "realtor": "포레너스대표공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-06",
           "days": 100,
           "beforeStart": false
@@ -23111,9 +23175,37 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T05:57:06.667Z",
+    "fetchedAt": "2026-12-15T06:55:14.148Z",
     "today": "2026-12-15",
     "items": [
+      {
+        "title": "화성시, 동탄트램 밑그림 착수…내년 하반기 착공 목표 제시",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zRG0yMDR1WmJvVjJsOUZHYkZLTDFCOVNSaXpiTjZBc3A0UzZqRmRqXzEtaS1vX25UZnYtcmo1b3ZCQnFiZjdBOFEzVHBJS2ZvY2gtQ2xyS2pZM3M?oc=5",
+        "source": "경기일보",
+        "time": "2026-12-15T06:45:01.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성시, 동탄 트램 실시설계 착수보고회 개최",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LNk9Hemhja09FSU1DMGs1dTc4ZmljSGZvOHl6cldBRmRTODJyRGY0UnNhWmRwX2lDcGNSaE80dlF2c0h1cHpjRkFXSWtDTjd0RS1Od25FOVpRNGZkMy01QnlzMmRJbVM5RVY2Vmdrcw?oc=5",
+        "source": "기호일보",
+        "time": "2026-12-15T06:27:14.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시, 동탄트램 1단계 실시설계 착수···내년 하반기 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xT0p6VjJGM29yQm9DVGkyTFFGN0hXcnVDV2d1czdxa09tV2w2VWE4WkE4d2FFQUxnRl9rVGxJNnJ0T1l0MWUtODNhSWpPeVcwLS1NS256NFUtei10aXhpQnlLZEFWOEdR?oc=5",
+        "source": "경인매일",
+        "time": "2026-12-15T05:57:18.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성시, 동탄 트램 실시설계 ‘세심한 검토’",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ON2hJNzNnZmpBbTZjTnU0Q3dEbVNMT2oySFNwRjFpblN5VDRZVzRZN2NpZjZFekVpcTFwWGsxdWp4SWhRMldKemluaEVTNGlNV3pyZWQxbjRoN2dCT2xlNk9IY2pycnRFNzFjdllR?oc=5",
+        "source": "현대일보",
+        "time": "2026-12-15T05:54:40.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시, 동탄트램 건설사업 속도…내년 하반기 착공",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uVi1ILVB5MzRHdDNHU3cwRWlLWkMyOGdiNG4tOEQwUFVpRVNoSVhFbVFEOWZzRDhZMS10amdLRmk5Q3JMWUVhT3hTYzBuTEVPUmtxMGltR1VyVFJGdVdCY9IBeEFVX3lxTE9kYnpWcUZTeFd1VnhSZUhaSXFVX21SSWxSeG1xM0dvMlVJOHlKVnIxcUt5MkpCdzBuOVZaYkhIV05mYWpIZWdWaUNrQ29JREpidjhYa3BJS2NnTHlkbXdYeEU5TUFoeUN0ZGxtNnRKUkxuSm1tOUFSQw?oc=5",
@@ -23126,13 +23218,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRFA4UmpkY1BUWlVFMDQzNGZneEdsTWR4eEllRTRiQ1VQOEtjQTJ6Y19KVl9xVXpiSFQ1a2x1eDR5WU5hUXYxd0h3eWtoX05CT0pQR1JlS212dw?oc=5",
         "source": "파이낸셜뉴스",
         "time": "2026-12-15T05:25:22.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성 '동탄트램' 실시설계 착수보고회…주요 시설물 설계 구체화",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qN1JvTjUyWGRLZTZTS202TEVBc0lJZWJBNTBlWEx3eGRsc1VQVFRZdzFJaFB0U3Z4UlVRb0p3eXhmUkd6enVPZTg0RTJFOE1fdmc?oc=5",
-        "source": "매일경제 마켓",
-        "time": "2026-12-15T05:17:15.000Z",
         "isToday": true
       },
       {
@@ -23157,37 +23242,16 @@
         "isToday": true
       },
       {
-        "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최... 2027년 하반기 본공사 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cHRKcTBLRkFnR2dFS290VUZoSGQxRng0dlZ0azBYR21XaTJ1LVFsb1NKb3NuQzRPR2VudjhCaW9xdkNwcXNFbDhCTDBGdVVkZlpYd2VCUmU2RUVYckJCdTh6cGNROGRESGdV?oc=5",
-        "source": "서울뉴스통신",
-        "time": "2026-12-15T04:59:57.000Z",
-        "isToday": true
-      },
-      {
-        "title": "정명근 화성시장 “동탄트램, 2027년 하반기 반드시 첫 삽 뜬다”",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oTFptcGRZZmtjaFZ4alAtY0NVZEw5VUpDWlBKcUs1T1JnVGJFclRQYmlfWmRpVlR5YzA2eDY2WUpDeXlSRjlnallaYVhBbnNFZklwUHZMeDctMUhlTmFvZQ?oc=5",
-        "source": "아시아경제",
-        "time": "2026-12-15T04:49:47.000Z",
-        "isToday": true
-      },
-      {
-        "title": "[위클리오늘] 동탄트램 1단계 실시설계 일정 점검",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZ1J5TVBOZ3pjemNudmdrelU0VURrRl9lUGxwNlp5dV9OM0V0d1pUQUhOckswWVI0dmUyQnBPM0E2d0JKNVpqcEdSRlJVX2pZRHBDeXh4Q1dIN3ZWVVJkU01Xb2ppYlRVR05nZnFn?oc=5",
-        "source": "위클리오늘",
-        "time": "2026-12-15T04:38:48.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성 동탄트램 1단계 실시설계 본격화…2027년 하반기 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VTDFFNWN2azd4cTlISTRTWlBReThubDdKQlJCdWRKY3VCS3ptbms3SjE4M25MOXluMlM5MFZ5NHJ0a21tWGpUVi1QRHdsY3hzRlpxN1RESjhGZlJQOHhYUkl3?oc=5",
-        "source": "경기뉴스광장",
-        "time": "2026-12-15T04:33:57.000Z",
+        "title": "화성 '동탄트램' 실시설계 착수보고회…주요 시설물 설계 구체화",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHcGQ3bWNuRFVQa0FNNi1Cb3dGdWxCZ3FnZVdxZ2lFLU1SZllzS3lVazY4UWV3VzY0dUJNX25OWkNMNk01UHotSjBobkJZQURxbXZ3Z1hNWUJBOEnSAWBBVV95cUxQNjZSM2V5VExuMkhPbFRfNXhPbEdJTVJpSVk2bXIwOUhEMmlMcjZOWldYbnIyckRvS3ZIenBuQWhkZDV1N3N4RTNIWVNxYUFRXzhvYXh2cVZPaUFZRUMzQjA?oc=5",
+        "source": "연합뉴스",
+        "time": "2026-12-15T05:01:00.000Z",
         "isToday": true
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T05:57:06.631Z",
+    "fetchedAt": "2026-12-15T06:55:14.235Z",
     "today": "2026-12-15",
     "items": [
       {
