@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:55:09.822Z",
+  "generatedAt": "2026-12-15T01:25:24.254Z",
   "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15394,7 +15394,7 @@
         },
         {
           "name": "476동",
-          "count": 4,
+          "count": 5,
           "real": {
             "count": 6,
             "manual": 0,
@@ -15426,9 +15426,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 4,
-              "price": 100375,
-              "priceText": "10억 400"
+              "count": 5,
+              "price": 99900,
+              "priceText": "9억 9,900"
             }
           ]
         },
@@ -15474,7 +15474,7 @@
         },
         {
           "name": "478동",
-          "count": 6,
+          "count": 7,
           "real": {
             "count": 7,
             "manual": 0,
@@ -15506,9 +15506,9 @@
           "avg": [
             {
               "pyeong": 25,
-              "count": 6,
-              "price": 83333,
-              "priceText": "8억 3,300"
+              "count": 7,
+              "price": 83571,
+              "priceText": "8억 3,600"
             }
           ]
         },
@@ -15860,8 +15860,8 @@
             {
               "pyeong": 33,
               "count": 9,
-              "price": 100778,
-              "priceText": "10억 800"
+              "price": 100556,
+              "priceText": "10억 600"
             }
           ]
         },
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-15",
-    "lastFetchedAt": "2026-12-15T00:54:54.738Z",
+    "lastFetchedAt": "2026-12-15T01:25:08.272Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 90,
-      "recent24h": 459,
-      "frequent": 62,
-      "new": 11,
-      "fetchedAt": "2026-12-15T00:55:01.901Z"
+      "realtime": 108,
+      "recent24h": 460,
+      "frequent": 75,
+      "new": 13,
+      "fetchedAt": "2026-12-15T01:25:16.610Z"
     },
     "prevDate": "2026-12-14",
     "rows": [
@@ -15924,9 +15924,9 @@
         "pyeong": 25,
         "label": "전용 60㎡",
         "prev": 10,
-        "today": 9,
-        "diff": -1,
-        "avgPrice": "8억 3,200",
+        "today": 10,
+        "diff": 0,
+        "avgPrice": "8억 3,400",
         "realPrice": "7억 9,500",
         "realCount": 1,
         "realDays": 10,
@@ -15939,9 +15939,9 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 95,
-        "today": 94,
-        "diff": -1,
-        "avgPrice": "9억 9,500",
+        "today": 95,
+        "diff": 0,
+        "avgPrice": "9억 9,400",
         "realPrice": "",
         "realCount": 0,
         "realDays": 10,
@@ -16323,7 +16323,7 @@
             10,
             10,
             10,
-            9
+            10
           ]
         },
         {
@@ -16504,7 +16504,7 @@
             95,
             95,
             95,
-            94
+            95
           ]
         }
       ],
@@ -16683,7 +16683,7 @@
         105,
         105,
         105,
-        103
+        105
       ]
     },
     "realChart": {
@@ -18232,10 +18232,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 94건으로, 최근 12주간 **70건에서 94건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 30일 최고치는 95건(12월 9일)으로 현재 그 부근에 머물러 있습니다. 25평은 9건으로 규모는 작지만 **30일 전보다 3건 늘었고**, 12주 내내 5~7건 수준이던 것이 최근 2주 사이 10건까지 오른 점이 눈에 띕니다.",
-      "real": "25평은 최근 30일 3건, **평균 7억 6,800만 원**으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 3층 7억 9,500만 원으로 역대 최고가를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 1년 전 무렵(25평 5억 5,100만 원, 33평 6억 5,000만 원)보다 크게 높은 수준입니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 오늘 30일 최고치인 95건**을 기록했습니다. 25평도 11월 중순 5건까지 줄었다가 최근 2주 연속 10건으로 30일 전보다 4건 늘었습니다. 두 평형 모두 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, **12월 5일 7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균 호가 9억 9,400만 원은 최근 실거래보다 높은 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-15T00:55:08.060Z"
+      "generatedAt": "2026-12-15T01:25:22.620Z"
     },
     "history": [
       {
@@ -18936,7 +18936,7 @@
       },
       {
         "date": "2026-12-15",
-        "total": 103
+        "total": 105
       }
     ]
   },
@@ -18948,24 +18948,73 @@
       "prevDate": "2026-12-14",
       "pyeong": 25,
       "added": [],
-      "sold": [
+      "sold": [],
+      "relisted": [
         {
-          "no": "2661787592",
-          "pyeong": 25,
-          "excl": 60,
-          "price": "8억 5,000",
-          "floor": "14/15",
-          "dir": "남서향",
-          "confirm": "20261114",
-          "desc": "전자계약가능  27년11월 입주가능 계약갱신행사완료",
-          "bldg": "478동",
-          "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-11-14",
-          "days": 30,
-          "beforeStart": false
+          "before": {
+            "no": "2663159377",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 4,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261120",
+            "desc": "전자계약가능  입주가능 ,  조망 좋고 해 잘 들어옵니다 ",
+            "bldg": "479동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-20",
+            "days": 24,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668139760",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 4,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "전자계약가능 ,  조망 좋고 해 잘 들어옵니다 ,입주민이 운영",
+            "bldg": "479동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-20",
+            "days": 25,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2661787592",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 5,000",
+            "floor": "14/15",
+            "dir": "남서향",
+            "confirm": "20261114",
+            "desc": "전자계약가능  27년11월 입주가능 계약갱신행사완료",
+            "bldg": "478동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-14",
+            "days": 30,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668133112",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 5,000",
+            "floor": "14/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "전자계약가능  27년11월 입주가능 갱신완료 , 입주민이 운영",
+            "bldg": "478동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-14",
+            "days": 31,
+            "beforeStart": false
+          }
         }
       ],
-      "relisted": [],
       "current": [
         {
           "no": "2667844779",
@@ -19028,18 +19077,33 @@
           "beforeStart": false
         },
         {
-          "no": "2663159377",
+          "no": "2668139760",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 4,000",
           "floor": "5/15",
           "dir": "남서향",
-          "confirm": "20261120",
-          "desc": "전자계약가능  입주가능 ,  조망 좋고 해 잘 들어옵니다 ",
+          "confirm": "20261215",
+          "desc": "전자계약가능 ,  조망 좋고 해 잘 들어옵니다 ,입주민이 운영",
           "bldg": "479동",
           "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-11-20",
           "days": 25,
+          "beforeStart": false
+        },
+        {
+          "no": "2668133112",
+          "pyeong": 25,
+          "excl": 60,
+          "price": "8억 5,000",
+          "floor": "14/15",
+          "dir": "남서향",
+          "confirm": "20261215",
+          "desc": "전자계약가능  27년11월 입주가능 갱신완료 , 입주민이 운영",
+          "bldg": "478동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-11-14",
+          "days": 31,
           "beforeStart": false
         },
         {
@@ -19294,21 +19358,6 @@
           "firstSeen": "2026-11-18",
           "days": 26,
           "beforeStart": false
-        },
-        {
-          "no": "2661787485",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 8,000",
-          "floor": "중/20",
-          "dir": "남서향",
-          "confirm": "20261114",
-          "desc": "전자계약가능 입주가능 84A 남서향 전면동 , 에어컨4 중문 등 인테리어",
-          "bldg": "476동",
-          "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-09-22",
-          "days": 83,
-          "beforeStart": false
         }
       ],
       "relisted": [
@@ -19346,6 +19395,38 @@
         },
         {
           "before": {
+            "no": "2667647057",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "8억 7,000",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261212",
+            "desc": "",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 20,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668135058",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "8억 7,000",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "전자계약가능 488동 803호 84B 특급매 , 입주민이 운영",
+            "bldg": "488동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 21,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2666918442",
             "pyeong": 33,
             "excl": 84,
@@ -19373,6 +19454,102 @@
             "realtor": "동탄역자이으뜸공인중개사사무소",
             "firstSeen": "2026-11-12",
             "days": 33,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2661787485",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 8,000",
+            "floor": "중/20",
+            "dir": "남서향",
+            "confirm": "20261114",
+            "desc": "전자계약가능 입주가능 84A 남서향 전면동 , 에어컨4 중문 등 인테리어",
+            "bldg": "476동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-09-22",
+            "days": 83,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668132681",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 8,000",
+            "floor": "중/20",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "전자계약가능  84A 전면동 , 에어컨4 중문 등 , 입주민이 운영",
+            "bldg": "476동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-09-22",
+            "days": 84,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2667834457",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261214",
+            "desc": "공실  정문상가인접동 잔금일협의가능  시에4대 강마루 중문 인테리어",
+            "bldg": "482동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 95,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668138673",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "전자계약가능 84B 에어컨4대 강마루 등,입주민이 운영",
+            "bldg": "482동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 96,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2663933572",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 6,000",
+            "floor": "고/15",
+            "dir": "남서향",
+            "confirm": "20261124",
+            "desc": "",
+            "bldg": "487동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-06-30",
+            "days": 167,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668134416",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "고/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "",
+            "bldg": "487동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-06-30",
+            "days": 168,
             "beforeStart": false
           }
         }
@@ -19679,16 +19856,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667647057",
+          "no": "2668135058",
           "pyeong": 33,
           "excl": 84,
           "price": "8억 7,000",
           "floor": "8/15",
           "dir": "남서향",
-          "confirm": "20261212",
-          "desc": "",
+          "confirm": "20261215",
+          "desc": "전자계약가능 488동 803호 84B 특급매 , 입주민이 운영",
           "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-11-24",
           "days": 21,
           "beforeStart": false
@@ -20204,6 +20381,21 @@
           "beforeStart": false
         },
         {
+          "no": "2668132681",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 8,000",
+          "floor": "중/20",
+          "dir": "남서향",
+          "confirm": "20261215",
+          "desc": "전자계약가능  84A 전면동 , 에어컨4 중문 등 , 입주민이 운영",
+          "bldg": "476동",
+          "realtor": "포레탑공인중개사사무소",
+          "firstSeen": "2026-09-22",
+          "days": 84,
+          "beforeStart": false
+        },
+        {
           "no": "2662807716",
           "pyeong": 33,
           "excl": 84,
@@ -20249,16 +20441,16 @@
           "beforeStart": false
         },
         {
-          "no": "2667834457",
+          "no": "2668138673",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 1,000",
           "floor": "13/15",
           "dir": "남서향",
-          "confirm": "20261214",
-          "desc": "공실  정문상가인접동 잔금일협의가능  시에4대 강마루 중문 인테리어",
+          "confirm": "20261215",
+          "desc": "전자계약가능 84B 에어컨4대 강마루 등,입주민이 운영",
           "bldg": "482동",
-          "realtor": "동탄부자공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 96,
           "beforeStart": false
@@ -20504,13 +20696,13 @@
           "beforeStart": false
         },
         {
-          "no": "2663933572",
+          "no": "2668134416",
           "pyeong": 33,
           "excl": 84,
-          "price": "9억 6,000",
+          "price": "9억 4,000",
           "floor": "고/15",
           "dir": "남서향",
-          "confirm": "20261124",
+          "confirm": "20261215",
           "desc": "",
           "bldg": "487동",
           "realtor": "포레탑공인중개사사무소",
@@ -22219,9 +22411,16 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T00:55:09.658Z",
+    "fetchedAt": "2026-12-15T01:25:24.233Z",
     "today": "2026-12-15",
     "items": [
+      {
+        "title": "화성 동탄트램, 실시설계 돌입…착공 일정 지킬 행정 실행력이 관건",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TQmxiVExFTmxGMlU4OTdZMVh2X2E2d3Y0YlRpSFYtYXpsVUtjbi11ekc0Y0YyNG1SVkcwb28tcGNwYkNhREdPQTFTNWdFYWx4QnRkeXB4MzZyTElFQXlIdjB4U0JsR1VRSExrQQ?oc=5",
+        "source": "중도일보",
+        "time": "2026-12-15T00:57:38.000Z",
+        "isToday": true
+      },
       {
         "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최… 2027년 하반기 본공사 착공 목표",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uNVNqbHNZVllPaEI0UU5qbXRWcC10N3c4TnJmMmJha1lkd19GZTJLdm5QaDFNMFE3aGdKNE84WTE3dEN4QTUwZlExNzBjNEIxb2hiakl3ZW52aVV2RHRrajlNQTh3MDdwQUE?oc=5",
@@ -22284,18 +22483,11 @@
         "source": "경기뉴스광장",
         "time": "2026-12-10T02:10:10.000Z",
         "isToday": false
-      },
-      {
-        "title": "장철규 의원 시정 질문, “본공사를 앞둔 지금, 동탄트램을 점검해야 할 때”",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WENKSGhWcVh1by1YRlFOQk5MWW0zblM5UmFiSl96dVFDNkM3Sks5NHhTRV93QllmQndKcEdRTlZ4VGtfblZ3ZFhBaXFJSmlxMXZwWTllckV4X2c3MGlKN2dsdzlTTVZmWHBR?oc=5",
-        "source": "서울뉴스통신",
-        "time": "2026-12-10T01:52:16.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T00:55:09.819Z",
+    "fetchedAt": "2026-12-15T01:25:24.253Z",
     "today": "2026-12-15",
     "items": [
       {
