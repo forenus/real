@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T17:54:33.134Z",
-  "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
+  "generatedAt": "2026-12-15T18:26:10.655Z",
+  "collectUrl": "https://underlying-remainder-occupational-cgi.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15912,11 +15912,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 21,
+      "realtime": 19,
       "recent24h": 465,
-      "frequent": 6,
-      "new": 8,
-      "fetchedAt": "2026-12-15T17:54:27.399Z"
+      "frequent": 5,
+      "new": 7,
+      "fetchedAt": "2026-12-15T18:12:01.435Z"
     },
     "prevDate": "2026-12-15",
     "rows": [
@@ -22138,7 +22138,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T17:54:33.134Z",
+    "fetchedAt": "2026-12-15T18:26:10.652Z",
     "today": "2026-12-16",
     "items": [
       {
@@ -22184,13 +22184,6 @@
         "isToday": false
       },
       {
-        "title": "화성시, 동탄 트램 본격 시동걸어...내년 6월 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSkp0LXhlV1RkdC1hdW1lSTIxanpWLUtTcWNSNmtfdk9pUjFOVk9yTXMtazFPdm1LUTJYTjNmMTVpNjM4TGhDYnVHWk1ETjNtb3Rv?oc=5",
-        "source": "데일리안",
-        "time": "2026-12-15T06:59:00.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성 동탄트램, 도시 교통 새판 짜기 돌입",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQVZkMFJFNzJyeWhGZGlkd2JFMWlMY3YtWUtUbUZLLXd2T2tHVmhFSjRiNWYtZFY4R1RYUXNIMkVacGVoZ0Z3YUFNY24wZ01aU0F1R1hiUEFxY2pVbENkQ0FBUWVXYzM4VU9FVldUQWnSAXRBVV95cUxQbHFVRVlHTzVLYWZpNkY0bGdvM3N5VGlDS19nZm1kZXFsQS1mcmFoTDRiRDVPRDZzeXVvcndQbmFKT1V1LTVvcVd1V29xdGN2cDNabFpvenpoZ3ZLQXl3a3N0RUM0YjR2WlhjSFpXMVNlbVhhRw?oc=5",
         "source": "주간한국",
@@ -22210,11 +22203,18 @@
         "source": "경인매일",
         "time": "2026-12-15T05:57:18.000Z",
         "isToday": false
+      },
+      {
+        "title": "화성시, 동탄트램 건설사업 속도…내년 하반기 착공",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kYnpWcUZTeFd1VnhSZUhaSXFVX21SSWxSeG1xM0dvMlVJOHlKVnIxcUt5MkpCdzBuOVZaYkhIV05mYWpIZWdWaUNrQ29JREpidjhYa3BJS2NnTHlkbXdYeEU5TUFoeUN0ZGxtNnRKUkxuSm1tOUFSQ9IBeEFVX3lxTE9kYnpWcUZTeFd1VnhSZUhaSXFVX21SSWxSeG1xM0dvMlVJOHlKVnIxcUt5MkpCdzBuOVZaYkhIV05mYWpIZWdWaUNrQ29JREpidjhYa3BJS2NnTHlkbXdYeEU5TUFoeUN0ZGxtNnRKUkxuSm1tOUFSQw?oc=5",
+        "source": "뉴시스",
+        "time": "2026-12-15T05:46:18.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T17:54:33.107Z",
+    "fetchedAt": "2026-12-15T18:26:10.645Z",
     "today": "2026-12-16",
     "items": [
       {
