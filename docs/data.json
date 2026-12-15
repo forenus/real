@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:26:44.036Z",
+  "generatedAt": "2026-12-15T20:56:45.130Z",
   "collectUrl": "https://underlying-remainder-occupational-cgi.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-16",
-    "lastFetchedAt": "2026-12-15T20:26:31.845Z",
+    "lastFetchedAt": "2026-12-15T20:56:28.285Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 14,
-      "recent24h": 467,
-      "frequent": 8,
+      "realtime": 18,
+      "recent24h": 470,
+      "frequent": 11,
       "new": 4,
-      "fetchedAt": "2026-12-15T20:26:38.896Z"
+      "fetchedAt": "2026-12-15T20:56:37.920Z"
     },
     "prevDate": "2026-12-15",
     "rows": [
@@ -18245,10 +18245,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 오늘 **95건으로 꾸준히 늘어** 30일 최고치를 유지하고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 사이를 오가다 12월 초 10건으로 늘어난 뒤 3주째 **10건에서 횡보**하고 있습니다.",
-      "real": "33평 최근 30일 실거래 평균은 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐고, 1년 전 무렵 6억 5,000만 원과 비교하면 **약 2억 7천만 원 높은 수준**입니다. 다만 거래는 7건에서 3건으로 줄었습니다. 25평은 12월 5일 **역대 최고 7억 9,500만 원**이 나왔으나, 최근 30일 거래가 3건뿐이라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 꾸준히 늘어 **오늘 95건으로 30일 내 최고 수준**이며, 30일 전보다 6건 많습니다. 25평도 5~8건대에 머물다 최근 3주 사이 **10건으로 두 배 가까이 늘었습니다**. 두 평형 모두 최근 일주일은 변동이 없지만, 전반적으로 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, **1년 전 무렵 5억 5,100만 원보다 크게 높고** 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 올랐으나, **거래는 7건에서 3건으로 줄었습니다**. 거래 건수가 적어 평균이 층수 등에 따라 크게 흔들릴 수 있는 점은 함께 감안할 필요가 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-15T20:26:43.755Z"
+      "generatedAt": "2026-12-15T20:56:43.959Z"
     },
     "history": [
       {
@@ -22138,7 +22138,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T19:56:52.769Z",
+    "fetchedAt": "2026-12-15T20:56:45.129Z",
     "today": "2026-12-16",
     "items": [
       {
@@ -22178,7 +22178,7 @@
       },
       {
         "title": "화성시, 동탄트램 1단계 실시설계 본격화…내년 하반기 본공사 착공 추진",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sNVp4RnFqWUdSdFpMUTgzRVpnZ3pSRi1XcjJRM0UtZVlNci1YMGpGTkJmSTJBbWJUeFZDck1WbHBYVmtMTjFBcDEtUzBtbEtPTkxrd0E5UEwtUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMTUzOEZpUW44REhJcXczOS0tNHgyWHpSZ1RsQjRfUDRKV1o5Qm9IOGU2aWdGSXdNcWdCeXptbTNxNkpFN09rZ3Z3d0VsdU8yUUJvd0xwdzQ1SjRKeVVZ?oc=5",
         "source": "데일리엔뉴스",
         "time": "2026-12-15T07:17:04.000Z",
         "isToday": false
@@ -22214,7 +22214,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T19:56:52.758Z",
+    "fetchedAt": "2026-12-15T20:56:44.946Z",
     "today": "2026-12-16",
     "items": [
       {
