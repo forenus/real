@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:54:43.243Z",
+  "generatedAt": "2026-12-15T10:24:53.207Z",
   "collectUrl": "https://britannica-lite-assists-arnold.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-15",
-    "lastFetchedAt": "2026-12-15T09:54:26.565Z",
+    "lastFetchedAt": "2026-12-15T10:24:40.826Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 108,
-      "recent24h": 460,
-      "frequent": 68,
-      "new": 22,
-      "fetchedAt": "2026-12-15T09:54:37.293Z"
+      "realtime": 115,
+      "recent24h": 463,
+      "frequent": 73,
+      "new": 21,
+      "fetchedAt": "2026-12-15T10:24:46.258Z"
     },
     "prevDate": "2026-12-14",
     "rows": [
@@ -18232,10 +18232,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 30일 최고치인 95건**에 도달했으며, 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 2주 사이 **10건으로 급증**해 30일 전보다 4건 많은 상태입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 직전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전보다 다소 높지만 **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 1년 전 무렵(25평 5억 5,100만 원, 33평 6억 5,000만 원)보다 크게 높은 수준입니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 95건으로 **꾸준히 늘어 30일 최고치인 95건**을 기록했으며, 매도 물량이 쌓이고 있는 흐름으로 보입니다. 25평은 5~7건 사이에서 횡보하다가 최근 2주 사이 **10건으로 늘어** 30일 전보다 4건 많은 상태입니다.",
+      "real": "25평은 최근 30일 3건, 평균 7억 6,800만원에 거래되어 1년 전 무렵 평균 5억 5,100만원보다 **약 2억원 넘게 오른 수준**이며, 12월 5일에는 역대 최고가인 7억 9,500만원 거래가 있었습니다. 33평은 최근 30일 평균 **9억 2,200만원으로 그전 30일(9억 700만원)보다 소폭 높았지만**, 건수가 7건에서 3건으로 줄었습니다. 두 평형 모두 거래가 적어 층에 따라 평균이 크게 흔들릴 수 있다는 점을 감안해 보시는 것이 좋습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-15T09:54:42.955Z"
+      "generatedAt": "2026-12-15T10:24:51.854Z"
     },
     "history": [
       {
@@ -23175,9 +23175,23 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-15T09:24:49.924Z",
+    "fetchedAt": "2026-12-15T10:24:53.206Z",
     "today": "2026-12-15",
     "items": [
+      {
+        "title": "화성특례시, 동탄트램 1단계 설계 구체화…2027년 하반기 착공 추진",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5NklxUWJfVm16a29BNFlmYWViaDFpOEJDcG8wS2YtZ0lFVFNrZHhoV3JudzZGQTBPOC13bnAtNjlWcFV5NURhNzh2NkxIZG5TcXNlTFJrYjNrbXdoaVNmWkhieUViR1RtbVgzS19B?oc=5",
+        "source": "뉴스타운",
+        "time": "2026-12-15T09:52:32.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성시, 동탄트램 건설 본격화…내년 하반기 첫 삽",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkdTB0S0xzc1g3T0V6NnMyUUhDNHNfV29Zc1FkNEdGSzZnSHl5NXpCc3BoS0RKZ1JBMmVpZlBMVXBDa0VlOEJIRHF1ZXBVdGZRTS1WVjhYanFrRTlscGdITnUxV20?oc=5",
+        "source": "서울경제TV",
+        "time": "2026-12-15T09:27:24.000Z",
+        "isToday": true
+      },
       {
         "title": "정명근 화성시장, 동탄트램 1단계 본공사 내년 하반기 착공 추진",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIcUNER1hxM0RwRDJCUFZRS3hhWjhILWxmb1BXNDZyV2NKSm01bm81SGlKUGNKZHJQU3lMUkZmV2JHODVQYWVkNHhRZE9sUXJJVU1CX1pQOGgwR1pjNE9CbXoyTFdpc3hzUVNXSEgteFZWMFBWUjFZeWpRRjI?oc=5",
@@ -23197,13 +23211,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMTUzOEZpUW44REhJcXczOS0tNHgyWHpSZ1RsQjRfUDRKV1o5Qm9IOGU2aWdGSXdNcWdCeXptbTNxNkpFN09rZ3Z3d0VsdU8yUUJvd0xwdzQ1SjRKeVVZ?oc=5",
         "source": "데일리엔뉴스",
         "time": "2026-12-15T07:17:04.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성시, 동탄 트램 본격 시동걸어...내년 6월 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSkp0LXhlV1RkdC1hdW1lSTIxanpWLUtTcWNSNmtfdk9pUjFOVk9yTXMtazFPdm1LUTJYTjNmMTVpNjM4TGhDYnVHWk1ETjNtb3Rv?oc=5",
-        "source": "데일리안",
-        "time": "2026-12-15T06:59:00.000Z",
         "isToday": true
       },
       {
@@ -23228,13 +23235,6 @@
         "isToday": true
       },
       {
-        "title": "동탄트램 1단계 실시설계 착수…2027년 하반기 본공사 목표",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wTHJLM19FTS02WmhmMnlEcGIwc3Y0VWg2bDRPVFJqaUMyU2lFQTNCbmlhcmhkSDJuWmRaMWRDTlhMd2RRV1NoVzJvMzBtUmM4dEtvanQ5TnRnbEVMQktpUGVaMDRlcTZsN0pqcXVnOE8zQzVtRUVOeE1B0gF_QVVfeXFMTUFNM2ZzMnJLY2J5WGdDRThiOTdmUWhHSlNnM2xOODQtc2puVmdoRERWNE8xaU1seEtlYm0zaGdVdTgxM3lmLUN0dnFlakNXQ0dYOEhaVmNfVGdTbWxBNUhGUWE3QmxMSXBlNjBIb3NVa29DejZXRTl0WUl1c0lWOA?oc=5",
-        "source": "뉴데일리 경기",
-        "time": "2026-12-15T05:28:29.000Z",
-        "isToday": true
-      },
-      {
         "title": "'동탄트램 1단계' 내년 하반기 본공사 첫 삽 뜬다…화성시, 실시설계 착수보고회",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRFA4UmpkY1BUWlVFMDQzNGZneEdsTWR4eEllRTRiQ1VQOEtjQTJ6Y19KVl9xVXpiSFQ1a2x1eDR5WU5hUXYxd0h3eWtoX05CT0pQR1JlS212dw?oc=5",
         "source": "파이낸셜뉴스",
@@ -23251,7 +23251,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-15T09:24:49.904Z",
+    "fetchedAt": "2026-12-15T10:24:53.204Z",
     "today": "2026-12-15",
     "items": [
       {
@@ -23290,6 +23290,13 @@
         "isToday": false
       },
       {
+        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
+        "source": "데일리경기신문",
+        "time": "2026-12-10T08:00:00.000Z",
+        "isToday": false
+      },
+      {
         "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4OW8xLTNLLXo0UTRQRU1mbGlsbGVyd0ctZjZNSF9yMHB0UEo2TkhobEtGcFdCSl96eVNGSGlBM2tWQWRBZkQ5bUxNSzA0T2pBRldZ?oc=5",
         "source": "유스연합",
@@ -23315,13 +23322,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSWZ0SnhRRmdrSXp0RHZzbWZ1UUxFT0xrV2JGUERvQkVtZzJ2aHMwcGRsM2owN0hCbXNKZVhtTUxqQkxsT3ZybGZndmZXQnlkdzdTWTBoRXBUYjMwcDhYT1VZdU1vVzU1WVZUZjFXdjA?oc=5",
         "source": "SK브로드밴드 회사소개",
         "time": "2026-12-09T04:13:05.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구청 청사 임대차 ‘독소조항’ 폐기…이달 말 변경 계약",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZVktRRnRhZDVKbll0RmIzUEpTX1VxN3kwcGdHZTIwNlJDZkZuSXZJSF9Sb0pjS3NjMENYWVdYZDU0NzBlOV9HRjJhU3pZRlMtRVpub0d6TmFWR3BwOHJwNGl3?oc=5",
-        "source": "경기신문",
-        "time": "2026-12-08T08:06:00.000Z",
         "isToday": false
       }
     ]
