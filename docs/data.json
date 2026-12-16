@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:04:28.142Z",
+  "generatedAt": "2026-12-16T07:47:20.253Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,7 +15908,7 @@
       ]
     },
     "todayDate": "2026-12-16",
-    "lastFetchedAt": "2026-12-16T06:53:11.126Z",
+    "lastFetchedAt": "2026-12-16T07:46:54.221Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
@@ -18245,10 +18245,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 30일 전보다 5건 늘어 **10건으로 최근 3주째 유지**되고 있으며, 11월 17일 5건이던 최저치에서 두 배가 됐습니다. 33평은 12주 전 70건에서 **95건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 두 평형 모두 최근 일주일은 변동 없이 횡보하고 있습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균호가 9억 9,300만 원은 최근 실거래 수준보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 95건으로 **꾸준히 늘어 현재 95건**으로, 30일 전보다 6건 많고 30일 최고치와 같은 수준입니다. 25평은 5~8건 선을 오가다 12월 초 10건으로 늘어난 뒤 **3주째 10건을 유지**하고 있습니다. 두 평형 모두 최근 일주일은 변동이 없지만, 전반적으로 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800으로 1년 전 무렵(5억 5,100)보다 높으며, 12월 5일 **7억 9,500으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 700)과 비슷한 수준이나, **거래 건수는 7건에서 3건으로 줄었습니다**. 최근 거래가 적고 층별로 8억 5,000~9억 7,000까지 편차가 커서 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-16T07:01:13.270Z"
+      "generatedAt": "2026-12-16T07:47:14.169Z"
     },
     "history": [
       {
@@ -19552,16 +19552,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2668426481",
+            "no": "2668476454",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 5,000",
             "floor": "7/15",
             "dir": "남서향",
             "confirm": "20261216",
-            "desc": "아주 깔끔한 인테리어, 입주.전면동 탁트인 뷰, 시스템에어컨4대,중문 등",
+            "desc": "추천전면로얄동,시에4대,중문,부분인테리어,주인거주,입주협의",
             "bldg": "481동",
-            "realtor": "예스포레너스공인중개사사무소",
+            "realtor": "탑포레너스공인중개사사무소",
             "firstSeen": "2026-10-02",
             "days": 75,
             "beforeStart": false
@@ -19596,6 +19596,38 @@
             "realtor": "포레너스유성공인중개사사무소",
             "firstSeen": "2026-09-23",
             "days": 84,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668162006",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
+            "bldg": "482동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 96,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668476819",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261216",
+            "desc": "햇살좋고 생활편리,시에4대,중문,올인테리어됨,공실,입주",
+            "bldg": "482동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 97,
             "beforeStart": false
           }
         },
@@ -20510,16 +20542,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668426481",
+          "no": "2668476454",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "7/15",
           "dir": "남서향",
           "confirm": "20261216",
-          "desc": "아주 깔끔한 인테리어, 입주.전면동 탁트인 뷰, 시스템에어컨4대,중문 등",
+          "desc": "추천전면로얄동,시에4대,중문,부분인테리어,주인거주,입주협의",
           "bldg": "481동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-10-02",
           "days": 75,
           "beforeStart": false
@@ -20630,16 +20662,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668162006",
+          "no": "2668476819",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 1,000",
           "floor": "13/15",
           "dir": "남서향",
-          "confirm": "20261215",
-          "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
+          "confirm": "20261216",
+          "desc": "햇살좋고 생활편리,시에4대,중문,올인테리어됨,공실,입주",
           "bldg": "482동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 97,
           "beforeStart": false
@@ -22585,12 +22617,12 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-16T04:06:33.447Z",
+    "fetchedAt": "2026-12-16T07:47:20.182Z",
     "today": "2026-12-16",
     "items": [
       {
         "title": "‘수도권 최대 규모’…동탄트램 1단계 2027년 하반기 첫 삽 [이슈플러스]",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbWZ1T0N6eW9yeFVodlhWWWZGQ2E4VGVUWE42VkpPWm1PSnhiSklhMU0yZk11SVIwc1lqbC1yUFhDT05oNmFPcW81NjZRQ1J6N2xrMjhOOGUtX0lzUHRtRXNQQ1lKaENDb2NZ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUm9SV3BLUTlmZ1FtcVFqamxINHU4dTkzM0ZOSHVfenhFa29TWWJMWU53UUtfcFRVWjRpSkdIY1lpblJEZWl5M1VsV1h2aG5NNjI1cA?oc=5",
         "source": "세계일보",
         "time": "2026-12-16T01:32:19.000Z",
         "isToday": true
@@ -22607,6 +22639,13 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GbE0zcXVZMl9DNlE4M0RWcVlBb3ZpUWt2dzNQRFJXdzlUdURNTUpoZGtIZEdncVJvMUV5UUw1RW5wazZvdFJhMVlGM3k3cGlkX2YxaXoyN2hDMlB1ejBleFNlMXU?oc=5",
         "source": "매일일보",
         "time": "2026-12-15T22:41:24.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최… 2027년 하반기 본공사 착공 목표 > 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wVTQ5Q3BQbHBJNVE1X0JKcDNOTFNUX3JvZnZrclltRDR4NDVXM3VEV0hpb3haNDdQQ0VON0M5aWFKNmNhUE1SbzhiZGlUSmwxX0FXRzRtTjZ0UDdoT0RrT201R295VjRGVUd2NkJoT245MkhkTUllN1JqTQ?oc=5",
+        "source": "ghumannews.co.kr",
+        "time": "2026-12-15T18:03:26.000Z",
         "isToday": true
       },
       {
@@ -22650,18 +22689,11 @@
         "source": "데일리엔뉴스",
         "time": "2026-12-15T07:17:04.000Z",
         "isToday": false
-      },
-      {
-        "title": "화성시, 동탄트램 밑그림 착수…내년 하반기 착공 목표 제시",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zRG0yMDR1WmJvVjJsOUZHYkZLTDFCOVNSaXpiTjZBc3A0UzZqRmRqXzEtaS1vX25UZnYtcmo1b3ZCQnFiZjdBOFEzVHBJS2ZvY2gtQ2xyS2pZM3M?oc=5",
-        "source": "경기일보",
-        "time": "2026-12-15T06:45:01.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-16T04:06:33.440Z",
+    "fetchedAt": "2026-12-16T07:47:20.241Z",
     "today": "2026-12-16",
     "items": [
       {
@@ -22721,17 +22753,17 @@
         "isToday": false
       },
       {
-        "title": "화성시, 철도노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배차",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMSXVNV1oyS18xT3dQTG1lel8zaVBSbUpLLTJTUHViX0Vaa0tMbTNiWXV3eG5YWVFya3QwMmRjUDNTV2pna0ZZbURScXZwQmk2YzNkTTNiVEZPRi05ZGY5NXZCNXQ3YlJmaW81V2Fn?oc=5",
-        "source": "더리포트",
-        "time": "2026-12-09T13:06:30.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성특례시, 철도파업 대비 비상수송대책 본격 가동",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44UVhfbzZpbXhwNGJyVEpyMWZOY2pOTHFiazMwNGNFQjRtb1Nxb3NNLVRPY3RzZWZ1OWhBMDBlQWpCZHlnVFZyV2VCSHA5bUtRb1VnR0tWdHJ1M29NMmxLSVVGanNtUQ?oc=5",
         "source": "이로운넷",
         "time": "2026-12-09T05:08:36.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄구, 크리스마스트리 점등…1월까지 운영",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSWZ0SnhRRmdrSXp0RHZzbWZ1UUxFT0xrV2JGUERvQkVtZzJ2aHMwcGRsM2owN0hCbXNKZVhtTUxqQkxsT3ZybGZndmZXQnlkdzdTWTBoRXBUYjMwcDhYT1VZdU1vVzU1WVZUZjFXdjA?oc=5",
+        "source": "SK브로드밴드 회사소개",
+        "time": "2026-12-09T04:13:05.000Z",
         "isToday": false
       }
     ]
