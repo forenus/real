@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:00:52.967Z",
+  "generatedAt": "2026-12-16T17:30:52.994Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-17",
-    "lastFetchedAt": "2026-12-16T17:00:38.432Z",
+    "lastFetchedAt": "2026-12-16T17:30:36.322Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 47,
-      "recent24h": 432,
-      "frequent": 25,
-      "new": 12,
-      "fetchedAt": "2026-12-16T17:00:47.931Z"
+      "realtime": 36,
+      "recent24h": 431,
+      "frequent": 22,
+      "new": 10,
+      "fetchedAt": "2026-12-16T17:30:46.286Z"
     },
     "prevDate": "2026-12-16",
     "rows": [
@@ -18258,10 +18258,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 현재 **94건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 1주일은 95건 안팎에서 횡보하고 있습니다. 25평은 5~8건 수준을 유지하다가 2주 전부터 **10건으로 늘어난 뒤** 그대로 머물러 있습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 그전 30일 9억 700만 원보다 소폭 올랐지만, **거래가 3건으로 줄어** 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 **현재 94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 1주는 95건에서 94건으로 다소 멈춘 모습입니다. 25평은 5~8건 사이에 머물다 **최근 3주간 10건으로 늘어난 뒤 유지**되고 있으며, 30일 전보다 5건 많은 수준입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높고, **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일 9억 700만 원과 비슷하지만, **거래가 7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적어 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-16T17:00:52.698Z"
+      "generatedAt": "2026-12-16T17:30:51.707Z"
     },
     "history": [
       {
@@ -22125,7 +22125,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-16T16:31:09.880Z",
+    "fetchedAt": "2026-12-16T17:30:52.946Z",
     "today": "2026-12-17",
     "items": [
       {
@@ -22201,7 +22201,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-16T16:31:09.671Z",
+    "fetchedAt": "2026-12-16T17:30:52.991Z",
     "today": "2026-12-17",
     "items": [
       {
@@ -22261,17 +22261,17 @@
         "isToday": false
       },
       {
+        "title": "화성특례시의회 김상균 도시건설위원장, ‘철도교통망 확충, 이제는 실행’",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kRDdhd0hYaFdwLVo5d1JqN01BckI5MUFCenZ2QXdwWEpvVWE4X0RIeElSMDRHcVBNSnVFeDktZVozdGYzOTdWMWpRQ3hlb1c2ZURENVRLeVZsTnc3MExTNlJB?oc=5",
+        "source": "미담플러스",
+        "time": "2026-12-10T01:23:54.000Z",
+        "isToday": false
+      },
+      {
         "title": "화성특례시, 철도파업 대비 비상수송대책 본격 가동",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44UVhfbzZpbXhwNGJyVEpyMWZOY2pOTHFiazMwNGNFQjRtb1Nxb3NNLVRPY3RzZWZ1OWhBMDBlQWpCZHlnVFZyV2VCSHA5bUtRb1VnR0tWdHJ1M29NMmxLSVVGanNtUQ?oc=5",
         "source": "이로운넷",
         "time": "2026-12-09T05:08:36.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구, 크리스마스트리 점등…1월까지 운영",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSWZ0SnhRRmdrSXp0RHZzbWZ1UUxFT0xrV2JGUERvQkVtZzJ2aHMwcGRsM2owN0hCbXNKZVhtTUxqQkxsT3ZybGZndmZXQnlkdzdTWTBoRXBUYjMwcDhYT1VZdU1vVzU1WVZUZjFXdjA?oc=5",
-        "source": "SK브로드밴드 회사소개",
-        "time": "2026-12-09T04:13:05.000Z",
         "isToday": false
       }
     ]
