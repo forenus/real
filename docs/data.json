@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:00:53.311Z",
+  "generatedAt": "2026-12-16T21:30:56.744Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-17",
-    "lastFetchedAt": "2026-12-16T21:00:34.971Z",
+    "lastFetchedAt": "2026-12-16T21:30:39.037Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 8,
-      "recent24h": 427,
-      "frequent": 8,
-      "new": 1,
-      "fetchedAt": "2026-12-16T21:00:46.203Z"
+      "realtime": 13,
+      "recent24h": 425,
+      "frequent": 10,
+      "new": 2,
+      "fetchedAt": "2026-12-16T21:30:49.610Z"
     },
     "prevDate": "2026-12-16",
     "rows": [
@@ -18258,10 +18258,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어 매도 물량이 쌓이는 흐름**으로 보이며, 최근에는 90건대 중반에서 다소 정체된 모습입니다. 25평은 5~8건 수준을 오가다 12월 초 10건으로 늘었고, **30일 전보다 5건 많은 10건**이 3주째 유지되고 있습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 높아졌고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐으나, **거래는 7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적어 평균이 층·개별 거래에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 현재 **94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 2주는 94~95건 수준에서 횡보하고 있습니다. 25평은 5~8건 수준을 유지하다가 12월 초 10건으로 늘어난 뒤 **3주째 10건을 유지**하고 있어, 30일 전보다 5건 많습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 평균 5억 5,100만 원보다 높은 수준이며 12월 5일에는 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 올랐지만, **거래는 7건에서 3건으로 줄었습니다**. 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-16T21:00:52.273Z"
+      "generatedAt": "2026-12-16T21:30:55.477Z"
     },
     "history": [
       {
@@ -22125,7 +22125,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-16T20:31:02.040Z",
+    "fetchedAt": "2026-12-16T21:30:56.740Z",
     "today": "2026-12-17",
     "items": [
       {
@@ -22185,10 +22185,10 @@
         "isToday": false
       },
       {
-        "title": "화성시, 동탄 트램 본격 시동걸어...내년 6월 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSkp0LXhlV1RkdC1hdW1lSTIxanpWLUtTcWNSNmtfdk9pUjFOVk9yTXMtazFPdm1LUTJYTjNmMTVpNjM4TGhDYnVHWk1ETjNtb3Rv?oc=5",
-        "source": "데일리안",
-        "time": "2026-12-15T06:59:00.000Z",
+        "title": "화성 동탄트램, 도시 교통 새판 짜기 돌입",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQVZkMFJFNzJyeWhGZGlkd2JFMWlMY3YtWUtUbUZLLXd2T2tHVmhFSjRiNWYtZFY4R1RYUXNIMkVacGVoZ0Z3YUFNY24wZ01aU0F1R1hiUEFxY2pVbENkQ0FBUWVXYzM4VU9FVldUQWnSAXRBVV95cUxQbHFVRVlHTzVLYWZpNkY0bGdvM3N5VGlDS19nZm1kZXFsQS1mcmFoTDRiRDVPRDZzeXVvcndQbmFKT1V1LTVvcVd1V29xdGN2cDNabFpvenpoZ3ZLQXl3a3N0RUM0YjR2WlhjSFpXMVNlbVhhRw?oc=5",
+        "source": "주간한국",
+        "time": "2026-12-15T06:56:55.000Z",
         "isToday": false
       },
       {
