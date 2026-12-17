@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:01:22.438Z",
+  "generatedAt": "2026-12-17T01:31:17.802Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-17",
-    "lastFetchedAt": "2026-12-17T01:00:52.329Z",
+    "lastFetchedAt": "2026-12-17T01:30:55.607Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 75,
-      "recent24h": 402,
-      "frequent": 48,
-      "new": 12,
-      "fetchedAt": "2026-12-17T01:01:13.675Z"
+      "realtime": 79,
+      "recent24h": 393,
+      "frequent": 51,
+      "new": 14,
+      "fetchedAt": "2026-12-17T01:31:10.892Z"
     },
     "prevDate": "2026-12-16",
     "rows": [
@@ -18258,10 +18258,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 **꾸준히 늘어 90건대에 머물고** 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~8건 수준을 오가다 최근 3주 연속 10건으로 **30일 전보다 5건 늘었습니다**. 두 평형 모두 최근 일주일은 큰 변동 없이 횡보하고 있습니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 **2억 원 넘게 높은 수준**이며 12월 5일 7억 9,500만 원에 역대 최고가를 기록했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 올랐으나, 거래가 **7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 실거래는 11월 27일 이후 신고된 건이 없습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 **94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 2주는 94~95건 수준에서 횡보하고 있습니다. 25평은 5~8건 사이에 머물다 3주 전 **10건으로 늘어난 뒤 유지**되고 있으며, 30일 전보다 5건 많은 수준입니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 9억 2,200만 원으로 **1년 전 무렵(6억 5,200만 원)보다 크게 높은 수준**이지만, 거래가 3건으로 그전 30일(7건)보다 줄었습니다. 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-17T01:01:21.985Z"
+      "generatedAt": "2026-12-17T01:31:16.617Z"
     },
     "history": [
       {
@@ -19297,7 +19297,136 @@
       "pyeong": 33,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2668162749",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "8억 7,000",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 22,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668285643",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "8억 7,000",
+            "floor": "8/15",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "급 매물 남향 치동천뷰 시스템에어컨 식세기 인덕션",
+            "bldg": "488동",
+            "realtor": "반도2차동탄골드공인중개사사무소",
+            "firstSeen": "2026-11-24",
+            "days": 23,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668476819",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261216",
+            "desc": "햇살좋고 생활편리,시에4대,중문,올인테리어됨,공실,입주",
+            "bldg": "482동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 97,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668586922",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 1,000",
+            "floor": "13/15",
+            "dir": "남서향",
+            "confirm": "20261217",
+            "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
+            "bldg": "482동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-09-10",
+            "days": 98,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668163375",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "12/15",
+            "dir": "남향",
+            "confirm": "20261215",
+            "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 185,
+            "beforeStart": true
+          },
+          "after": {
+            "no": "2668589786",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "12/15",
+            "dir": "남향",
+            "confirm": "20261217",
+            "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 186,
+            "beforeStart": true
+          }
+        },
+        {
+          "before": {
+            "no": "2664436477",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "11/15",
+            "dir": "남향",
+            "confirm": "20261127",
+            "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+            "bldg": "487동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 185,
+            "beforeStart": true
+          },
+          "after": {
+            "no": "2668593256",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "11/15",
+            "dir": "남향",
+            "confirm": "20261217",
+            "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+            "bldg": "487동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 186,
+            "beforeStart": true
+          }
+        }
+      ],
       "current": [
         {
           "no": "2668401369",
@@ -19615,16 +19744,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668162749",
+          "no": "2668285643",
           "pyeong": 33,
           "excl": 84,
           "price": "8억 7,000",
           "floor": "8/15",
           "dir": "남서향",
           "confirm": "20261215",
-          "desc": "",
+          "desc": "급 매물 남향 치동천뷰 시스템에어컨 식세기 인덕션",
           "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "반도2차동탄골드공인중개사사무소",
           "firstSeen": "2026-11-24",
           "days": 23,
           "beforeStart": false
@@ -20185,16 +20314,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668476819",
+          "no": "2668586922",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 1,000",
           "floor": "13/15",
           "dir": "남서향",
-          "confirm": "20261216",
-          "desc": "햇살좋고 생활편리,시에4대,중문,올인테리어됨,공실,입주",
+          "confirm": "20261217",
+          "desc": "공실 입주청소완료 씨템에콘4대 강마루 안방북박이장 중문ㄷ자주방 올인테리함",
           "bldg": "482동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-09-10",
           "days": 98,
           "beforeStart": false
@@ -20545,6 +20674,36 @@
           "beforeStart": false
         },
         {
+          "no": "2668589786",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 4,000",
+          "floor": "12/15",
+          "dir": "남향",
+          "confirm": "20261217",
+          "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+          "bldg": "488동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 186,
+          "beforeStart": true
+        },
+        {
+          "no": "2668593256",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "11/15",
+          "dir": "남향",
+          "confirm": "20261217",
+          "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+          "bldg": "487동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 186,
+          "beforeStart": true
+        },
+        {
           "no": "2668400894",
           "pyeong": 33,
           "excl": 84,
@@ -20570,21 +20729,6 @@
           "desc": "지대높은1층,전세안고가능,갭3.5억",
           "bldg": "483동",
           "realtor": "동탄퀸포레너스공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 186,
-          "beforeStart": true
-        },
-        {
-          "no": "2668163375",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 4,000",
-          "floor": "12/15",
-          "dir": "남향",
-          "confirm": "20261215",
-          "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
-          "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-06-14",
           "days": 186,
           "beforeStart": true
@@ -20675,21 +20819,6 @@
           "desc": "전자계약가능 84A 산조망최고 , 입주협의",
           "bldg": "472동",
           "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 186,
-          "beforeStart": true
-        },
-        {
-          "no": "2664436477",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "11/15",
-          "dir": "남향",
-          "confirm": "20261127",
-          "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
-          "bldg": "487동",
-          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-06-14",
           "days": 186,
           "beforeStart": true
@@ -22125,7 +22254,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-17T00:31:31.690Z",
+    "fetchedAt": "2026-12-17T01:31:17.801Z",
     "today": "2026-12-17",
     "items": [
       {
@@ -22192,16 +22321,16 @@
         "isToday": false
       },
       {
-        "title": "화성 동탄트램, 도시 교통 새판 짜기 돌입",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQVZkMFJFNzJyeWhGZGlkd2JFMWlMY3YtWUtUbUZLLXd2T2tHVmhFSjRiNWYtZFY4R1RYUXNIMkVacGVoZ0Z3YUFNY24wZ01aU0F1R1hiUEFxY2pVbENkQ0FBUWVXYzM4VU9FVldUQWnSAXRBVV95cUxQbHFVRVlHTzVLYWZpNkY0bGdvM3N5VGlDS19nZm1kZXFsQS1mcmFoTDRiRDVPRDZzeXVvcndQbmFKT1V1LTVvcVd1V29xdGN2cDNabFpvenpoZ3ZLQXl3a3N0RUM0YjR2WlhjSFpXMVNlbVhhRw?oc=5",
-        "source": "주간한국",
-        "time": "2026-12-15T06:56:55.000Z",
+        "title": "화성시, 동탄 트램 본격 시동걸어...내년 6월 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSkp0LXhlV1RkdC1hdW1lSTIxanpWLUtTcWNSNmtfdk9pUjFOVk9yTXMtazFPdm1LUTJYTjNmMTVpNjM4TGhDYnVHWk1ETjNtb3Rv?oc=5",
+        "source": "데일리안",
+        "time": "2026-12-15T06:59:00.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-17T00:31:31.926Z",
+    "fetchedAt": "2026-12-17T01:31:17.641Z",
     "today": "2026-12-17",
     "items": [
       {
