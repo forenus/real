@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:01:18.448Z",
+  "generatedAt": "2026-12-17T16:31:35.222Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-17T16:00:53.491Z",
+    "lastFetchedAt": "2026-12-17T16:30:59.017Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 73,
-      "recent24h": 376,
-      "frequent": 37,
-      "new": 15,
-      "fetchedAt": "2026-12-17T16:01:06.701Z"
+      "realtime": 63,
+      "recent24h": 375,
+      "frequent": 34,
+      "new": 12,
+      "fetchedAt": "2026-12-17T16:31:24.861Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어 90건대에 머물고** 있어 매도 물량이 쌓이는 흐름으로 보입니다. 다만 12월 9일 95건을 고점으로 7일 전보다 2건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 5~7건 수준에서 횡보하다가 최근 3주 사이 **9~10건으로 늘어난** 상태입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높고, 12월 5일 3층이 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일 9억 800만 원보다 소폭 올라 **9억 원대 초반에서 강보합 흐름**을 보이고 있습니다. 다만 두 평형 모두 최근 거래가 3건뿐이라 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많지만 최근 7일 사이에는 2건 줄었습니다. 25평은 5~7건 수준을 유지하다 2주 전 10건으로 뛴 뒤 **현재 9건으로 다소 늘어난 상태**입니다. 두 평형 모두 매도 물량이 쌓이는 쪽으로 보이지만, 최근 일주일은 소폭 감소해 증가세가 주춤한 모습입니다.",
+      "real": "33평은 최근 30일 3건 평균 9억 2,200만 원으로 그전 30일(6건, 9억 800만 원)보다 높고, **1년 전 무렵 평균 6억 5,300만 원 대비 크게 오른 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 12월 5일 **역대 최고 7억 9,500만 원**이 나왔습니다. 다만 최근 거래가 평형별 2~3건에 불과하고 층에 따라 8억 2,000만~10억 원으로 편차가 커 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-17T16:01:12.595Z"
+      "generatedAt": "2026-12-17T16:31:32.657Z"
     },
     "history": [
       {
@@ -22058,7 +22058,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-17T15:01:45.073Z",
+    "fetchedAt": "2026-12-17T16:31:35.221Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22134,14 +22134,14 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-17T15:01:45.227Z",
+    "fetchedAt": "2026-12-17T16:31:35.033Z",
     "today": "2026-12-18",
     "items": [
       {
         "title": "김기현 화성특례시의회 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZmljX0llQThEalZlVzU2Vm91cFNCYVd2Wm9UXzBUYXZCeVVhci1KVk5rOTl2NWJ6Y0VrWGFwaHRvR1RmR1F2b0IxT1JQVWVwV01wX1JScUNzUXRtX01Nck0taGlZaEY0WXdKenJNaw?oc=5",
-        "source": "뉴스파이어",
-        "time": "2026-12-17T11:49:11.000Z",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KRmZBREhJVUQwREN3SVRiejFJaHd4cGtYS1UtUjloUnpsZG94TEFRVHRTWS1Wd2pFbDhldl9VaFlQU3VzamVFTGVFaXo3bDJObDBESHVkaWJKY045OTgwMDBLdUFIZDlDbk0zSzdPMNIBckFVX3lxTE04VE5PUXJ6Z0t2YWlyV29zWk0tQjBNNTJBaWJWQ2lnZHB6YXJVWnE4eWJ5SngzUDc1cEYzRTU1UW9SMzNVdFAyb3FidmFPTlcwcWFPalFSSzByMEtKdmZFLUJ4R0NDeTZYT2RZUlJPLWJiUQ?oc=5",
+        "source": "뉴스 따옴",
+        "time": "2026-12-17T14:01:46.000Z",
         "isToday": false
       },
       {
