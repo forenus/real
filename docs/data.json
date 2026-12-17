@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:01:15.324Z",
+  "generatedAt": "2026-12-17T12:31:46.424Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-17",
-    "lastFetchedAt": "2026-12-17T12:00:54.125Z",
+    "lastFetchedAt": "2026-12-17T12:31:20.470Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 67,
-      "recent24h": 365,
-      "frequent": 40,
-      "new": 16,
-      "fetchedAt": "2026-12-17T12:01:07.914Z"
+      "realtime": 68,
+      "recent24h": 369,
+      "frequent": 41,
+      "new": 17,
+      "fetchedAt": "2026-12-17T12:31:36.355Z"
     },
     "prevDate": "2026-12-16",
     "rows": [
@@ -18258,10 +18258,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 꾸준히 늘어 **현재 93건으로 약 33% 증가**했으며, 12월 9일 95건 고점 이후 소폭 줄었지만 여전히 높은 수준입니다. 25평은 9건으로 30일 전보다 4건 늘었고, 최근 2주 사이 **5~6건대에서 10건 안팎으로 뛰어** 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 700만 원)보다 소폭 높지만, **거래가 7건에서 3건으로 줄어** 평균이 흔들릴 수 있습니다. 두 평형 모두 평균호가(8억 4,000만 원, 9억 9,500만 원)가 최근 실거래가보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 **93건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근에는 12월 9일 95건을 정점으로 소폭 줄었습니다. 25평은 5~8건 사이에서 횡보하다 최근 **10건 안팎으로 늘었고**, 오늘은 9건으로 30일 전보다 4건 많습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 **2억 원 넘게 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 700만 원)과 비슷하지만, **거래가 7건에서 3건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평은 10월 28일 10억 원이 최고가이며, 최근 거래는 8억 5,000만~9억 7,000만 원 범위입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-17T12:01:13.902Z"
+      "generatedAt": "2026-12-17T12:31:45.175Z"
     },
     "history": [
       {
@@ -22609,16 +22609,9 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-17T12:01:15.322Z",
+    "fetchedAt": "2026-12-17T12:31:46.418Z",
     "today": "2026-12-17",
     "items": [
-      {
-        "title": "6번 유찰 끝에… ‘동탄트램’ 2027년 하반기 본공사",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BYmlSRmdyQnM5UXZ2T19WclFaMzR1NkV2T3NlNjVNcHBwZlU5djNFdkU5QkpvME9PMVFnT1MwNmxCUENNQmt3Vm5kdDkzZHdkOTlMbw?oc=5",
-        "source": "세계일보",
-        "time": "2026-12-16T12:19:10.000Z",
-        "isToday": false
-      },
       {
         "title": "‘수도권 최대 규모’…동탄트램 1단계 2027년 하반기 첫 삽 [이슈플러스]",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUm9SV3BLUTlmZ1FtcVFqamxINHU4dTkzM0ZOSHVfenhFa29TWWJMWU53UUtfcFRVWjRpSkdIY1lpblJEZWl5M1VsV1h2aG5NNjI1cA?oc=5",
@@ -22681,17 +22674,24 @@
         "source": "데일리안",
         "time": "2026-12-15T06:59:00.000Z",
         "isToday": false
+      },
+      {
+        "title": "화성 동탄트램, 도시 교통 새판 짜기 돌입",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQVZkMFJFNzJyeWhGZGlkd2JFMWlMY3YtWUtUbUZLLXd2T2tHVmhFSjRiNWYtZFY4R1RYUXNIMkVacGVoZ0Z3YUFNY24wZ01aU0F1R1hiUEFxY2pVbENkQ0FBUWVXYzM4VU9FVldUQWnSAXRBVV95cUxQbHFVRVlHTzVLYWZpNkY0bGdvM3N5VGlDS19nZm1kZXFsQS1mcmFoTDRiRDVPRDZzeXVvcndQbmFKT1V1LTVvcVd1V29xdGN2cDNabFpvenpoZ3ZLQXl3a3N0RUM0YjR2WlhjSFpXMVNlbVhhRw?oc=5",
+        "source": "주간한국",
+        "time": "2026-12-15T06:56:55.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-17T12:01:14.961Z",
+    "fetchedAt": "2026-12-17T12:31:46.153Z",
     "today": "2026-12-17",
     "items": [
       {
         "title": "김기현 화성특례시의회 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NUEVOaGVKXzBYLTNpeUsta0pDaExybnY0a0UtS0dKa0k4ckExdW9NeDMxNk1XR3g0UnlWaGpFWjVHSWNGYWFqUG9oNk5sZFU4WTItczFDNzJmbXBfdmlfUUNwcUFReEhHZVJ6U2p3?oc=5",
-        "source": "서프라이즈뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZmljX0llQThEalZlVzU2Vm91cFNCYVd2Wm9UXzBUYXZCeVVhci1KVk5rOTl2NWJ6Y0VrWGFwaHRvR1RmR1F2b0IxT1JQVWVwV01wX1JScUNzUXRtX01Nck0taGlZaEY0WXdKenJNaw?oc=5",
+        "source": "뉴스파이어",
         "time": "2026-12-17T11:49:11.000Z",
         "isToday": true
       },
