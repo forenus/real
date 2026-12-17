@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:02:26.506Z",
+  "generatedAt": "2026-12-17T05:34:35.880Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15234,7 +15234,7 @@
         },
         {
           "name": "472동",
-          "count": 13,
+          "count": 14,
           "real": {
             "count": 11,
             "manual": 1,
@@ -15266,9 +15266,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 13,
-              "price": 95577,
-              "priceText": "9억 5,600"
+              "count": 14,
+              "price": 95536,
+              "priceText": "9억 5,500"
             }
           ]
         },
@@ -15908,15 +15908,15 @@
       ]
     },
     "todayDate": "2026-12-17",
-    "lastFetchedAt": "2026-12-17T04:01:37.255Z",
+    "lastFetchedAt": "2026-12-17T05:32:52.232Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 64,
-      "recent24h": 373,
-      "frequent": 41,
-      "new": 13,
-      "fetchedAt": "2026-12-17T04:02:14.164Z"
+      "realtime": 61,
+      "recent24h": 360,
+      "frequent": 38,
+      "new": 10,
+      "fetchedAt": "2026-12-17T05:34:23.332Z"
     },
     "prevDate": "2026-12-16",
     "rows": [
@@ -15939,8 +15939,8 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 94,
-        "today": 93,
-        "diff": -1,
+        "today": 94,
+        "diff": 0,
         "avgPrice": "9억 9,400",
         "realPrice": "",
         "realCount": 0,
@@ -16510,7 +16510,7 @@
             95,
             95,
             94,
-            93
+            94
           ]
         }
       ],
@@ -16691,7 +16691,7 @@
         105,
         105,
         104,
-        103
+        104
       ]
     },
     "realChart": {
@@ -18258,10 +18258,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 **93건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 이번 주에는 95건 고점 대비 소폭 줄었습니다. 25평은 5~8건 수준을 오가다 12월 초 **10건으로 늘어난 뒤 3주째 유지**되고 있어, 30일 전보다 5건 많은 상태입니다.",
-      "real": "33평 최근 30일 평균은 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐고, **1년 전 무렵 6억 5,200만 원 대비 크게 높은 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 최근 30일 거래가 3건에 그쳐 층별 가격 차이에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 꾸준히 늘었으며, **현재 94건으로 30일 최고치(95건) 부근에서 정체**된 모습입니다. 25평은 5~8건 수준을 유지하다가 최근 3주간 **10건으로 늘어난 뒤 유지**되고 있습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 2,200만 원으로 그전 30일(9억 700만 원)보다 소폭 올랐고, **1년 전 무렵(6억 5,200만 원) 대비 크게 높은 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전(5억 5,100만 원)보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 30일 거래가 평형별 3건에 그쳐 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-17T04:02:23.647Z"
+      "generatedAt": "2026-12-17T05:34:31.032Z"
     },
     "history": [
       {
@@ -18970,7 +18970,7 @@
       },
       {
         "date": "2026-12-17",
-        "total": 103
+        "total": 104
       }
     ]
   },
@@ -19296,23 +19296,7 @@
       "prevDate": "2026-12-16",
       "pyeong": 33,
       "added": [],
-      "sold": [
-        {
-          "no": "2668387664",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "중/25",
-          "dir": "남동향",
-          "confirm": "20261216",
-          "desc": "84A타입 산조망 숲세권 잔금일협의가능",
-          "bldg": "472동",
-          "realtor": "동탄부자공인중개사사무소",
-          "firstSeen": "2026-11-03",
-          "days": 43,
-          "beforeStart": false
-        }
-      ],
+      "sold": [],
       "relisted": [
         {
           "before": {
@@ -19343,6 +19327,70 @@
             "realtor": "반도2차동탄골드공인중개사사무소",
             "firstSeen": "2026-11-24",
             "days": 23,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668476282",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261216",
+            "desc": "추천입주,시에4대,거실개방감좋고 생활편리,주인거주,전자계약",
+            "bldg": "475동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 28,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668686524",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261217",
+            "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
+            "bldg": "475동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 29,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668387664",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261216",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 43,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668686592",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261217",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 44,
             "beforeStart": false
           }
         },
@@ -19439,6 +19487,70 @@
             "realtor": "포레너스유성공인중개사사무소",
             "firstSeen": "2026-09-06",
             "days": 102,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668522332",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261216",
+            "desc": "치동천뷰, 풀확장, 조망권보장, 입주협의가능",
+            "bldg": "488동",
+            "realtor": "반도114공인중개사사무소",
+            "firstSeen": "2026-07-02",
+            "days": 167,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668686563",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "9/15",
+            "dir": "남동향",
+            "confirm": "20261217",
+            "desc": "치동천,상록골프장뷰 잔금일 협의가능",
+            "bldg": "488동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-07-02",
+            "days": 168,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668522238",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261216",
+            "desc": "84A타입, 드레드룸넓은구조, 탄성중문 입주협의",
+            "bldg": "480동",
+            "realtor": "반도114공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 176,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668686544",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261217",
+            "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
+            "bldg": "480동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 177,
             "beforeStart": false
           }
         },
@@ -19869,16 +19981,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668476282",
+          "no": "2668686524",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "10/25",
           "dir": "남서향",
-          "confirm": "20261216",
-          "desc": "추천입주,시에4대,거실개방감좋고 생활편리,주인거주,전자계약",
+          "confirm": "20261217",
+          "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
           "bldg": "475동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-11-18",
           "days": 29,
           "beforeStart": false
@@ -20001,6 +20113,21 @@
           "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-11-04",
           "days": 43,
+          "beforeStart": false
+        },
+        {
+          "no": "2668686592",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "중/25",
+          "dir": "남동향",
+          "confirm": "20261217",
+          "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+          "bldg": "472동",
+          "realtor": "동탄부자공인중개사사무소",
+          "firstSeen": "2026-11-03",
+          "days": 44,
           "beforeStart": false
         },
         {
@@ -20589,16 +20716,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668522332",
+          "no": "2668686563",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "9/15",
           "dir": "남동향",
-          "confirm": "20261216",
-          "desc": "치동천뷰, 풀확장, 조망권보장, 입주협의가능",
+          "confirm": "20261217",
+          "desc": "치동천,상록골프장뷰 잔금일 협의가능",
           "bldg": "488동",
-          "realtor": "반도114공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-07-02",
           "days": 168,
           "beforeStart": false
@@ -20649,16 +20776,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668522238",
+          "no": "2668686544",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 2,000",
           "floor": "고/15",
           "dir": "남동향",
-          "confirm": "20261216",
-          "desc": "84A타입, 드레드룸넓은구조, 탄성중문 입주협의",
+          "confirm": "20261217",
+          "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
           "bldg": "480동",
-          "realtor": "반도114공인중개사사무소",
+          "realtor": "동탄부자공인중개사사무소",
           "firstSeen": "2026-06-23",
           "days": 177,
           "beforeStart": false
@@ -22319,16 +22446,9 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-17T04:02:26.504Z",
+    "fetchedAt": "2026-12-17T05:34:35.871Z",
     "today": "2026-12-17",
     "items": [
-      {
-        "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최… 2027년 하반기 본공사 착공 목표 > 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kWHF3d1ZTQ2VFME5DaG1SdTdEVXdJUHNwdzA1YzA0NVhleGZrTVVDWEF2R0Qxb0E5bUNkRDRJSVU4clAyb09Mc2hzd2x1cDN3T05oYzFzTF8wSk84X2sxNGViTmQwVEZWSHNiLVJGSTZfUQ?oc=5",
-        "source": "ghumannews.co.kr",
-        "time": "2026-12-16T03:42:48.000Z",
-        "isToday": false
-      },
       {
         "title": "‘수도권 최대 규모’…동탄트램 1단계 2027년 하반기 첫 삽 [이슈플러스]",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUm9SV3BLUTlmZ1FtcVFqamxINHU4dTkzM0ZOSHVfenhFa29TWWJMWU53UUtfcFRVWjRpSkdIY1lpblJEZWl5M1VsV1h2aG5NNjI1cA?oc=5",
@@ -22387,15 +22507,22 @@
       },
       {
         "title": "화성시, 동탄 트램 본격 시동걸어...내년 6월 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdkhnSHNIM28wd1BRZlg5Snp5dlpZanZBc3FubDJjZWVXQ3dILTlPZldwWWhMY09lYVBraENpZnFISllxR2Z2T2lCT2lPY2ltRzQ0cjhSRVdXU0I5NHlQWG9qY3diMC1VbThTWnU4dEtraTRYUkhtLWY4c21tcXk4NzhGM3N6SS1pUENQSWdxQmhGVFpuejdYVkx4cGhjejJHSTJ5eHhnZERBdHd2MngwXzlsNENBdmdzOEZaZmNrczhWU1d2UVVjQng2TVNJOTN6YjU2ZUJOZ2pTMDBuQzJNTjVHZHRiSXNreDliY2RvSWJSbUhPaUI5MUhFOE9qYWlPem1yd01qWjNmZGNWa3JGMDBDdnZVenc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSkp0LXhlV1RkdC1hdW1lSTIxanpWLUtTcWNSNmtfdk9pUjFOVk9yTXMtazFPdm1LUTJYTjNmMTVpNjM4TGhDYnVHWk1ETjNtb3Rv?oc=5",
         "source": "데일리안",
         "time": "2026-12-15T06:59:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄트램, 도시 교통 새판 짜기 돌입",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQVZkMFJFNzJyeWhGZGlkd2JFMWlMY3YtWUtUbUZLLXd2T2tHVmhFSjRiNWYtZFY4R1RYUXNIMkVacGVoZ0Z3YUFNY24wZ01aU0F1R1hiUEFxY2pVbENkQ0FBUWVXYzM4VU9FVldUQWnSAXRBVV95cUxQbHFVRVlHTzVLYWZpNkY0bGdvM3N5VGlDS19nZm1kZXFsQS1mcmFoTDRiRDVPRDZzeXVvcndQbmFKT1V1LTVvcVd1V29xdGN2cDNabFpvenpoZ3ZLQXl3a3N0RUM0YjR2WlhjSFpXMVNlbVhhRw?oc=5",
+        "source": "주간한국",
+        "time": "2026-12-15T06:56:55.000Z",
         "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-17T04:02:26.476Z",
+    "fetchedAt": "2026-12-17T05:34:35.803Z",
     "today": "2026-12-17",
     "items": [
       {
