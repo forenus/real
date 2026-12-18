@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:53:31.066Z",
+  "generatedAt": "2026-12-18T16:23:30.482Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-19",
-    "lastFetchedAt": "2026-12-18T15:53:20.149Z",
+    "lastFetchedAt": "2026-12-18T16:23:14.010Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 64,
-      "recent24h": 519,
-      "frequent": 37,
-      "new": 23,
-      "fetchedAt": "2026-12-18T15:53:25.037Z"
+      "realtime": 60,
+      "recent24h": 516,
+      "frequent": 32,
+      "new": 24,
+      "fetchedAt": "2026-12-18T16:23:23.238Z"
     },
     "prevDate": "2026-12-18",
     "rows": [
@@ -18248,10 +18248,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 **꾸준히 늘어** 30일 전보다 5건 많고, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다 최근 3주 사이 **9~10건으로 늘었습니다**. 두 평형 모두 최근 7일 기준으로는 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 **약 2억 원 높고**, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)보다 소폭 올랐지만, 거래는 **6건에서 3건으로 줄었습니다**. 거래 건수가 적어 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많아 매도 물량이 쌓이고 있는 것으로 보입니다. 25평은 6~7건 수준을 유지하다 최근 3주 사이 **9~10건으로 늘어난 상태**입니다. 두 평형 모두 최근 7일간은 1건씩 줄어 증가세가 잠시 주춤한 모습입니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, 1년 전 무렵(5억 5,100만 원)보다 **약 2억 원 이상 높은 수준**이며 12월 5일에는 역대 최고인 7억 9,500만 원 거래가 있었습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 **1년 전 6억 5,300만 원에서 크게 오른 수준**을 유지하고 있습니다. 다만 최근 30일 거래가 평형별 3건에 그치고 같은 기간 거래가도 8억 5,000만~9억 7,000만 원으로 차이가 커서, 평균이 크게 흔들릴 수 있다는 점은 감안해서 보셔야 합니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T15:53:30.809Z"
+      "generatedAt": "2026-12-18T16:23:29.261Z"
     },
     "history": [
       {
@@ -22093,7 +22093,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T15:23:33.579Z",
+    "fetchedAt": "2026-12-18T16:23:30.432Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22169,7 +22169,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T15:23:33.442Z",
+    "fetchedAt": "2026-12-18T16:23:30.481Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22229,17 +22229,17 @@
         "isToday": false
       },
       {
-        "title": "2024년도 제20회 화성동탄우체국 주관 공무직 상시집배원 채용시험 최종합격자 공고",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWm1kQWsxUV91SW82eXc4bFJKRkNDSFNYeVZETldZcHJ2bURlQ29mVnY0Y2VmYnM3eWgxN3VzaTJ0aUFkRmRQWWlXeWVsQ3Nzb2x0WjQwSGl2SGpWUElsSWZ5enRpWlU1S0Fmc1FEQ3Y4dUtQeDNtcjZHUk5GQkJWLXItRXE?oc=5",
-        "source": "서울Pn",
-        "time": "2026-12-18T00:08:32.000Z",
-        "isToday": false
-      },
-      {
         "title": "김기현 의원, “남은 거리는 4km, 남은 과제는 스크린도어 하나”",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vYUhzSy1TVFVUeTFqTzVLVmQwM2NzMnplWUFKVkp4bHM4N2g2TU9BTGlBWHVsSjh2WlNIN250Wk04S0VSZTIwV0JxaHg4Nk8wd0dSOUhUdzh3UjQ3QVpnRmhn?oc=5",
         "source": "미담플러스",
         "time": "2026-12-17T23:59:40.000Z",
+        "isToday": false
+      },
+      {
+        "title": "\"동탄역, 서울 연결 'GTX-A, GTX-C' 두 날개 달아야\"",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOTnJETkFoQjBSY0hITGJ5bnNfZ1UtY2hfclpwc3plZ3FwMTBZU1A5WXpsc00xZzlXczNKU3NvbUwxTWhmYTVZWW5WTWlPdWh6ckN2R1dMT3I4dzFSd1FDX9IBeEFVX3lxTE53ak12bFNuaUhTdThoOVl5RHF6ZWx4VGMzSVBzWGkxbjB6ejNaeGR0ME9tQTFZU2sxcGl4elcxcFZybXJpVC1YOFdDRV9iZ1FCQW83S3o2eFphLUtLQ1M3RDdBSFEzcE1ydGZZc2QzX3QyQV94Z0ZVRg?oc=5",
+        "source": "뉴시스",
+        "time": "2026-12-17T23:56:13.000Z",
         "isToday": false
       }
     ]
