@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:20:11.170Z",
+  "generatedAt": "2026-12-18T00:48:37.930Z",
   "collectUrl": "https://shareware-crawford-functional-freely.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T00:19:37.380Z",
+    "lastFetchedAt": "2026-12-18T00:48:16.985Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 47,
-      "recent24h": 370,
-      "frequent": 30,
-      "new": 7,
-      "fetchedAt": "2026-12-18T00:20:04.562Z"
+      "realtime": 87,
+      "recent24h": 389,
+      "frequent": 60,
+      "new": 9,
+      "fetchedAt": "2026-12-18T00:48:30.036Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많지만 최근 1주는 2건 줄어 95건(12월 9일) 고점 부근에서 주춤한 모습입니다. 25평은 5~7건 수준을 유지하다 최근 3주 사이 **9~10건으로 늘었습니다**. 두 평형 모두 매도 물량이 다소 쌓이는 쪽으로 보입니다.",
-      "real": "33평 실거래 평균은 최근 30일 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 올랐고, 1년 전 무렵 6억 5,300만 원과 비교하면 **약 2억 7천만 원 높은 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전(5억 5,100만 원)보다 크게 올랐으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 30일 거래가 평형별 3건뿐이라 평균이 층수 등에 따라 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 93건으로 **꾸준히 늘어 90건대에 머물고** 있어 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 최근 **9~10건으로 늘었고**, 30일 전보다 4건 많습니다. 두 평형 모두 최근 7일 사이에는 1~2건 줄어 증가세가 다소 주춤한 모습입니다.",
+      "real": "33평은 최근 30일 3건의 평균이 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 올랐고, **1년 전 무렵 6억 5,300만 원과 비교하면 크게 높은 수준**입니다. 25평도 최근 30일 평균이 7억 6,800만 원으로 1년 전 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 거래가 평형별 2~3건에 불과하고 층에 따라 가격 차이가 커 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T00:20:10.429Z"
+      "generatedAt": "2026-12-18T00:48:35.919Z"
     },
     "history": [
       {
@@ -22058,7 +22058,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T00:17:33.719Z",
+    "fetchedAt": "2026-12-18T00:48:37.913Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22134,7 +22134,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T00:17:33.707Z",
+    "fetchedAt": "2026-12-18T00:48:37.927Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22145,17 +22145,17 @@
         "isToday": true
       },
       {
+        "title": "화성특례시, 화성동탄중앙도서관에서 ‘실감형 디지털 북·AI 바둑로봇’ 운영",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5aTlrc1kxcEk0eFRiZ3psejlHZjAzNUdGem1nSWRZSk04RDZfLVFUUEVYWnN4T1VBWGFHNnZnUzRoWExQTUZ3RVJGcW9iUnhra3JubGpmSUNWLV9XcHphb1hBMkVXaXRo?oc=5",
+        "source": "뉴스피크",
+        "time": "2026-12-17T23:37:52.000Z",
+        "isToday": true
+      },
+      {
         "title": "김기현 화성특례시의회 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wRm1OdFZmNTYzRnJmY1dJVW9UdU5JRERGUngycU5sY3hNUk40YjBSR0hYS1FLNGpyM3F0NVBUWXAxSFlVSUxaLXloS1ZXR0MwdjRReEN4TnNGYmZVZ192aWtXbVc3UQ?oc=5",
         "source": "화성저널",
         "time": "2026-12-17T23:34:38.000Z",
-        "isToday": true
-      },
-      {
-        "title": "책과 AI의 만남... 화성동탄중앙도서관, `실감형 디지털 북·AI 바둑로봇` 운영",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBSblRFSC1fM3dsaG9zUU5ZZFlMNDhLOTdubXEwWHlWS1VlaUp0RVZnQWFkOWU2b2JnVUFkLTVCYUd5dw?oc=5",
-        "source": "화성인터넷신문",
-        "time": "2026-12-17T21:16:00.000Z",
         "isToday": true
       },
       {
@@ -22164,13 +22164,6 @@
         "source": "경인통신",
         "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
-      },
-      {
-        "title": "김기현 화성시의원 \"GTX-C 동탄역 연장 사전타당성조사 착수해야\"",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YVBVdGVneHNFd3AtaWpMMXA2czd2UVNGMTNFcllFM25ETHE1QVpZSWhPQjRsb3poRXppYmhFaUltakdUMzZBN0xVN0h3M29IS3liX0prMWR0MnNXN3RuQ1c0OFhpcUV0TVE?oc=5",
-        "source": "미디어와이",
-        "time": "2026-12-17T10:58:49.000Z",
-        "isToday": false
       },
       {
         "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
@@ -22205,6 +22198,13 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
         "source": "데일리경기신문",
         "time": "2026-12-10T08:00:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "‘AI 커닝’ 논란 뚫은 양심의 힘… 화성 동탄국제고, 제물포고 이어 16년째 ‘무감독 시험’",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4OW8xLTNLLXo0UTRQRU1mbGlsbGVyd0ctZjZNSF9yMHB0UEo2TkhobEtGcFdCSl96eVNGSGlBM2tWQWRBZkQ5bUxNSzA0T2pBRldZ?oc=5",
+        "source": "유스연합",
+        "time": "2026-12-10T05:30:34.000Z",
         "isToday": false
       }
     ]
