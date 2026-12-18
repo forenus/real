@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:23:29.223Z",
+  "generatedAt": "2026-12-18T11:53:49.423Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T11:23:15.030Z",
+    "lastFetchedAt": "2026-12-18T11:53:32.911Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 110,
-      "recent24h": 515,
-      "frequent": 56,
-      "new": 27,
-      "fetchedAt": "2026-12-18T11:23:23.506Z"
+      "realtime": 113,
+      "recent24h": 520,
+      "frequent": 60,
+      "new": 22,
+      "fetchedAt": "2026-12-18T11:53:42.481Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은 수준**이며, 최근에는 92~95건 사이에서 머물고 있습니다. 25평은 5~7건 수준이던 매물이 최근 3주 사이 10건 안팎으로 늘어 **30일 전 대비 4건 증가**했습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 3건, 평균 9억 2,200으로 그전 30일(9억 800)과 비슷하지만, **1년 전 무렵 평균 6억 5,300보다 크게 높은 수준**입니다. 25평도 최근 30일 평균이 7억 6,800으로 1년 전 5억 5,100에서 올랐고, 12월 5일 **7억 9,500으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 최근 거래가 3건뿐이라 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 **94건으로 꾸준히 늘어** 30일 전보다 6건 많고, 이달 9일 95건으로 최고치를 기록한 뒤 횡보하고 있습니다. 25평은 5~7건 수준에서 최근 3주 **9~10건으로 늘어난** 상태로, 두 평형 모두 매도 물량이 다소 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 **9억 2,200만 원으로 직전 30일(9억 800만 원)보다 소폭 상승**했으나 거래가 3건으로 줄었고, 같은 기간 8억 5,000만~9억 7,000만 원으로 층별 편차가 커 평균이 흔들릴 수 있습니다. 두 평형 모두 평균 호가(25평 8억 4,000만 원, 33평 9억 9,700만 원)가 최근 실거래 평균보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T11:23:28.948Z"
+      "generatedAt": "2026-12-18T11:53:48.035Z"
     },
     "history": [
       {
@@ -22888,7 +22888,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T10:53:44.482Z",
+    "fetchedAt": "2026-12-18T11:53:49.423Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22964,7 +22964,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T10:53:44.414Z",
+    "fetchedAt": "2026-12-18T11:53:49.195Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22982,10 +22982,10 @@
         "isToday": true
       },
       {
-        "title": "화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOFl3UVBzeUhNcWJMOHNndkZWNE96V29xV2I1VnJ4U3c4RHdmVHJlYjNYXzBmWTktOWl1MW1aTWYwWnM0YmVrQklPbXctazBGT2NjX0pJb21WaE12YW50T0R1dmhYSDBycVdhbA?oc=5",
-        "source": "저널25방송",
-        "time": "2026-12-18T05:46:31.000Z",
+        "title": "책과 AI의 만남... 화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdmt2VWtfTVNlazdkdksxQkRyVWxHR0x1bHVDSnhCZ2ZSLVRRZW9wQ2U0Sjk5ZjByNzhhaVlBN3JhRF94UUZVd1hDcjNSbV9jVFdETXh5N09wbnVSUTJ1azZ6bmJZOXhN?oc=5",
+        "source": "경기중앙신문",
+        "time": "2026-12-18T05:56:37.000Z",
         "isToday": true
       },
       {
@@ -23017,6 +23017,13 @@
         "isToday": true
       },
       {
+        "title": "2024년도 제20회 화성동탄우체국 주관 공무직 상시집배원 채용시험 최종합격자 공고",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWm1kQWsxUV91SW82eXc4bFJKRkNDSFNYeVZETldZcHJ2bURlQ29mVnY0Y2VmYnM3eWgxN3VzaTJ0aUFkRmRQWWlXeWVsQ3Nzb2x0WjQwSGl2SGpWUElsSWZ5enRpWlU1S0Fmc1FEQ3Y4dUtQeDNtcjZHUk5GQkJWLXItRXE?oc=5",
+        "source": "서울Pn",
+        "time": "2026-12-18T00:08:32.000Z",
+        "isToday": true
+      },
+      {
         "title": "김기현 의원, “남은 거리는 4km, 남은 과제는 스크린도어 하나”",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vYUhzSy1TVFVUeTFqTzVLVmQwM2NzMnplWUFKVkp4bHM4N2g2TU9BTGlBWHVsSjh2WlNIN250Wk04S0VSZTIwV0JxaHg4Nk8wd0dSOUhUdzh3UjQ3QVpnRmhn?oc=5",
         "source": "미담플러스",
@@ -23028,13 +23035,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOTnJETkFoQjBSY0hITGJ5bnNfZ1UtY2hfclpwc3plZ3FwMTBZU1A5WXpsc00xZzlXczNKU3NvbUwxTWhmYTVZWW5WTWlPdWh6ckN2R1dMT3I4dzFSd1FDX9IBeEFVX3lxTE53ak12bFNuaUhTdThoOVl5RHF6ZWx4VGMzSVBzWGkxbjB6ejNaeGR0ME9tQTFZU2sxcGl4elcxcFZybXJpVC1YOFdDRV9iZ1FCQW83S3o2eFphLUtLQ1M3RDdBSFEzcE1ydGZZc2QzX3QyQV94Z0ZVRg?oc=5",
         "source": "뉴시스",
         "time": "2026-12-17T23:56:13.000Z",
-        "isToday": true
-      },
-      {
-        "title": "김기현 화성시의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE90V19BSjdDMFlraGhDNkFQSGM5dUsxRExjUmQzWWo0cExydUhQSkFmbTlkbkdiOEd5V09MYl9mcEFSRVk?oc=5",
-        "source": "경인통신",
-        "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
       }
     ]
