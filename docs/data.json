@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:53:25.647Z",
+  "generatedAt": "2026-12-18T09:23:22.069Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T08:53:14.939Z",
+    "lastFetchedAt": "2026-12-18T09:23:07.946Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 107,
-      "recent24h": 475,
-      "frequent": 60,
-      "new": 32,
-      "fetchedAt": "2026-12-18T08:53:19.692Z"
+      "realtime": 102,
+      "recent24h": 479,
+      "frequent": 58,
+      "new": 30,
+      "fetchedAt": "2026-12-18T09:23:15.638Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은 수준**이며, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건대에서 움직이다 최근 3주 **9~10건으로 늘었고**, 지난 7일 사이에는 1건 줄었습니다.",
-      "real": "25평 최근 30일 평균은 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)과 비슷하지만, **거래는 6건에서 3건으로 줄었습니다**. 두 평형 모두 건수가 적어 평균이 크게 흔들릴 수 있고, 평균 호가(25평 8억 4,000만 원, 33평 9억 9,700만 원)는 실거래 평균보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은 94건**으로, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건 수준에서 횡보하다 최근 **10건 안팎으로 뛰어 오늘 9건**이며, 30일 전보다 4건 늘었습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 멈춘 모습입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 1년 전 무렵(6억 5,300만 원) 대비 **약 2억 7,000만 원 높은 수준**을 유지하고 있습니다. 다만 최근 거래가 평형별 3건에 그쳐 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T08:53:25.135Z"
+      "generatedAt": "2026-12-18T09:23:20.998Z"
     },
     "history": [
       {
@@ -22888,7 +22888,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T08:45:34.224Z",
+    "fetchedAt": "2026-12-18T09:23:22.066Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22934,13 +22934,6 @@
         "isToday": false
       },
       {
-        "title": "화성특례시, 동탄트램 1단계 설계 구체화…2027년 하반기 착공 추진",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5NklxUWJfVm16a29BNFlmYWViaDFpOEJDcG8wS2YtZ0lFVFNrZHhoV3JudzZGQTBPOC13bnAtNjlWcFV5NURhNzh2NkxIZG5TcXNlTFJrYjNrbXdoaVNmWkhieUViR1RtbVgzS19B?oc=5",
-        "source": "뉴스타운",
-        "time": "2026-12-15T09:52:32.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성시, 동탄트램 건설 본격화…내년 하반기 첫 삽",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkdTB0S0xzc1g3T0V6NnMyUUhDNHNfV29Zc1FkNEdGSzZnSHl5NXpCc3BoS0RKZ1JBMmVpZlBMVXBDa0VlOEJIRHF1ZXBVdGZRTS1WVjhYanFrRTlscGdITnUxV20?oc=5",
         "source": "서울경제TV",
@@ -22960,13 +22953,27 @@
         "source": "비욘드포스트",
         "time": "2026-12-15T08:21:33.000Z",
         "isToday": false
+      },
+      {
+        "title": "동탄트램 1단계 실시설계 착수보고회…2027년 하반기 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BMHhhaVFzSnQ1dGQyemQwX1JHMkF3MHJkTXZvdU01Q0RUcUIyaXUyWE5KSHktZTdlemdWMlZUbTZDY1hTRTJnSGNMTmRXeHZiUUx3ZWZIRGo0T1hLTEUtemNZc3VDQ3U2dVJN?oc=5",
+        "source": "철도경제신문",
+        "time": "2026-12-15T08:19:40.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T08:45:35.171Z",
+    "fetchedAt": "2026-12-18T09:23:21.952Z",
     "today": "2026-12-18",
     "items": [
+      {
+        "title": "화성동탄중앙도서관에 디지털 체험공간 조성… 책과 AI 기술 접목",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QdEwwN0FZMVdDbGExdl83TzNzMlpCeHpXVHVOYl9kTFdQbFBzemt6a1l1ckE3OS1kYzc2NXo0NUJUdVEzOE1SSGhjdVdyaVQ5WE1fNENpR2hqOGdQT2NHVmFBMDFPSHhVY3hPM3BlTEbSAXRBVV95cUxNTmlXWnZUZUN4T1B6a1RlYzFMOXUyM1Ftc21GaktYR19MeHEyTnNFUkZHcGNYZXNVdU1DN0lSWXIwREhMMGRXTm8zOGFBOENOc19ZUXk0VGZXZkt5cWNPc2ZNNFczMnR0V1dVY3lSRi1GMkZheA?oc=5",
+        "source": "뉴스클레임",
+        "time": "2026-12-18T08:21:40.000Z",
+        "isToday": true
+      },
       {
         "title": "화성시의회 \"GTX-C, 병점 넘어 동탄까지\"",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NYU9tem5YUG4teThQYlJTaGd4UVVYRnhwX1luWVRlYWI4SVZOX0o1R2VLdU5PMzY1ZFkzVE8xaWo2Q0YyM1Fqa0c1eVZLUXdSbFVyMENLWF9uTFY1UTFFVVlES0FRVzc1bC1uTF8yOTg?oc=5",
@@ -23010,10 +23017,10 @@
         "isToday": true
       },
       {
-        "title": "김기현 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdUl3dmZ6X18tcjE4dlZVemthTGt5czI2TjN0N2c1X2xIbUoxRHNRUEtlQUVNc1JIODFia3lPU3dMaVN0eUFQX1puVWJLbnY3VmQxQzJYYkFLb2ZGNnIzSGIxRktUWE8yNmhF?oc=5",
-        "source": "서울뉴스통신",
-        "time": "2026-12-18T00:58:56.000Z",
+        "title": "김기현 의원, “남은 거리는 4km, 남은 과제는 스크린도어 하나”",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vYUhzSy1TVFVUeTFqTzVLVmQwM2NzMnplWUFKVkp4bHM4N2g2TU9BTGlBWHVsSjh2WlNIN250Wk04S0VSZTIwV0JxaHg4Nk8wd0dSOUhUdzh3UjQ3QVpnRmhn?oc=5",
+        "source": "미담플러스",
+        "time": "2026-12-17T23:59:40.000Z",
         "isToday": true
       },
       {
@@ -23029,13 +23036,6 @@
         "source": "경인통신",
         "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
-      },
-      {
-        "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEeUdoVDVuU0dXaDY1SW83ejM2WUJ3RmRuR1BjTVRVVkY4ZC1NZ2VrVlNoS21wMzdwQ29VenA3T1FCVEJiTmRMZTdubnlUdC1BSVdBM0M1OXpDdkhTUE0xaWozWDExR1QzZDd4Yw?oc=5",
-        "source": "한경매거진",
-        "time": "2026-12-16T05:28:00.000Z",
-        "isToday": false
       }
     ]
   }
