@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:48:44.791Z",
+  "generatedAt": "2026-12-18T05:18:48.089Z",
   "collectUrl": "https://shareware-crawford-functional-freely.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T04:48:35.534Z",
+    "lastFetchedAt": "2026-12-18T05:18:23.294Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 91,
-      "recent24h": 434,
-      "frequent": 50,
-      "new": 25,
-      "fetchedAt": "2026-12-18T04:48:36.856Z"
+      "realtime": 85,
+      "recent24h": 441,
+      "frequent": 44,
+      "new": 28,
+      "fetchedAt": "2026-12-18T05:18:39.973Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은** 수준이며, 최근 일주일은 94~95건 부근에서 횡보하고 있습니다. 25평은 5~7건대에 머물다 최근 3주 사이 **10건 안팎으로 늘어난 뒤 9건**을 기록하고 있습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, **1년 전 무렵 5억 5,100만 원보다 크게 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 그 전 30일(9억 800만 원)보다 소폭 올랐고**, 같은 기간 거래는 6건에서 3건으로 줄었습니다. 두 평형 모두 최근 거래가 3건뿐이어서 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은** 수준으로, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건대에서 횡보하다 최근 **3주 사이 9~10건으로 늘었고**, 오늘은 9건으로 30일 전보다 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, **1년 전 무렵(5억 5,100만 원)보다 크게 오른 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 높지만, **거래가 6건에서 3건으로 줄어** 평균이 층·동에 따라 크게 흔들릴 수 있습니다. 33평의 마지막 거래는 11월 27일로, 이후 3주간 신고된 거래가 없습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T04:48:43.131Z"
+      "generatedAt": "2026-12-18T05:18:46.767Z"
     },
     "history": [
       {
@@ -19373,6 +19373,38 @@
       "relisted": [
         {
           "before": {
+            "no": "2668476042",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남서향",
+            "confirm": "20261216",
+            "desc": "숲세권 햇살좋은집,입주협의",
+            "bldg": "471동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-12-15",
+            "days": 2,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668962916",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남서향",
+            "confirm": "20261218",
+            "desc": "숲세권, 전망좋고 햇살좋은집, 뷰맛집, 동간넓고 조용한동, 주인거주",
+            "bldg": "471동",
+            "realtor": "반도114공인중개사사무소",
+            "firstSeen": "2026-12-15",
+            "days": 3,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2668772606",
             "pyeong": 33,
             "excl": 84,
@@ -19754,16 +19786,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668476042",
+          "no": "2668962916",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
           "dir": "남서향",
-          "confirm": "20261216",
-          "desc": "숲세권 햇살좋은집,입주협의",
+          "confirm": "20261218",
+          "desc": "숲세권, 전망좋고 햇살좋은집, 뷰맛집, 동간넓고 조용한동, 주인거주",
           "bldg": "471동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "반도114공인중개사사무소",
           "firstSeen": "2026-12-15",
           "days": 3,
           "beforeStart": false
@@ -22504,16 +22536,9 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T04:48:44.787Z",
+    "fetchedAt": "2026-12-18T05:18:48.086Z",
     "today": "2026-12-18",
     "items": [
-      {
-        "title": "6번 유찰 끝에… ‘동탄트램’ 2027년 하반기 본공사",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kYWhHQ2tCS3YzWDFULWsyWXZrczV4Vjc1SHltXzdCb2lsVGN3enhfUk9iOHFicFp5c0YxMHNza01sT0lveF9pSnI1X0NHRElmMnU3a2t1dWE?oc=5",
-        "source": "세계일보",
-        "time": "2026-12-16T21:00:00.000Z",
-        "isToday": false
-      },
       {
         "title": "[경기] 화성시, 동탄트램 건설 본격화...내년 하반기 첫 삽",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiX1RiMlNiSXRUeXdfSjJZWjB6Y0VNY1hHYk1icFZLLVdOZWlGYW5QckY3M0lGTlZjTVZ1Q282cjdmWHlqeDdHUzlFV1V5cWNCN1A0c21XZ29sT3Y4eUE?oc=5",
@@ -22540,6 +22565,13 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GbE0zcXVZMl9DNlE4M0RWcVlBb3ZpUWt2dzNQRFJXdzlUdURNTUpoZGtIZEdncVJvMUV5UUw1RW5wazZvdFJhMVlGM3k3cGlkX2YxaXoyN2hDMlB1ejBleFNlMXU?oc=5",
         "source": "매일일보",
         "time": "2026-12-15T22:41:24.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성 동탄트램 1단계 실시설계 착수…2027년 하반기 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jd3lNaUxwRjFGc3pRb1lCZnRwN0Q1NnhRRDVSWFk4RWdnTzRHYjRud0ttLUpnM2JiU3NVS2MxMmtxRVQ1MG55elY3QWl6SGY3NElFdUVMTlcwMXRsUUxKSVlqVHRkMm02MkZNTdIBcEFVX3lxTE56TkVlNkQyVVJYVlB5cnBUMnZSLVk1VkpZbFRES1B6OVlQSUhtdjJaTDhIVFNvc29teUhfeHFyeFJDOGFhZ01YSG0wWkROcnRjWjhZdlVrM2doVEhFT3p5YW12cXBGUkQ5WmJ6STI2YlA?oc=5",
+        "source": "전기신문",
+        "time": "2026-12-15T13:56:46.000Z",
         "isToday": false
       },
       {
@@ -22580,9 +22612,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T04:48:44.524Z",
+    "fetchedAt": "2026-12-18T05:18:48.054Z",
     "today": "2026-12-18",
     "items": [
+      {
+        "title": "김기현 화성시의원 “GTX-C 동탄역 연장, 사전타당성조사 서둘러야”",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KWlpFVjE5VWloZ0tobk5ieGs0STFQR2ExbGhWaUR6YUsyTjVDVTlJWmd6dFJSc0U5VHVRMG9aYkdXMmVsSVhfQXA3TGtZRHJ5ZHMwUkVoNThhU2VNbkM0djJB?oc=5",
+        "source": "경기뉴스광장",
+        "time": "2026-12-18T05:14:59.000Z",
+        "isToday": true
+      },
       {
         "title": "[화성소식]화성동탄중앙도서관에 'AI 바둑로봇·실감형 디지털 북' 체험공간 마련",
         "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQm9pTmJCcFVCR2lLQW1EVXVuRlVpZVBoc1JHRjNuV2ZLdDFYMzlFMHdTRllOVUVfNGM4enBUYTIzZkF2TndfRC13Tjc0NlpQU0tOOU1ZVVR1aEl3eVROWW55QkRXYVcyN3BWZTBidVU2SENjcXdNajZmeE1SbkZ1NlE5MVVhOE1kRjhVRzdEZjBLcndmX0gtQk8xMEtRUUtOYkxtaW0yYzdraE9EdlJjYzRTTEhmUkVGMGVsSnJBWW9SbzJkOFNsUzR1Sk1RWHYyLTdsYlZ2dnp1dmY3R01wX1JPY0RLcURnX3VxUlZOeS1mbjYyeXJCYkZ1Njd1Wkp0WlJYTExFbmQ0TEZ4dnhJZl83OU9EZnI2M1Z1V2gzSGVlNDA?oc=5",
@@ -22644,13 +22683,6 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEeUdoVDVuU0dXaDY1SW83ejM2WUJ3RmRuR1BjTVRVVkY4ZC1NZ2VrVlNoS21wMzdwQ29VenA3T1FCVEJiTmRMZTdubnlUdC1BSVdBM0M1OXpDdkhTUE0xaWozWDExR1QzZDd4Yw?oc=5",
         "source": "한경매거진",
         "time": "2026-12-16T05:28:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄경찰서, 어린이 교통안전 지킨 녹색어머니 헌신에 감사",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5vaUM4bnB0UGFTank3U1hJaFJqUVBNMDZOTkt2cXhzd3h6eUlMRTJ5SEdubzZCN01JUDNEN09RMGJVZw?oc=5",
-        "source": "화성신문",
-        "time": "2026-12-15T10:10:00.000Z",
         "isToday": false
       }
     ]
