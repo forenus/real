@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:31:10.948Z",
+  "generatedAt": "2026-12-18T00:02:45.139Z",
   "collectUrl": "https://newport-jones-carlo-antibody.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-17T23:30:51.756Z",
+    "lastFetchedAt": "2026-12-18T00:02:12.641Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 32,
-      "recent24h": 377,
-      "frequent": 19,
-      "new": 6,
-      "fetchedAt": "2026-12-17T23:31:04.626Z"
+      "realtime": 39,
+      "recent24h": 372,
+      "frequent": 24,
+      "new": 7,
+      "fetchedAt": "2026-12-18T00:02:38.288Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어 30일 전보다 5건 많은 수준**이며, 다만 최근 7일 사이에는 2건 줄었습니다. 25평은 5~7건 수준에서 횡보하다가 최근 3주 사이 **9~10건으로 늘어난 상태**입니다. 두 평형 모두 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균이 7억 6,800만 원으로, 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 상승**했지만, 거래는 6건에서 3건으로 줄었습니다. 두 평형 모두 거래 건수가 적어 층에 따라 평균이 크게 흔들릴 수 있다는 점을 감안해 보셔야 합니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많지만 최근 7일 사이에는 2건 줄었습니다. 25평은 5~7건 수준에서 횡보하다 최근 3주 사이 **9~10건으로 늘어난 상태**입니다. 두 평형 모두 매도 물량이 점차 쌓이는 모습으로 보입니다.",
+      "real": "33평 최근 30일 실거래 평균은 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 높고, 1년 전 무렵(6억 5,300만 원)보다 **약 2억 7천만 원 오른 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 거래가 평형별 3건 안팎이라 평균이 층수 등에 따라 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-17T23:31:10.287Z"
+      "generatedAt": "2026-12-18T00:02:43.816Z"
     },
     "history": [
       {
@@ -22058,7 +22058,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-17T23:03:17.786Z",
+    "fetchedAt": "2026-12-18T00:02:45.137Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22073,13 +22073,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiX1RiMlNiSXRUeXdfSjJZWjB6Y0VNY1hHYk1icFZLLVdOZWlGYW5QckY3M0lGTlZjTVZ1Q282cjdmWHlqeDdHUzlFV1V5cWNCN1A0c21XZ29sT3Y4eUE?oc=5",
         "source": "YTN",
         "time": "2026-12-16T04:41:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최… 2027년 하반기 본공사 착공 목표 > 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kWHF3d1ZTQ2VFME5DaG1SdTdEVXdJUHNwdzA1YzA0NVhleGZrTVVDWEF2R0Qxb0E5bUNkRDRJSVU4clAyb09Mc2hzd2x1cDN3T05oYzFzTF8wSk84X2sxNGViTmQwVEZWSHNiLVJGSTZfUQ?oc=5",
-        "source": "ghumannews.co.kr",
-        "time": "2026-12-16T03:42:48.000Z",
         "isToday": false
       },
       {
@@ -22130,25 +22123,32 @@
         "source": "철도경제신문",
         "time": "2026-12-15T08:19:40.000Z",
         "isToday": false
+      },
+      {
+        "title": "화성시, 동탄트램 1단계 실시설계 본격화…내년 하반기 본공사 착공 추진",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMTUzOEZpUW44REhJcXczOS0tNHgyWHpSZ1RsQjRfUDRKV1o5Qm9IOGU2aWdGSXdNcWdCeXptbTNxNkpFN09rZ3Z3d0VsdU8yUUJvd0xwdzQ1SjRKeVVZ?oc=5",
+        "source": "데일리엔뉴스",
+        "time": "2026-12-15T07:17:04.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-17T23:03:17.507Z",
+    "fetchedAt": "2026-12-18T00:02:44.905Z",
     "today": "2026-12-18",
     "items": [
       {
-        "title": "화성특례시의회 김기현 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94endBeVZyRnUzNlo5V1pyM01QNW84NzNKcGhnN2dlbEx0VEZlOU8wUzlTRHZaV3g2THBub3BubjhoY1NIY2o4Y3dPMzM3UlRVeVZrbmNpcVh2ZWZYemdudG54U1NBcFQ1?oc=5",
-        "source": "수도권지역뉴스",
-        "time": "2026-12-17T21:40:36.000Z",
+        "title": "김기현 화성특례시의회 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wRm1OdFZmNTYzRnJmY1dJVW9UdU5JRERGUngycU5sY3hNUk40YjBSR0hYS1FLNGpyM3F0NVBUWXAxSFlVSUxaLXloS1ZXR0MwdjRReEN4TnNGYmZVZ192aWtXbVc3UQ?oc=5",
+        "source": "화성저널",
+        "time": "2026-12-17T23:34:38.000Z",
         "isToday": true
       },
       {
-        "title": "책과 AI의 만남… 화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ld1I0bGVDTDdSREg4b3gzY1NINmkyMmFuaTFicDlfeW5FbGtkSWdVS0Z0LTZfcjZoYjctTWVtWmpjUnlSdEdEbzVTcXNtT1ZUb2JCNVFyekRJRDF5TjNsNjBycHFKUTFDcVFXU3VVUQ?oc=5",
-        "source": "뉴스파이어",
-        "time": "2026-12-17T21:16:53.000Z",
+        "title": "화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mcDZRQ3FjS1liNXVfdEladVRNYXNhMDFIdDBET0ZSUWpSQWRCQXdkR1hOUDlrS1k1QUROZnZjMUQzUGVzNVJFNDFQV05TVEJQQ3FaOXR0dHBwby1JNWhBazl1QUhXeGVR?oc=5",
+        "source": "수도권지역뉴스",
+        "time": "2026-12-17T23:03:30.000Z",
         "isToday": true
       },
       {
@@ -22157,13 +22157,6 @@
         "source": "경인통신",
         "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
-      },
-      {
-        "title": "화성특례시의회 김기현 의원 \"GTX-C 동탄역까지 4㎞… 화성시는 검토조차 안 해\"",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IQTlCRnFtbmZjb2lDWVZZYi1aR0dEa3A0d095V0pNdy1VcXpHVVZJYVNqMVVzWGVtemxoSi00SVJJRG9URVA5T1lqX3U3bE5aN0ZNVUNxb2NGZHBoUzY5eU84VmxjekZDelFtXw?oc=5",
-        "source": "경기타임스 e",
-        "time": "2026-12-17T08:43:36.000Z",
-        "isToday": false
       },
       {
         "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
@@ -22205,6 +22198,13 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4OW8xLTNLLXo0UTRQRU1mbGlsbGVyd0ctZjZNSF9yMHB0UEo2TkhobEtGcFdCSl96eVNGSGlBM2tWQWRBZkQ5bUxNSzA0T2pBRldZ?oc=5",
         "source": "유스연합",
         "time": "2026-12-10T05:30:34.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시, 철도파업 대비 비상수송대책 본격 가동",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44UVhfbzZpbXhwNGJyVEpyMWZOY2pOTHFiazMwNGNFQjRtb1Nxb3NNLVRPY3RzZWZ1OWhBMDBlQWpCZHlnVFZyV2VCSHA5bUtRb1VnR0tWdHJ1M29NMmxLSVVGanNtUQ?oc=5",
+        "source": "이로운넷",
+        "time": "2026-12-09T05:08:36.000Z",
         "isToday": false
       }
     ]
