@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:20:11.345Z",
+  "generatedAt": "2026-12-18T04:48:44.791Z",
   "collectUrl": "https://shareware-crawford-functional-freely.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15370,7 +15370,7 @@
         },
         {
           "name": "476동",
-          "count": 5,
+          "count": 6,
           "real": {
             "count": 6,
             "manual": 0,
@@ -15402,9 +15402,9 @@
           "avg": [
             {
               "pyeong": 33,
-              "count": 5,
-              "price": 99900,
-              "priceText": "9억 9,900"
+              "count": 6,
+              "price": 100750,
+              "priceText": "10억 800"
             }
           ]
         },
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T02:19:25.097Z",
+    "lastFetchedAt": "2026-12-18T04:48:35.534Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 135,
-      "recent24h": 418,
-      "frequent": 89,
-      "new": 18,
-      "fetchedAt": "2026-12-18T02:18:09.828Z"
+      "realtime": 91,
+      "recent24h": 434,
+      "frequent": 50,
+      "new": 25,
+      "fetchedAt": "2026-12-18T04:48:36.856Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -15915,9 +15915,9 @@
         "pyeong": 33,
         "label": "전용 84㎡",
         "prev": 93,
-        "today": 93,
-        "diff": 0,
-        "avgPrice": "9억 9,500",
+        "today": 94,
+        "diff": 1,
+        "avgPrice": "9억 9,600",
         "realPrice": "",
         "realCount": 0,
         "realDays": 10,
@@ -16489,7 +16489,7 @@
             95,
             94,
             93,
-            93
+            94
           ]
         }
       ],
@@ -16671,7 +16671,7 @@
         105,
         104,
         102,
-        102
+        103
       ]
     },
     "realChart": {
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어 30일 전보다 5건 많은** 수준이며, 최근 7일 사이에는 2건 줄어 95건 고점에서 소폭 내려왔습니다. 25평은 5~7건대에서 횡보하다 3주 전부터 **10건 안팎으로 늘어난 뒤** 현재 9건입니다. 두 평형 모두 매도 물량이 이전보다 쌓인 상태로 보입니다.",
-      "real": "33평 최근 30일 평균은 9억 2,200만 원(3건)으로 그전 30일 9억 800만 원보다 소폭 높고, **1년 전 무렵 6억 5,300만 원 대비 크게 오른** 수준입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 최근 거래가 3건뿐이고 층별 가격 차이가 커 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은** 수준이며, 최근 일주일은 94~95건 부근에서 횡보하고 있습니다. 25평은 5~7건대에 머물다 최근 3주 사이 **10건 안팎으로 늘어난 뒤 9건**을 기록하고 있습니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, **1년 전 무렵 5억 5,100만 원보다 크게 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 그 전 30일(9억 800만 원)보다 소폭 올랐고**, 같은 기간 거래는 6건에서 3건으로 줄었습니다. 두 평형 모두 최근 거래가 3건뿐이어서 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T02:20:08.695Z"
+      "generatedAt": "2026-12-18T04:48:43.131Z"
     },
     "history": [
       {
@@ -18963,7 +18963,7 @@
       },
       {
         "date": "2026-12-18",
-        "total": 102
+        "total": 103
       }
     ]
   },
@@ -19321,6 +19321,21 @@
           "firstSeen": "2026-12-18",
           "days": 0,
           "beforeStart": false
+        },
+        {
+          "no": "2668938410",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억 5,000",
+          "floor": "12/20",
+          "dir": "남서향",
+          "confirm": "20261218",
+          "desc": "앞이탁트였음 씨에4대 도배 필름 냉장고장 ㄷ자주방 탄성 LED교체 목욕탕",
+          "bldg": "476동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-12-18",
+          "days": 0,
+          "beforeStart": false
         }
       ],
       "sold": [
@@ -19582,6 +19597,70 @@
         },
         {
           "before": {
+            "no": "2668589786",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "12/15",
+            "dir": "남향",
+            "confirm": "20261217",
+            "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 186,
+            "beforeStart": true
+          },
+          "after": {
+            "no": "2668917114",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "12/15",
+            "dir": "남향",
+            "confirm": "20261218",
+            "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+            "bldg": "488동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 187,
+            "beforeStart": true
+          }
+        },
+        {
+          "before": {
+            "no": "2668593256",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "11/15",
+            "dir": "남향",
+            "confirm": "20261217",
+            "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+            "bldg": "487동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 186,
+            "beforeStart": true
+          },
+          "after": {
+            "no": "2668916248",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "11/15",
+            "dir": "남향",
+            "confirm": "20261218",
+            "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+            "bldg": "487동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-06-14",
+            "days": 187,
+            "beforeStart": true
+          }
+        },
+        {
+          "before": {
             "no": "2668785195",
             "pyeong": 33,
             "excl": 84,
@@ -19640,6 +19719,21 @@
           "desc": "치동천로얄동,최고뷰,시.에3대.주인거주,입주협의",
           "bldg": "487동",
           "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-18",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
+          "no": "2668938410",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억 5,000",
+          "floor": "12/20",
+          "dir": "남서향",
+          "confirm": "20261218",
+          "desc": "앞이탁트였음 씨에4대 도배 필름 냉장고장 ㄷ자주방 탄성 LED교체 목욕탕",
+          "bldg": "476동",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-12-18",
           "days": 0,
           "beforeStart": false
@@ -20845,6 +20939,36 @@
           "beforeStart": false
         },
         {
+          "no": "2668917114",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 4,000",
+          "floor": "12/15",
+          "dir": "남향",
+          "confirm": "20261218",
+          "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
+          "bldg": "488동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 187,
+          "beforeStart": true
+        },
+        {
+          "no": "2668916248",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "11/15",
+          "dir": "남향",
+          "confirm": "20261218",
+          "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
+          "bldg": "487동",
+          "realtor": "포레너스유성공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 187,
+          "beforeStart": true
+        },
+        {
           "no": "2668856214",
           "pyeong": 33,
           "excl": 84,
@@ -20855,36 +20979,6 @@
           "desc": "전자계약가능 84A 남서향 전세승계조건, 전세4.8억 만기28년4월",
           "bldg": "486동",
           "realtor": "포레탑공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 187,
-          "beforeStart": true
-        },
-        {
-          "no": "2668589786",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 4,000",
-          "floor": "12/15",
-          "dir": "남향",
-          "confirm": "20261217",
-          "desc": "급매 탁트인 치동천뷰 27년1월입주 잔금전 인테리어가능 로얄동전자계약가능",
-          "bldg": "488동",
-          "realtor": "포레너스유성공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 187,
-          "beforeStart": true
-        },
-        {
-          "no": "2668593256",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "11/15",
-          "dir": "남향",
-          "confirm": "20261217",
-          "desc": "치동천 최고의뷰 도배 중문 필름 화이트 인테리어 주인거주상태최상 전자계약",
-          "bldg": "487동",
-          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-06-14",
           "days": 187,
           "beforeStart": true
@@ -22410,7 +22504,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T02:20:10.418Z",
+    "fetchedAt": "2026-12-18T04:48:44.787Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22486,14 +22580,35 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T02:20:11.343Z",
+    "fetchedAt": "2026-12-18T04:48:44.524Z",
     "today": "2026-12-18",
     "items": [
+      {
+        "title": "[화성소식]화성동탄중앙도서관에 'AI 바둑로봇·실감형 디지털 북' 체험공간 마련",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQm9pTmJCcFVCR2lLQW1EVXVuRlVpZVBoc1JHRjNuV2ZLdDFYMzlFMHdTRllOVUVfNGM4enBUYTIzZkF2TndfRC13Tjc0NlpQU0tOOU1ZVVR1aEl3eVROWW55QkRXYVcyN3BWZTBidVU2SENjcXdNajZmeE1SbkZ1NlE5MVVhOE1kRjhVRzdEZjBLcndmX0gtQk8xMEtRUUtOYkxtaW0yYzdraE9EdlJjYzRTTEhmUkVGMGVsSnJBWW9SbzJkOFNsUzR1Sk1RWHYyLTdsYlZ2dnp1dmY3R01wX1JPY0RLcURnX3VxUlZOeS1mbjYyeXJCYkZ1Njd1Wkp0WlJYTExFbmQ0TEZ4dnhJZl83OU9EZnI2M1Z1V2gzSGVlNDA?oc=5",
+        "source": "데일리안",
+        "time": "2026-12-18T03:08:00.000Z",
+        "isToday": true
+      },
+      {
+        "title": "수원·화성·동탄 맛집·카페, 제주 여행, 예신 결혼준비 기록하는 호빵이예요! 서로이웃 구해요 :)",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16WDlqdzZ5TEhZa2FPQ0RNNkd5QWJEX1NiNGRubXdKTjhhOUdYdFQwU2JJeTllTW1vVEhvcXlRTHlrVHRiVU9LSlBkb1otNzZtN3dPMHU3TQ?oc=5",
+        "source": "블로그차트",
+        "time": "2026-12-18T02:21:58.000Z",
+        "isToday": true
+      },
       {
         "title": "GTX-C 동탄역 연장하자면서…화성시는 아직 ‘검토 중’",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JS0ZHbnV4N0laa3EtNXJ5TkVqWUxOSjdreHZJYVVlS2NRUHp0X1IweEIwcE5uYmlQWnFBeGhpYzc1X2x1bDRXQjdQRHZpclpUTi1GR1dKVjNfVTFiekUyZzlDRHdtbzVGTmtKQmVB?oc=5",
         "source": "아시아투데이",
         "time": "2026-12-18T02:08:39.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53b3pfenV3OFNJN3FEVi15QTh5SUhsT21iMkstTnVNRl9wTWdLUVROVEwwbUZfS2dCcFFIWFpIV3hLUGY1SUFOUm9kTzZIWEE0UFZ0QTVuWVJHaVJVSE5WcFJn?oc=5",
+        "source": "경기뉴스광장",
+        "time": "2026-12-18T02:07:53.000Z",
         "isToday": true
       },
       {
@@ -22511,18 +22626,18 @@
         "isToday": true
       },
       {
-        "title": "화성특례시, 화성동탄중앙도서관에서 ‘실감형 디지털 북·AI 바둑로봇’ 운영",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5aTlrc1kxcEk0eFRiZ3psejlHZjAzNUdGem1nSWRZSk04RDZfLVFUUEVYWnN4T1VBWGFHNnZnUzRoWExQTUZ3RVJGcW9iUnhra3JubGpmSUNWLV9XcHphb1hBMkVXaXRo?oc=5",
-        "source": "뉴스피크",
-        "time": "2026-12-17T23:37:52.000Z",
-        "isToday": true
-      },
-      {
         "title": "김기현 화성시의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE90V19BSjdDMFlraGhDNkFQSGM5dUsxRExjUmQzWWo0cExydUhQSkFmbTlkbkdiOEd5V09MYl9mcEFSRVk?oc=5",
         "source": "경인통신",
         "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
+      },
+      {
+        "title": "김기현 화성시의원 \"GTX-C 동탄역 연장 사전타당성조사 착수해야\"",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YVBVdGVneHNFd3AtaWpMMXA2czd2UVNGMTNFcllFM25ETHE1QVpZSWhPQjRsb3poRXppYmhFaUltakdUMzZBN0xVN0h3M29IS3liX0prMWR0MnNXN3RuQ1c0OFhpcUV0TVE?oc=5",
+        "source": "미디어와이",
+        "time": "2026-12-17T10:58:49.000Z",
+        "isToday": false
       },
       {
         "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
@@ -22536,27 +22651,6 @@
         "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5vaUM4bnB0UGFTank3U1hJaFJqUVBNMDZOTkt2cXhzd3h6eUlMRTJ5SEdubzZCN01JUDNEN09RMGJVZw?oc=5",
         "source": "화성신문",
         "time": "2026-12-15T10:10:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄중앙도서관, 전영애 서울대 명예교수 초청 ‘괴테할머니의 인생 수업’ 성료",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TLWg5WDhhcnduc1VsZVhGYjdjYXJQcU9qYVR1LV9ZZGhRb2xfdnNlTXFURDJwekN5eTFhOVR5TGtfS3k0Qnpmc1BR?oc=5",
-        "source": "미디어투데이",
-        "time": "2026-12-13T01:42:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄장애인자립생활지원센터, ‘2026년 회원의 날’ 성료",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96TW1kWC1EX2x1UkcwLWxmS3Z2Vmh4NWhKODZDX19qNVB1WHFiN2FIeHRtTWhnQ3kxR3FWaVJoZ1ZoZm9zdGt1Tm9KbkhVYmxHQ21taWZTNlNjR3Y1NWhYSzZzUEgxQQ?oc=5",
-        "source": "화성저널",
-        "time": "2026-12-11T03:39:50.000Z",
-        "isToday": false
-      },
-      {
-        "title": "6월 GTX-A 전 구간 개통 위한 사전점검 착수‘",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMjBiUE45ZFI4Z3RGS2V5bTZ1dWJISkhhTnpWUDJ5ZmE1UzZ2VXBwODBpVF9SSjVSbXBxbi1ubTRWQjVoZ3V6TDJIeXdsdjRlRnVNQVdYTnJKX193cE4tYU1CeGREMW9McXBfV0gtbkc?oc=5",
-        "source": "데일리경기신문",
-        "time": "2026-12-10T08:00:00.000Z",
         "isToday": false
       }
     ]
