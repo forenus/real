@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:48:34.652Z",
+  "generatedAt": "2026-12-18T02:20:11.345Z",
   "collectUrl": "https://shareware-crawford-functional-freely.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T01:48:14.191Z",
+    "lastFetchedAt": "2026-12-18T02:19:25.097Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 123,
-      "recent24h": 406,
-      "frequent": 79,
-      "new": 16,
-      "fetchedAt": "2026-12-18T01:48:26.030Z"
+      "realtime": 135,
+      "recent24h": 418,
+      "frequent": 89,
+      "new": 18,
+      "fetchedAt": "2026-12-18T02:18:09.828Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어 30일 전보다 5건 많은 수준**이며, 최근 일주일은 95건 고점 이후 2건 줄어 다소 주춤한 모습입니다. 25평은 5~7건대에 머물다 최근 3주 사이 **9~10건으로 늘어났습니다**. 두 평형 모두 매도 물량이 조금씩 쌓이는 흐름으로 보입니다.",
-      "real": "33평은 최근 30일 3건 평균 9억 2,200만 원으로, 그전 30일(9억 800만 원)보다 소폭 높고 **1년 전 무렵 6억 5,300만 원 대비 크게 오른 수준**입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전(5억 5,100만 원)보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 월 거래가 2~6건에 그쳐 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 93건으로 **꾸준히 늘어 30일 전보다 5건 많은** 수준이며, 최근 7일 사이에는 2건 줄어 95건 고점에서 소폭 내려왔습니다. 25평은 5~7건대에서 횡보하다 3주 전부터 **10건 안팎으로 늘어난 뒤** 현재 9건입니다. 두 평형 모두 매도 물량이 이전보다 쌓인 상태로 보입니다.",
+      "real": "33평 최근 30일 평균은 9억 2,200만 원(3건)으로 그전 30일 9억 800만 원보다 소폭 높고, **1년 전 무렵 6억 5,300만 원 대비 크게 오른** 수준입니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 두 평형 모두 최근 거래가 3건뿐이고 층별 가격 차이가 커 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T01:48:33.297Z"
+      "generatedAt": "2026-12-18T02:20:08.695Z"
     },
     "history": [
       {
@@ -19306,6 +19306,21 @@
           "firstSeen": "2026-12-18",
           "days": 0,
           "beforeStart": false
+        },
+        {
+          "no": "2668878616",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억",
+          "floor": "13/15",
+          "dir": "남서향",
+          "confirm": "20261218",
+          "desc": "치동천로얄동,최고뷰,시.에3대.주인거주,입주협의",
+          "bldg": "487동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-18",
+          "days": 0,
+          "beforeStart": false
         }
       ],
       "sold": [
@@ -19322,6 +19337,21 @@
           "realtor": "포레너스대표공인중개사사무소",
           "firstSeen": "2026-12-15",
           "days": 2,
+          "beforeStart": false
+        },
+        {
+          "no": "2666013088",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억",
+          "floor": "고/15",
+          "dir": "남서향",
+          "confirm": "20261204",
+          "desc": "84A 로얄층 입주가능 시AC3대 ",
+          "bldg": "487동",
+          "realtor": "아이공인중개사사무소",
+          "firstSeen": "2026-12-04",
+          "days": 13,
           "beforeStart": false
         }
       ],
@@ -19387,6 +19417,70 @@
             "realtor": "동탄부자공인중개사사무소",
             "firstSeen": "2026-11-03",
             "days": 45,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2663557699",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "중/15",
+            "dir": "남동향",
+            "confirm": "20261123",
+            "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
+            "bldg": "480동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 45,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668875952",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "중/15",
+            "dir": "남동향",
+            "confirm": "20261218",
+            "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
+            "bldg": "480동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 46,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668457752",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261216",
+            "desc": " 단지뷰 치동천뷰가 예쁘게나오며 접근성이편리하고 셔틀뻐스가까운 로얄동",
+            "bldg": "486동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 85,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2668877876",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "6/15",
+            "dir": "남동향",
+            "confirm": "20261218",
+            "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
+            "bldg": "486동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-23",
+            "days": 86,
             "beforeStart": false
           }
         },
@@ -19536,6 +19630,21 @@
           "beforeStart": false
         },
         {
+          "no": "2668878616",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억",
+          "floor": "13/15",
+          "dir": "남서향",
+          "confirm": "20261218",
+          "desc": "치동천로얄동,최고뷰,시.에3대.주인거주,입주협의",
+          "bldg": "487동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-12-18",
+          "days": 0,
+          "beforeStart": false
+        },
+        {
           "no": "2668401369",
           "pyeong": 33,
           "excl": 84,
@@ -19666,21 +19775,6 @@
           "desc": "전면동  탁트인조망 초중고등학교인접한 급매물",
           "bldg": "477동",
           "realtor": "동탄에이스공인중개사사무소",
-          "firstSeen": "2026-12-04",
-          "days": 14,
-          "beforeStart": false
-        },
-        {
-          "no": "2666013088",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "10억",
-          "floor": "고/15",
-          "dir": "남서향",
-          "confirm": "20261204",
-          "desc": "84A 로얄층 입주가능 시AC3대 ",
-          "bldg": "487동",
-          "realtor": "아이공인중개사사무소",
           "firstSeen": "2026-12-04",
           "days": 14,
           "beforeStart": false
@@ -20046,6 +20140,21 @@
           "beforeStart": false
         },
         {
+          "no": "2668875952",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 4,000",
+          "floor": "중/15",
+          "dir": "남동향",
+          "confirm": "20261218",
+          "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
+          "bldg": "480동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-11-02",
+          "days": 46,
+          "beforeStart": false
+        },
+        {
           "no": "2668271223",
           "pyeong": 33,
           "excl": 84,
@@ -20071,21 +20180,6 @@
           "desc": "실입주 시그템AC 3대 알파룸확장 ㄷ자주방 산조망",
           "bldg": "472동",
           "realtor": "아이공인중개사사무소",
-          "firstSeen": "2026-11-02",
-          "days": 46,
-          "beforeStart": false
-        },
-        {
-          "no": "2663557699",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 4,000",
-          "floor": "중/15",
-          "dir": "남동향",
-          "confirm": "20261123",
-          "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
-          "bldg": "480동",
-          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-11-02",
           "days": 46,
           "beforeStart": false
@@ -20316,16 +20410,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668457752",
+          "no": "2668877876",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "6/15",
           "dir": "남동향",
-          "confirm": "20261216",
-          "desc": " 단지뷰 치동천뷰가 예쁘게나오며 접근성이편리하고 셔틀뻐스가까운 로얄동",
+          "confirm": "20261218",
+          "desc": "84A,생활편리,탁트인거실뷰,27년5월입주",
           "bldg": "486동",
-          "realtor": "포레너스유성공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-23",
           "days": 86,
           "beforeStart": false
@@ -22316,7 +22410,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T01:48:34.651Z",
+    "fetchedAt": "2026-12-18T02:20:10.418Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22392,9 +22486,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T01:48:34.352Z",
+    "fetchedAt": "2026-12-18T02:20:11.343Z",
     "today": "2026-12-18",
     "items": [
+      {
+        "title": "GTX-C 동탄역 연장하자면서…화성시는 아직 ‘검토 중’",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JS0ZHbnV4N0laa3EtNXJ5TkVqWUxOSjdreHZJYVVlS2NRUHp0X1IweEIwcE5uYmlQWnFBeGhpYzc1X2x1bDRXQjdQRHZpclpUTi1GR1dKVjNfVTFiekUyZzlDRHdtbzVGTmtKQmVB?oc=5",
+        "source": "아시아투데이",
+        "time": "2026-12-18T02:08:39.000Z",
+        "isToday": true
+      },
       {
         "title": "김기현 의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdUl3dmZ6X18tcjE4dlZVemthTGt5czI2TjN0N2c1X2xIbUoxRHNRUEtlQUVNc1JIODFia3lPU3dMaVN0eUFQX1puVWJLbnY3VmQxQzJYYkFLb2ZGNnIzSGIxRktUWE8yNmhF?oc=5",
@@ -22422,13 +22523,6 @@
         "source": "경인통신",
         "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
-      },
-      {
-        "title": "김기현 화성시의원 \"GTX-C 동탄역 연장 사전타당성조사 착수해야\"",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YVBVdGVneHNFd3AtaWpMMXA2czd2UVNGMTNFcllFM25ETHE1QVpZSWhPQjRsb3poRXppYmhFaUltakdUMzZBN0xVN0h3M29IS3liX0prMWR0MnNXN3RuQ1c0OFhpcUV0TVE?oc=5",
-        "source": "미디어와이",
-        "time": "2026-12-17T10:58:49.000Z",
-        "isToday": false
       },
       {
         "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
