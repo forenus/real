@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:23:30.958Z",
+  "generatedAt": "2026-12-18T08:53:25.647Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T08:23:15.003Z",
+    "lastFetchedAt": "2026-12-18T08:53:14.939Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 94,
-      "recent24h": 462,
-      "frequent": 51,
-      "new": 31,
-      "fetchedAt": "2026-12-18T08:23:25.223Z"
+      "realtime": 107,
+      "recent24h": 475,
+      "frequent": 60,
+      "new": 32,
+      "fetchedAt": "2026-12-18T08:53:19.692Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 늘어 **꾸준한 증가 흐름**을 보이며, 30일 전보다 6건 많은 수준입니다. 25평은 5~7건대에서 횡보하다가 최근 3주 사이 **9~10건으로 늘었습니다**. 두 평형 모두 매도 물량이 쌓이는 모습으로 보이며, 다만 최근 1주일은 각각 1건씩 줄어 증가세가 다소 주춤한 것으로 보입니다.",
-      "real": "25평은 최근 30일 평균 **7억 6,800으로 1년 전 무렵(5억 5,100)보다 크게 올랐고**, 12월 5일 7억 9,500으로 역대 최고가를 기록했습니다. 33평 역시 최근 30일 평균 9억 2,200으로 그전 30일(9억 800)보다 소폭 높지만, **거래가 3건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평은 같은 기간 8억 5,000~9억 7,000으로 층별 가격 차이도 큰 편입니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 **꾸준히 늘어 30일 전보다 6건 많은 수준**이며, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건대에서 움직이다 최근 3주 **9~10건으로 늘었고**, 지난 7일 사이에는 1건 줄었습니다.",
+      "real": "25평 최근 30일 평균은 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)과 비슷하지만, **거래는 6건에서 3건으로 줄었습니다**. 두 평형 모두 건수가 적어 평균이 크게 흔들릴 수 있고, 평균 호가(25평 8억 4,000만 원, 33평 9억 9,700만 원)는 실거래 평균보다 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T08:23:30.718Z"
+      "generatedAt": "2026-12-18T08:53:25.135Z"
     },
     "history": [
       {
@@ -22888,7 +22888,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T07:53:41.984Z",
+    "fetchedAt": "2026-12-18T08:45:34.224Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22964,7 +22964,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T07:53:42.025Z",
+    "fetchedAt": "2026-12-18T08:45:35.171Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -23031,10 +23031,10 @@
         "isToday": true
       },
       {
-        "title": "김기현 화성시의원 \"GTX-C 동탄역 연장 사전타당성조사 착수해야\"",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YVBVdGVneHNFd3AtaWpMMXA2czd2UVNGMTNFcllFM25ETHE1QVpZSWhPQjRsb3poRXppYmhFaUltakdUMzZBN0xVN0h3M29IS3liX0prMWR0MnNXN3RuQ1c0OFhpcUV0TVE?oc=5",
-        "source": "미디어와이",
-        "time": "2026-12-17T10:58:49.000Z",
+        "title": "공실·상권 불확실성 줄인다… 준공 상가 '동탄역 대방 디엠시티 더센텀' 눈길",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEeUdoVDVuU0dXaDY1SW83ejM2WUJ3RmRuR1BjTVRVVkY4ZC1NZ2VrVlNoS21wMzdwQ29VenA3T1FCVEJiTmRMZTdubnlUdC1BSVdBM0M1OXpDdkhTUE0xaWozWDExR1QzZDd4Yw?oc=5",
+        "source": "한경매거진",
+        "time": "2026-12-16T05:28:00.000Z",
         "isToday": false
       }
     ]
