@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:23:24.871Z",
+  "generatedAt": "2026-12-18T13:53:48.403Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15884,15 +15884,15 @@
       ]
     },
     "todayDate": "2026-12-18",
-    "lastFetchedAt": "2026-12-18T13:23:06.033Z",
+    "lastFetchedAt": "2026-12-18T13:53:20.306Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
       "realtime": 102,
-      "recent24h": 521,
-      "frequent": 60,
-      "new": 19,
-      "fetchedAt": "2026-12-18T13:23:18.784Z"
+      "recent24h": 517,
+      "frequent": 59,
+      "new": 21,
+      "fetchedAt": "2026-12-18T13:53:41.251Z"
     },
     "prevDate": "2026-12-17",
     "rows": [
@@ -18247,10 +18247,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 94건으로 늘어 **꾸준한 증가 흐름**을 보였고, 30일 전보다 6건 많아 매도 물량이 쌓이는 모습으로 보입니다. 25평은 5~7건 수준에서 횡보하다가 최근 3주 사이 **9~10건으로 늘었으며**, 오늘 9건으로 30일 전보다 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 것으로 보입니다.",
-      "real": "33평 최근 30일 실거래 평균은 **9억 2,200만 원으로 1년 전 무렵(6억 5,300만 원)보다 크게 올랐고**, 직전 30일(9억 800만 원)보다도 소폭 높습니다. 25평도 최근 30일 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원에서 상승했으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 다만 최근 30일 거래가 평형별 3건에 불과해 층수 등에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 94건으로 꾸준히 늘어 **12주 새 24건 증가**했고, 30일 전보다도 6건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 12주 내내 5~7건대에 머물다 최근 3주 사이 **10건 안팎으로 늘어** 오늘 9건이며, 30일 전 대비 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)과 비슷하며, **1년 전 무렵 평균 6억 5,300만 원** 대비 크게 높아진 수준입니다. 다만 33평 거래가 6건에서 3건으로 줄었고 층별 가격 차이(8억 5,000만~9억 7,000만 원)도 커서 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-18T13:23:24.642Z"
+      "generatedAt": "2026-12-18T13:53:47.143Z"
     },
     "history": [
       {
@@ -22888,7 +22888,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-18T12:53:33.169Z",
+    "fetchedAt": "2026-12-18T13:53:48.402Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -22964,7 +22964,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-18T12:53:33.137Z",
+    "fetchedAt": "2026-12-18T13:53:48.315Z",
     "today": "2026-12-18",
     "items": [
       {
@@ -23017,6 +23017,13 @@
         "isToday": true
       },
       {
+        "title": "김기현 의원, GTX-C 동탄역 연장에 화성시 소극행정 지적",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkdTBjUEdSOThWZm1iRUYyT0ZSNi1BVmtQdFFZLS1LOGdFaGU2Rm9FRW5VTjhuOUJXeGZlSW1keEhMdw?oc=5",
+        "source": "화성신문",
+        "time": "2026-12-18T01:20:00.000Z",
+        "isToday": true
+      },
+      {
         "title": "김기현 의원, “남은 거리는 4km, 남은 과제는 스크린도어 하나”",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vYUhzSy1TVFVUeTFqTzVLVmQwM2NzMnplWUFKVkp4bHM4N2g2TU9BTGlBWHVsSjh2WlNIN250Wk04S0VSZTIwV0JxaHg4Nk8wd0dSOUhUdzh3UjQ3QVpnRmhn?oc=5",
         "source": "미담플러스",
@@ -23028,13 +23035,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOTnJETkFoQjBSY0hITGJ5bnNfZ1UtY2hfclpwc3plZ3FwMTBZU1A5WXpsc00xZzlXczNKU3NvbUwxTWhmYTVZWW5WTWlPdWh6ckN2R1dMT3I4dzFSd1FDX9IBeEFVX3lxTE53ak12bFNuaUhTdThoOVl5RHF6ZWx4VGMzSVBzWGkxbjB6ejNaeGR0ME9tQTFZU2sxcGl4elcxcFZybXJpVC1YOFdDRV9iZ1FCQW83S3o2eFphLUtLQ1M3RDdBSFEzcE1ydGZZc2QzX3QyQV94Z0ZVRg?oc=5",
         "source": "뉴시스",
         "time": "2026-12-17T23:56:13.000Z",
-        "isToday": true
-      },
-      {
-        "title": "김기현 화성시의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE90V19BSjdDMFlraGhDNkFQSGM5dUsxRExjUmQzWWo0cExydUhQSkFmbTlkbkdiOEd5V09MYl9mcEFSRVk?oc=5",
-        "source": "경인통신",
-        "time": "2026-12-17T16:52:00.000Z",
         "isToday": true
       }
     ]
