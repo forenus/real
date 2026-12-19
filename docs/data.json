@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:23:30.512Z",
+  "generatedAt": "2026-12-19T03:53:30.821Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-19",
-    "lastFetchedAt": "2026-12-19T03:23:20.616Z",
+    "lastFetchedAt": "2026-12-19T03:53:18.852Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 102,
-      "recent24h": 491,
-      "frequent": 50,
-      "new": 25,
-      "fetchedAt": "2026-12-19T03:23:24.969Z"
+      "realtime": 89,
+      "recent24h": 489,
+      "frequent": 38,
+      "new": 24,
+      "fetchedAt": "2026-12-19T03:53:24.023Z"
     },
     "prevDate": "2026-12-18",
     "rows": [
@@ -18248,10 +18248,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 **94건으로 꾸준히 늘어** 매도 물량이 점차 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다 최근 3주 사이 **9~10건으로 늘었고**, 30일 전보다 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 멈춘 모습입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 높지만, **거래가 3건으로 줄어** 평균이 흔들릴 수 있습니다. 33평 평균 호가 9억 9,700만 원은 최근 실거래 수준보다 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 현재 **94건으로 꾸준히 늘어** 30일 최고치(95건) 부근에 머물고 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준을 유지하다 최근 3주 사이 **10건 안팎으로 늘었으며**, 오늘은 9건으로 30일 전보다 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 **약 2억 원 높고**, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)보다 소폭 올랐으나, 거래가 **25건(1년 전 무렵)에서 3건으로 크게 줄었습니다**. 최근 거래가 8억 5,000만 원에서 9억 7,000만 원까지 층별 차이가 커 건수가 적은 만큼 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-19T03:23:29.961Z"
+      "generatedAt": "2026-12-19T03:53:30.402Z"
     },
     "history": [
       {
@@ -22415,7 +22415,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-19T02:53:39.274Z",
+    "fetchedAt": "2026-12-19T03:40:17.152Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22491,7 +22491,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-19T02:53:39.394Z",
+    "fetchedAt": "2026-12-19T03:40:18.128Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22506,6 +22506,13 @@
         "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UVm9PSnJHeHZPQlFWLVltVnI1S0JRWXZGaFhILWczcjhUWGl0UnJxd1VNV1RXLXdIUG5INFpGZlZEdDdT?oc=5",
         "source": "화성 투데이",
         "time": "2026-12-18T20:44:00.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성 동탄~서울 강남 광역버스 노선 생긴다｜퍼가기",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTXFpVHptMFQtRmMzNnVUeDcxbHg0VDhZNnVDdlJSUzA3WDVmZUJTalc1ZElRZlJmWTd3YjBBRDlJaVJqWXVmdEdnNGxqc2V2QjBYU1hkU3pGdjZnVWZZRmYwcFFBalRLV2FNQXltZjhFcElWLXZoWXAzVE5jQnUyMg?oc=5",
+        "source": "동아일보",
+        "time": "2026-12-18T19:40:19.000Z",
         "isToday": true
       },
       {
@@ -22551,17 +22558,10 @@
         "isToday": false
       },
       {
-        "title": "2024년도 제20회 화성동탄우체국 주관 공무직 상시집배원 채용시험 최종합격자 공고",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWm1kQWsxUV91SW82eXc4bFJKRkNDSFNYeVZETldZcHJ2bURlQ29mVnY0Y2VmYnM3eWgxN3VzaTJ0aUFkRmRQWWlXeWVsQ3Nzb2x0WjQwSGl2SGpWUElsSWZ5enRpWlU1S0Fmc1FEQ3Y4dUtQeDNtcjZHUk5GQkJWLXItRXE?oc=5",
-        "source": "서울Pn",
-        "time": "2026-12-18T00:08:32.000Z",
-        "isToday": false
-      },
-      {
-        "title": "김기현 의원, “남은 거리는 4km, 남은 과제는 스크린도어 하나”",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vYUhzSy1TVFVUeTFqTzVLVmQwM2NzMnplWUFKVkp4bHM4N2g2TU9BTGlBWHVsSjh2WlNIN250Wk04S0VSZTIwV0JxaHg4Nk8wd0dSOUhUdzh3UjQ3QVpnRmhn?oc=5",
-        "source": "미담플러스",
-        "time": "2026-12-17T23:59:40.000Z",
+        "title": "김기현 의원, GTX-C 동탄역 연장에 화성시 소극행정 지적",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkdTBjUEdSOThWZm1iRUYyT0ZSNi1BVmtQdFFZLS1LOGdFaGU2Rm9FRW5VTjhuOUJXeGZlSW1keEhMdw?oc=5",
+        "source": "화성신문",
+        "time": "2026-12-18T01:20:00.000Z",
         "isToday": false
       }
     ]
