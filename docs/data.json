@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:23:31.977Z",
+  "generatedAt": "2026-12-19T07:53:35.910Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-19",
-    "lastFetchedAt": "2026-12-19T07:23:17.067Z",
+    "lastFetchedAt": "2026-12-19T07:53:19.603Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 65,
-      "recent24h": 466,
+      "realtime": 68,
+      "recent24h": 468,
       "frequent": 33,
-      "new": 21,
-      "fetchedAt": "2026-12-19T07:23:24.941Z"
+      "new": 24,
+      "fetchedAt": "2026-12-19T07:53:29.568Z"
     },
     "prevDate": "2026-12-18",
     "rows": [
@@ -18248,10 +18248,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 현재 94건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많아 매도 물량이 쌓이는 모습으로 보입니다. 25평은 6~7건 수준에서 최근 몇 주 사이 9~10건으로 올라섰고, 오늘 9건으로 **30일 전 대비 4건 증가**했습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 **2억 원 이상 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 높고, 1년 전 무렵 6억 5,300만 원 대비 **크게 오른 가격대**를 유지하고 있습니다. 다만 최근 거래가 평형별 3건에 그쳐 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커, 평균이 크게 흔들릴 수 있다는 점은 감안할 필요가 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 **94건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 다만 12월 9일 최고치 95건 이후로는 소폭 줄어 증가세가 다소 주춤한 모습입니다. 25평은 6~7건대에서 횡보하다 최근 **9~10건으로 늘어난** 상태입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 **약 2억 원 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)보다 소폭 올랐지만, 거래는 **1년 전 25건에서 3건으로 크게 줄었습니다**. 거래 건수가 적어 평균은 층별 가격에 따라 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-19T07:23:30.806Z"
+      "generatedAt": "2026-12-19T07:53:34.855Z"
     },
     "history": [
       {
@@ -19348,16 +19348,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2669068865",
+            "no": "2669180885",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 4,000",
             "floor": "10/25",
             "dir": "남서향",
             "confirm": "20261219",
-            "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
+            "desc": "84A 입주가능 선호하는 동 시스템AC4대",
             "bldg": "475동",
-            "realtor": "동탄부자공인중개사사무소",
+            "realtor": "아이공인중개사사무소",
             "firstSeen": "2026-11-18",
             "days": 31,
             "beforeStart": false
@@ -19424,6 +19424,38 @@
             "realtor": "동탄퀸포레너스공인중개사사무소",
             "firstSeen": "2026-10-28",
             "days": 52,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668271521",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 7,000",
+            "floor": "고/25",
+            "dir": "남서향",
+            "confirm": "20261215",
+            "desc": "84A,숲세권 햇살좋고,미세방충망, 도배,줄눈등 주인거주,집상태좋음",
+            "bldg": "473동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-10-15",
+            "days": 64,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669180631",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 7,000",
+            "floor": "고/25",
+            "dir": "남서향",
+            "confirm": "20261219",
+            "desc": "84A 관리잘된 집 채광우수 도배 미세방충망 줄눈 ",
+            "bldg": "473동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-10-15",
+            "days": 65,
             "beforeStart": false
           }
         },
@@ -20014,16 +20046,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669068865",
+          "no": "2669180885",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "10/25",
           "dir": "남서향",
           "confirm": "20261219",
-          "desc": "로얄동 로얄층 입주협의 늦은잔금도가능 시에4대",
+          "desc": "84A 입주가능 선호하는 동 시스템AC4대",
           "bldg": "475동",
-          "realtor": "동탄부자공인중개사사무소",
+          "realtor": "아이공인중개사사무소",
           "firstSeen": "2026-11-18",
           "days": 31,
           "beforeStart": false
@@ -20299,16 +20331,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668271521",
+          "no": "2669180631",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 7,000",
           "floor": "고/25",
           "dir": "남서향",
-          "confirm": "20261215",
-          "desc": "84A,숲세권 햇살좋고,미세방충망, 도배,줄눈등 주인거주,집상태좋음",
+          "confirm": "20261219",
+          "desc": "84A 관리잘된 집 채광우수 도배 미세방충망 줄눈 ",
           "bldg": "473동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "아이공인중개사사무소",
           "firstSeen": "2026-10-15",
           "days": 65,
           "beforeStart": false
@@ -22479,7 +22511,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-19T07:23:31.976Z",
+    "fetchedAt": "2026-12-19T07:53:35.910Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22555,7 +22587,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-19T07:23:31.860Z",
+    "fetchedAt": "2026-12-19T07:53:35.895Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22570,6 +22602,13 @@
         "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UVm9PSnJHeHZPQlFWLVltVnI1S0JRWXZGaFhILWczcjhUWGl0UnJxd1VNV1RXLXdIUG5INFpGZlZEdDdT?oc=5",
         "source": "화성 투데이",
         "time": "2026-12-18T20:44:00.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성 동탄~서울 강남 광역버스 노선 생긴다｜퍼가기",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTXFpVHptMFQtRmMzNnVUeDcxbHg0VDhZNnVDdlJSUzA3WDVmZUJTalc1ZElRZlJmWTd3YjBBRDlJaVJqWXVmdEdnNGxqc2V2QjBYU1hkU3pGdjZnVWZZRmYwcFFBalRLV2FNQXltZjhFcElWLXZoWXAzVE5jQnUyMg?oc=5",
+        "source": "동아일보",
+        "time": "2026-12-18T19:40:19.000Z",
         "isToday": true
       },
       {
@@ -22619,13 +22658,6 @@
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JS0ZHbnV4N0laa3EtNXJ5TkVqWUxOSjdreHZJYVVlS2NRUHp0X1IweEIwcE5uYmlQWnFBeGhpYzc1X2x1bDRXQjdQRHZpclpUTi1GR1dKVjNfVTFiekUyZzlDRHdtbzVGTmtKQmVB?oc=5",
         "source": "아시아투데이",
         "time": "2026-12-18T02:08:39.000Z",
-        "isToday": false
-      },
-      {
-        "title": "김기현 의원, GTX-C 동탄역 연장에 화성시 소극행정 지적",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkdTBjUEdSOThWZm1iRUYyT0ZSNi1BVmtQdFFZLS1LOGdFaGU2Rm9FRW5VTjhuOUJXeGZlSW1keEhMdw?oc=5",
-        "source": "화성신문",
-        "time": "2026-12-18T01:20:00.000Z",
         "isToday": false
       }
     ]
