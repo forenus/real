@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:53:23.867Z",
+  "generatedAt": "2026-12-19T07:23:31.977Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-19",
-    "lastFetchedAt": "2026-12-19T06:53:12.534Z",
+    "lastFetchedAt": "2026-12-19T07:23:17.067Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 68,
-      "recent24h": 470,
-      "frequent": 32,
+      "realtime": 65,
+      "recent24h": 466,
+      "frequent": 33,
       "new": 21,
-      "fetchedAt": "2026-12-19T06:53:17.425Z"
+      "fetchedAt": "2026-12-19T07:23:24.941Z"
     },
     "prevDate": "2026-12-18",
     "rows": [
@@ -18248,10 +18248,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 **94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 6~7건 수준에서 횡보하다 최근 3주 사이 **9~10건으로 늘어났고**, 30일 전보다 4건 많습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 잠시 멈춘 모습입니다.",
-      "real": "25평은 최근 30일 평균이 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 **9억 2,200만 원으로 직전 30일(9억 800만 원)보다 소폭 상승**했으나, 거래가 3건에 그치고 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 흔들릴 수 있습니다. 33평 평균 호가 9억 9,700만 원은 최근 실거래 평균보다 높은 수준입니다.",
+      "listing": "33평 매물은 12주 전 70건에서 현재 94건으로 **꾸준히 늘어나는 흐름**이며, 30일 전보다 5건 많아 매도 물량이 쌓이는 모습으로 보입니다. 25평은 6~7건 수준에서 최근 몇 주 사이 9~10건으로 올라섰고, 오늘 9건으로 **30일 전 대비 4건 증가**했습니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 모습입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 **2억 원 이상 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)보다 소폭 높고, 1년 전 무렵 6억 5,300만 원 대비 **크게 오른 가격대**를 유지하고 있습니다. 다만 최근 거래가 평형별 3건에 그쳐 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커, 평균이 크게 흔들릴 수 있다는 점은 감안할 필요가 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-19T06:53:22.800Z"
+      "generatedAt": "2026-12-19T07:23:30.806Z"
     },
     "history": [
       {
@@ -22479,7 +22479,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-19T06:47:49.473Z",
+    "fetchedAt": "2026-12-19T07:23:31.976Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22555,7 +22555,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-19T06:53:23.866Z",
+    "fetchedAt": "2026-12-19T07:23:31.860Z",
     "today": "2026-12-19",
     "items": [
       {
@@ -22573,17 +22573,17 @@
         "isToday": true
       },
       {
-        "title": "화성 동탄~서울 강남 광역버스 노선 생긴다｜퍼가기",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTXFpVHptMFQtRmMzNnVUeDcxbHg0VDhZNnVDdlJSUzA3WDVmZUJTalc1ZElRZlJmWTd3YjBBRDlJaVJqWXVmdEdnNGxqc2V2QjBYU1hkU3pGdjZnVWZZRmYwcFFBalRLV2FNQXltZjhFcElWLXZoWXAzVE5jQnUyMg?oc=5",
-        "source": "동아일보",
-        "time": "2026-12-18T19:40:19.000Z",
-        "isToday": true
-      },
-      {
         "title": "화성동탄중앙도서관, 전영애 서울대 명예교수 초청 ‘괴테할머니의 인생 수업’ 성료 > 뉴스",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HdkVhdDU0dWdrdUxyRnpqYXVSQ1oweVZfSTh5d2ctX3BBcmR5S2k4WVhKc0JDZ0pNeDQzNXFKaHRxbENDYUlwT0l0UQ?oc=5",
         "source": "더코리아",
         "time": "2026-12-18T14:28:15.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성동탄중앙도서관에 디지털 체험공간 조성… 책과 AI 기술 접목",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QdEwwN0FZMVdDbGExdl83TzNzMlpCeHpXVHVOYl9kTFdQbFBzemt6a1l1ckE3OS1kYzc2NXo0NUJUdVEzOE1SSGhjdVdyaVQ5WE1fNENpR2hqOGdQT2NHVmFBMDFPSHhVY3hPM3BlTEbSAXRBVV95cUxNTmlXWnZUZUN4T1B6a1RlYzFMOXUyM1Ftc21GaktYR19MeHEyTnNFUkZHcGNYZXNVdU1DN0lSWXIwREhMMGRXTm8zOGFBOENOc19ZUXk0VGZXZkt5cWNPc2ZNNFczMnR0V1dVY3lSRi1GMkZheA?oc=5",
+        "source": "뉴스클레임",
+        "time": "2026-12-18T08:21:40.000Z",
         "isToday": false
       },
       {
