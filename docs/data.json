@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:23:37.030Z",
+  "generatedAt": "2026-12-20T01:53:40.652Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-20",
-    "lastFetchedAt": "2026-12-20T01:23:20.909Z",
+    "lastFetchedAt": "2026-12-20T01:53:27.165Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 52,
-      "recent24h": 394,
-      "frequent": 33,
-      "new": 9,
-      "fetchedAt": "2026-12-20T01:23:30.400Z"
+      "realtime": 56,
+      "recent24h": 391,
+      "frequent": 30,
+      "new": 11,
+      "fetchedAt": "2026-12-20T01:53:33.031Z"
     },
     "prevDate": "2026-12-19",
     "rows": [
@@ -18269,10 +18269,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 70건에서 92건까지 늘어 **매도 물량이 꾸준히 쌓이는 흐름**으로 보입니다. 다만 12월 9일 95건을 고점으로 최근 7일간 3건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 6건 안팎에서 횡보하다 **최근 3주 사이 9~10건으로 늘었습니다**.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 1년 전 무렵(6억 5,300만 원) 대비 **약 2억 7천만 원 높은 수준**입니다. 다만 최근 거래가 평형별 3건에 그치고 같은 기간 33평이 8억 5,000만~9억 7,000만 원으로 편차가 커, 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주 동안 70건에서 92건으로 꾸준히 늘어 **12주 새 약 22건 증가**했고, 이달 9일 95건 고점 이후 소폭 줄어든 상태입니다. 25평은 6건 안팎에서 횡보하다 최근 3주간 **9~10건으로 한 단계 올라선** 모습입니다. 전반적으로 매도 물량이 쌓여 온 흐름에서 최근 며칠은 일부 소진되는 것으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800으로 1년 전 무렵 5억 5,100 대비 크게 올랐고, 12월 5일 **7억 9,500으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200으로 그전 30일(9억 800)보다 소폭 높으며, **1년 전 6억 5,300 대비 큰 폭 상승**한 수준입니다. 다만 최근 거래가 3건씩에 불과하고 층별로 8억 5,000~9억 7,000까지 차이가 커서 평균이 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-20T01:23:35.934Z"
+      "generatedAt": "2026-12-20T01:53:39.549Z"
     },
     "history": [
       {
@@ -22119,7 +22119,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-20T01:23:36.961Z",
+    "fetchedAt": "2026-12-20T01:53:40.651Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22138,7 +22138,7 @@
       },
       {
         "title": "‘수도권 최대 규모’…동탄트램 1단계 2027년 하반기 첫 삽 [이슈플러스]",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUm9SV3BLUTlmZ1FtcVFqamxINHU4dTkzM0ZOSHVfenhFa29TWWJMWU53UUtfcFRVWjRpSkdIY1lpblJEZWl5M1VsV1h2aG5NNjI1cA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ybFVJQkE4MTZHTHByY0MxeWRBZ3ZGQm1DMTRfVzhKTVZuNHZ3ZVdhcjNwNUlrT25GRE9YRHBmbnpDaWJyYkJXc3NiRXJ2TnNYYjFzRm5DSHU?oc=5",
         "source": "세계일보",
         "time": "2026-12-16T01:32:19.000Z",
         "isToday": false
@@ -22195,7 +22195,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-20T01:23:37.030Z",
+    "fetchedAt": "2026-12-20T01:53:40.643Z",
     "today": "2026-12-20",
     "items": [
       {
