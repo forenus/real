@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:23:36.782Z",
+  "generatedAt": "2026-12-20T02:53:49.230Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-20",
-    "lastFetchedAt": "2026-12-20T02:23:20.765Z",
+    "lastFetchedAt": "2026-12-20T02:53:23.526Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 65,
-      "recent24h": 392,
+      "realtime": 68,
+      "recent24h": 393,
       "frequent": 37,
-      "new": 13,
-      "fetchedAt": "2026-12-20T02:23:30.721Z"
+      "new": 14,
+      "fetchedAt": "2026-12-20T02:53:42.954Z"
     },
     "prevDate": "2026-12-19",
     "rows": [
@@ -18269,10 +18269,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 최근 95건까지 늘었다가 오늘 92건으로, **석 달간 꾸준히 쌓이는 흐름**을 보였습니다. 최근 일주일은 3건 줄어 증가세가 잠시 멈춘 모습입니다. 25평은 6건 안팎에서 횡보하다 **최근 3주 사이 9~10건으로 늘어** 매도 물량이 다소 늘어난 것으로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 높고 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 그전 30일(9억 800만 원)과 비슷하며, **1년 전 6억 5,300만 원 대비 크게 오른 수준**을 유지하고 있습니다. 다만 33평 거래는 6건에서 3건으로 줄었고, 같은 평형 안에서도 8억 5,000만~9억 7,000만 원으로 층별 차이가 커 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 12주 전 70건에서 최근 95건까지 늘었다가 오늘 92건으로, **석 달 가까이 꾸준히 쌓이는 흐름**을 보이고 있습니다. 최근 일주일은 3건 줄어 증가세가 다소 주춤한 모습입니다. 25평은 6건 안팎에서 횡보하다 **최근 3주 사이 9~10건으로 늘어** 매도 물량이 다소 늘어난 것으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 높고 **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 **1년 전 6억 5,300만 원 대비 크게 오른 수준**이며, 직전 30일 9억 800만 원과 비슷합니다. 다만 최근 거래가 평형별 3건에 그쳐 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-20T02:23:36.458Z"
+      "generatedAt": "2026-12-20T02:53:48.863Z"
     },
     "history": [
       {
@@ -22119,7 +22119,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-20T01:53:40.651Z",
+    "fetchedAt": "2026-12-20T02:29:49.054Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22158,13 +22158,6 @@
         "isToday": false
       },
       {
-        "title": "화성 동탄트램 1단계 실시설계 착수…2027년 하반기 착공 목표",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jd3lNaUxwRjFGc3pRb1lCZnRwN0Q1NnhRRDVSWFk4RWdnTzRHYjRud0ttLUpnM2JiU3NVS2MxMmtxRVQ1MG55elY3QWl6SGY3NElFdUVMTlcwMXRsUUxKSVlqVHRkMm02MkZNTdIBcEFVX3lxTE56TkVlNkQyVVJYVlB5cnBUMnZSLVk1VkpZbFRES1B6OVlQSUhtdjJaTDhIVFNvc29teUhfeHFyeFJDOGFhZ01YSG0wWkROcnRjWjhZdlVrM2doVEhFT3p5YW12cXBGUkQ5WmJ6STI2YlA?oc=5",
-        "source": "전기신문",
-        "time": "2026-12-15T13:56:46.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성특례시, 동탄트램 1단계 설계 구체화…2027년 하반기 착공 추진",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5NklxUWJfVm16a29BNFlmYWViaDFpOEJDcG8wS2YtZ0lFVFNrZHhoV3JudzZGQTBPOC13bnAtNjlWcFV5NURhNzh2NkxIZG5TcXNlTFJrYjNrbXdoaVNmWkhieUViR1RtbVgzS19B?oc=5",
         "source": "뉴스타운",
@@ -22191,11 +22184,18 @@
         "source": "비욘드포스트",
         "time": "2026-12-15T08:21:33.000Z",
         "isToday": false
+      },
+      {
+        "title": "동탄트램 1단계 실시설계 착수보고회…2027년 하반기 착공 목표",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BMHhhaVFzSnQ1dGQyemQwX1JHMkF3MHJkTXZvdU01Q0RUcUIyaXUyWE5KSHktZTdlemdWMlZUbTZDY1hTRTJnSGNMTmRXeHZiUUx3ZWZIRGo0T1hLTEUtemNZc3VDQ3U2dVJN?oc=5",
+        "source": "철도경제신문",
+        "time": "2026-12-15T08:19:40.000Z",
+        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-20T01:53:40.643Z",
+    "fetchedAt": "2026-12-20T02:29:49.885Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22248,10 +22248,10 @@
         "isToday": false
       },
       {
-        "title": "화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOFl3UVBzeUhNcWJMOHNndkZWNE96V29xV2I1VnJ4U3c4RHdmVHJlYjNYXzBmWTktOWl1MW1aTWYwWnM0YmVrQklPbXctazBGT2NjX0pJb21WaE12YW50T0R1dmhYSDBycVdhbA?oc=5",
-        "source": "저널25방송",
-        "time": "2026-12-18T05:46:31.000Z",
+        "title": "책과 AI의 만남... 화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdmt2VWtfTVNlazdkdksxQkRyVWxHR0x1bHVDSnhCZ2ZSLVRRZW9wQ2U0Sjk5ZjByNzhhaVlBN3JhRF94UUZVd1hDcjNSbV9jVFdETXh5N09wbnVSUTJ1azZ6bmJZOXhN?oc=5",
+        "source": "경기중앙신문",
+        "time": "2026-12-18T05:56:37.000Z",
         "isToday": false
       },
       {
