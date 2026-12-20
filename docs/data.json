@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:53:31.011Z",
+  "generatedAt": "2026-12-20T11:23:39.161Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-20",
-    "lastFetchedAt": "2026-12-20T10:53:15.199Z",
+    "lastFetchedAt": "2026-12-20T11:23:25.659Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 67,
-      "recent24h": 392,
-      "frequent": 37,
+      "realtime": 62,
+      "recent24h": 385,
+      "frequent": 28,
       "new": 17,
-      "fetchedAt": "2026-12-20T10:53:25.228Z"
+      "fetchedAt": "2026-12-20T11:23:32.046Z"
     },
     "prevDate": "2026-12-19",
     "rows": [
@@ -18269,10 +18269,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 70건에서 **92건까지 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 오늘은 7일 전보다 3건 줄어 12월 9일 고점(95건) 이후 소폭 조정되는 모습입니다. 25평은 6건 안팎에서 횡보하다 최근 **10건 수준으로 뛰어오른 뒤** 9건을 유지하고 있습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 1년 전(6억 5,300만 원) 대비 **약 2억 7,000만 원 높은 수준**이지만, 거래가 3건에 그쳐 층에 따라 8억 5,000만~9억 7,000만 원으로 편차가 커 평균이 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 92건으로 **꾸준히 늘어 90건대에 올라섰으며**, 매도 물량이 쌓이는 흐름으로 보입니다. 다만 12월 9일 95건을 고점으로 최근 7일간 3건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 6건 안팎에서 횡보하다 최근 3주 사이 **9~10건으로 늘어난** 상태입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높으며, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 **1년 전 무렵 6억 5,300만 원보다 크게 높은 수준**이지만, 거래는 그전 30일 6건에서 3건으로 줄었습니다. 두 평형 모두 거래 건수가 적고 같은 시기에도 8억 원대에서 9억 원대까지 층별 편차가 커, 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-20T10:53:30.684Z"
+      "generatedAt": "2026-12-20T11:23:38.019Z"
     },
     "history": [
       {
@@ -22119,7 +22119,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-20T10:23:34.753Z",
+    "fetchedAt": "2026-12-20T11:23:39.108Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22195,9 +22195,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-20T10:23:34.676Z",
+    "fetchedAt": "2026-12-20T11:23:39.159Z",
     "today": "2026-12-20",
     "items": [
+      {
+        "title": "화성 동탄 나루고교사거리 인근서 승용차 전소…탑승자 2명 대피",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ejhyaW9QRlpZY05yb2s2Zk5kRklHMVFVNWcxbU5Oclk1eGl0VmhxQ1Vma0FiMmpqRktsWmVHdDRfV2ExdktpamZvZEZNNEtBcUM3M3ZWN0NGU05mRzFtM3Z2T0VvWWdTb0c1TXN3?oc=5",
+        "source": "국제뉴스",
+        "time": "2026-12-20T10:55:50.000Z",
+        "isToday": true
+      },
       {
         "title": "화성동탄 도로서 차량에 불…인명피해 없어",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0S0xVSF9OTGxJZFMzYlV6a3YwNXRacjhsbF9KVUJJcHNkeDhQLWpEMGE0cVJCenpZdXo3SDg3b3NKS0hJd1FJQlRqb2ljU2hBd0E1M2JWVEpUdVFDUVYxbNIBeEFVX3lxTE1aZWhVYnlZREFncTZ0cXdrSUpkeVBlLTA0YnRILXVQT1lsd0dYVGJEYWRzeUU3TDlxd29HVjRHTVZqMGFwXzJyRGdkODA4QXUzbjhQa0hfdnVuSWhyRVMwaC1Wc3BFbXM4U3g1LWRnTGZSMXdBQkR4cQ?oc=5",
@@ -22259,13 +22266,6 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdmt2VWtfTVNlazdkdksxQkRyVWxHR0x1bHVDSnhCZ2ZSLVRRZW9wQ2U0Sjk5ZjByNzhhaVlBN3JhRF94UUZVd1hDcjNSbV9jVFdETXh5N09wbnVSUTJ1azZ6bmJZOXhN?oc=5",
         "source": "경기중앙신문",
         "time": "2026-12-18T05:56:37.000Z",
-        "isToday": false
-      },
-      {
-        "title": "김기현 화성시의원 “GTX-C 동탄역 연장, 사전타당성조사 서둘러야”",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KWlpFVjE5VWloZ0tobk5ieGs0STFQR2ExbGhWaUR6YUsyTjVDVTlJWmd6dFJSc0U5VHVRMG9aYkdXMmVsSVhfQXA3TGtZRHJ5ZHMwUkVoNThhU2VNbkM0djJB?oc=5",
-        "source": "경기뉴스광장",
-        "time": "2026-12-18T05:14:59.000Z",
         "isToday": false
       }
     ]
