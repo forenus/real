@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:53:49.230Z",
+  "generatedAt": "2026-12-20T03:23:59.368Z",
   "collectUrl": "https://rehabilitation-bottles-involves-tahoe.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-20",
-    "lastFetchedAt": "2026-12-20T02:53:23.526Z",
+    "lastFetchedAt": "2026-12-20T03:23:46.841Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 68,
-      "recent24h": 393,
-      "frequent": 37,
-      "new": 14,
-      "fetchedAt": "2026-12-20T02:53:42.954Z"
+      "realtime": 76,
+      "recent24h": 398,
+      "frequent": 40,
+      "new": 19,
+      "fetchedAt": "2026-12-20T03:23:52.333Z"
     },
     "prevDate": "2026-12-19",
     "rows": [
@@ -18269,10 +18269,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 70건에서 최근 95건까지 늘었다가 오늘 92건으로, **석 달 가까이 꾸준히 쌓이는 흐름**을 보이고 있습니다. 최근 일주일은 3건 줄어 증가세가 다소 주춤한 모습입니다. 25평은 6건 안팎에서 횡보하다 **최근 3주 사이 9~10건으로 늘어** 매도 물량이 다소 늘어난 것으로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 높고 **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평도 최근 30일 평균 9억 2,200만 원으로 **1년 전 6억 5,300만 원 대비 크게 오른 수준**이며, 직전 30일 9억 800만 원과 비슷합니다. 다만 최근 거래가 평형별 3건에 그쳐 층에 따라 평균이 크게 흔들릴 수 있습니다.",
+      "listing": "33평 매물은 최근 12주간 70건에서 92건으로 늘어 **매도 물량이 꾸준히 쌓이는 흐름**으로 보입니다. 다만 12월 9일 95건을 정점으로 7일 전보다 3건 줄어 증가세는 다소 주춤한 모습입니다. 25평은 6건 안팎에서 횡보하다 최근 **3주 사이 9~10건으로 늘어난 상태**입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, **1년 전 무렵 5억 5,100만 원보다 2억 원 넘게 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 2,200만 원으로 직전 30일(9억 800만 원)과 비슷하지만, **거래 건수가 6건에서 3건으로 줄었습니다**. 두 평형 모두 거래가 적어 층에 따라 평균이 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-20T02:53:48.863Z"
+      "generatedAt": "2026-12-20T03:23:57.815Z"
     },
     "history": [
       {
@@ -22119,7 +22119,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-20T02:29:49.054Z",
+    "fetchedAt": "2026-12-20T03:23:59.368Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22195,7 +22195,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-20T02:29:49.885Z",
+    "fetchedAt": "2026-12-20T03:23:59.350Z",
     "today": "2026-12-20",
     "items": [
       {
@@ -22234,13 +22234,6 @@
         "isToday": false
       },
       {
-        "title": "화성동탄중앙도서관에 디지털 체험공간 조성… 책과 AI 기술 접목",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QdEwwN0FZMVdDbGExdl83TzNzMlpCeHpXVHVOYl9kTFdQbFBzemt6a1l1ckE3OS1kYzc2NXo0NUJUdVEzOE1SSGhjdVdyaVQ5WE1fNENpR2hqOGdQT2NHVmFBMDFPSHhVY3hPM3BlTEbSAXRBVV95cUxNTmlXWnZUZUN4T1B6a1RlYzFMOXUyM1Ftc21GaktYR19MeHEyTnNFUkZHcGNYZXNVdU1DN0lSWXIwREhMMGRXTm8zOGFBOENOc19ZUXk0VGZXZkt5cWNPc2ZNNFczMnR0V1dVY3lSRi1GMkZheA?oc=5",
-        "source": "뉴스클레임",
-        "time": "2026-12-18T08:21:40.000Z",
-        "isToday": false
-      },
-      {
         "title": "화성시의회 \"GTX-C, 병점 넘어 동탄까지\"",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NYU9tem5YUG4teThQYlJTaGd4UVVYRnhwX1luWVRlYWI4SVZOX0o1R2VLdU5PMzY1ZFkzVE8xaWo2Q0YyM1Fqa0c1eVZLUXdSbFVyMENLWF9uTFY1UTFFVVlES0FRVzc1bC1uTF8yOTg?oc=5",
         "source": "SK브로드밴드 회사소개",
@@ -22266,6 +22259,13 @@
         "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQm9pTmJCcFVCR2lLQW1EVXVuRlVpZVBoc1JHRjNuV2ZLdDFYMzlFMHdTRllOVUVfNGM4enBUYTIzZkF2TndfRC13Tjc0NlpQU0tOOU1ZVVR1aEl3eVROWW55QkRXYVcyN3BWZTBidVU2SENjcXdNajZmeE1SbkZ1NlE5MVVhOE1kRjhVRzdEZjBLcndmX0gtQk8xMEtRUUtOYkxtaW0yYzdraE9EdlJjYzRTTEhmUkVGMGVsSnJBWW9SbzJkOFNsUzR1Sk1RWHYyLTdsYlZ2dnp1dmY3R01wX1JPY0RLcURnX3VxUlZOeS1mbjYyeXJCYkZ1Njd1Wkp0WlJYTExFbmQ0TEZ4dnhJZl83OU9EZnI2M1Z1V2gzSGVlNDA?oc=5",
         "source": "데일리안",
         "time": "2026-12-18T03:08:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "GTX-C 동탄역 연장하자면서…화성시는 아직 ‘검토 중’",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JS0ZHbnV4N0laa3EtNXJ5TkVqWUxOSjdreHZJYVVlS2NRUHp0X1IweEIwcE5uYmlQWnFBeGhpYzc1X2x1bDRXQjdQRHZpclpUTi1GR1dKVjNfVTFiekUyZzlDRHdtbzVGTmtKQmVB?oc=5",
+        "source": "아시아투데이",
+        "time": "2026-12-18T02:08:39.000Z",
         "isToday": false
       }
     ]
