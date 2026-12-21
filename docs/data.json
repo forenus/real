@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:06:34.129Z",
+  "generatedAt": "2026-12-21T01:35:58.910Z",
   "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-21",
-    "lastFetchedAt": "2026-12-21T01:06:10.180Z",
+    "lastFetchedAt": "2026-12-21T01:35:38.278Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 61,
-      "recent24h": 385,
-      "frequent": 38,
-      "new": 11,
-      "fetchedAt": "2026-12-21T01:06:17.446Z"
+      "realtime": 70,
+      "recent24h": 390,
+      "frequent": 44,
+      "new": 15,
+      "fetchedAt": "2026-12-21T01:35:52.363Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
@@ -18274,10 +18274,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 93건으로 최근 12주간 **71건에서 93건으로 꾸준히 증가**해 매도 물량이 쌓이는 흐름으로 보입니다. 다만 7일 전보다 2건 줄어 12월 9일 최고치(95건) 이후 소폭 주춤한 모습입니다. 25평은 9건으로 **5~7건 수준에서 최근 10건 안팎으로 늘어난** 상태이며, 30일 전보다 3건 많습니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균호가는 9억 9,800만 원으로 최근 실거래보다 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 최근 12주간 71건에서 93건으로 **꾸준히 늘어나는 흐름**으로, 매도 물량이 점차 쌓이는 모습으로 보입니다. 다만 최근 1주 사이 2건 줄어 30일 최고치(95건, 12월 9일) 부근에서 주춤하고 있습니다. 25평은 5~7건대에서 횡보하다 최근 **9~10건 수준으로 늘었고**, 오늘은 9건으로 30일 전보다 3건 많습니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로, 1년 전 무렵(5억 5,100만 원)보다 높은 수준이며 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 2건 평균 **9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높아졌지만**, 거래 건수가 7건에서 2건으로 줄어 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가는 9억 9,800만 원으로, 최근 실거래가보다 다소 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-21T01:06:23.313Z"
+      "generatedAt": "2026-12-21T01:35:57.880Z"
     },
     "history": [
       {
@@ -22131,7 +22131,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-21T00:35:29.222Z",
+    "fetchedAt": "2026-12-21T01:35:58.838Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22207,9 +22207,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-21T00:35:29.236Z",
+    "fetchedAt": "2026-12-21T01:35:58.909Z",
     "today": "2026-12-21",
     "items": [
+      {
+        "title": "화성 동탄 차량 화재, 추정과 확정 구분해 전해야",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bWYzWEFVSTJTWVp0cmt1X1dJcktkUGF0TFZHRW5jc1M3X25TeGN5WnR1ZHJLUnFXT0ZMSFRrUXR5UnE0NUhhM28xbw?oc=5",
+        "source": "뉴스8080",
+        "time": "2026-12-21T00:38:04.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄 나루고교사거리 인근서 승용차 전소…탑승자 2명 대피",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ejhyaW9QRlpZY05yb2s2Zk5kRklHMVFVNWcxbU5Oclk1eGl0VmhxQ1Vma0FiMmpqRktsWmVHdDRfV2ExdktpamZvZEZNNEtBcUM3M3ZWN0NGU05mRzFtM3Z2T0VvWWdTb0c1TXN3?oc=5",
@@ -22233,8 +22240,8 @@
       },
       {
         "title": "“잠깐의 흡연, 모두의 건강을 위협”...화성시 동탄구보건소, 동탄역 인근 금연 캠페인 펼쳐",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QVUlMMWg0dk9MRFludEp2Wm05eXFWUFZXMWktb2xFZm40Mk9WTzlMb28xcWxTN1cyRklrNUpHd3JnSkd4VVMtNjB3?oc=5",
-        "source": "경기평화신문",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OamZKMVQ1UkVSUDBRS1VnaE5WTmJ5VDZYelpGQlRnZzBfSlFoaWgwNmF3ZTRsdTBuWXV6MnVrdzdZakx6cXhj?oc=5",
+        "source": "경기인터넷신문",
         "time": "2026-12-20T01:11:00.000Z",
         "isToday": false
       },
@@ -22271,13 +22278,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NYU9tem5YUG4teThQYlJTaGd4UVVYRnhwX1luWVRlYWI4SVZOX0o1R2VLdU5PMzY1ZFkzVE8xaWo2Q0YyM1Fqa0c1eVZLUXdSbFVyMENLWF9uTFY1UTFFVVlES0FRVzc1bC1uTF8yOTg?oc=5",
         "source": "SK브로드밴드 회사소개",
         "time": "2026-12-18T06:11:56.000Z",
-        "isToday": false
-      },
-      {
-        "title": "책과 AI의 만남... 화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdmt2VWtfTVNlazdkdksxQkRyVWxHR0x1bHVDSnhCZ2ZSLVRRZW9wQ2U0Sjk5ZjByNzhhaVlBN3JhRF94UUZVd1hDcjNSbV9jVFdETXh5N09wbnVSUTJ1azZ6bmJZOXhN?oc=5",
-        "source": "경기중앙신문",
-        "time": "2026-12-18T05:56:37.000Z",
         "isToday": false
       }
     ]
