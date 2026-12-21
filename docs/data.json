@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:35:59.549Z",
+  "generatedAt": "2026-12-21T04:06:20.810Z",
   "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-21",
-    "lastFetchedAt": "2026-12-21T03:35:40.942Z",
+    "lastFetchedAt": "2026-12-21T04:06:02.719Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 88,
-      "recent24h": 383,
-      "frequent": 50,
-      "new": 24,
-      "fetchedAt": "2026-12-21T03:35:51.469Z"
+      "realtime": 91,
+      "recent24h": 387,
+      "frequent": 49,
+      "new": 26,
+      "fetchedAt": "2026-12-21T04:06:13.633Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
@@ -18274,10 +18274,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 오늘 93건으로, 최근 12주 동안 **71건에서 93건으로 꾸준히 늘어** 매도 물량이 쌓이고 있는 것으로 보입니다. 다만 7일 전보다 2건 줄었고 30일 최고치인 95건(12월 9일) 근처에서 횡보하는 모습입니다. 25평은 9건으로, 12주 중 대부분 5~7건 수준이었다가 **최근 3주 사이 9~10건으로 올라선** 점이 눈에 띕니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원에 비해 **약 2억 1,700만 원 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가 9억 9,800만 원은 역대 최고 거래가 10억 원(10월 28일)에 근접한 수준입니다.",
+      "listing": "33평 매물은 오늘 93건으로, 최근 12주간 **71건에서 93건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 다만 7일 전보다 2건 줄어 30일 최고치(95건, 12월 9일) 부근에서 소폭 주춤하는 모습입니다. 25평은 9건으로 5~7건 수준에 머물다 최근 3주 사이 **10건 안팎으로 올라선** 상태입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만원으로, 1년 전 무렵(5억 5,100만원)보다 크게 올랐고 12월 5일 **7억 9,500만원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만원으로 그전 30일(8억 9,900만원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있는 점은 감안할 필요가 있습니다. 1년 전 무렵 26건 평균 6억 5,200만원과 비교하면 가격 수준은 높아졌으나 거래는 뜸해진 모습입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-21T03:35:57.792Z"
+      "generatedAt": "2026-12-21T04:06:19.538Z"
     },
     "history": [
       {
@@ -19382,6 +19382,38 @@
         },
         {
           "before": {
+            "no": "2668875952",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "중/15",
+            "dir": "남동향",
+            "confirm": "20261218",
+            "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
+            "bldg": "480동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 48,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669406953",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "중/15",
+            "dir": "남동향",
+            "confirm": "20261221",
+            "desc": "전자계약가능 84A 남동향 에어컨3 중문 빌트인 식세기와 정수기 ",
+            "bldg": "480동",
+            "realtor": "포레탑공인중개사사무소",
+            "firstSeen": "2026-11-02",
+            "days": 49,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
             "no": "2668865636",
             "pyeong": 33,
             "excl": 84,
@@ -20034,16 +20066,16 @@
           "beforeStart": false
         },
         {
-          "no": "2668875952",
+          "no": "2669406953",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "중/15",
           "dir": "남동향",
-          "confirm": "20261218",
-          "desc": "84A,시에3대,숲세권 주인거주,식세기등,중문등,입주2월협의",
+          "confirm": "20261221",
+          "desc": "전자계약가능 84A 남동향 에어컨3 중문 빌트인 식세기와 정수기 ",
           "bldg": "480동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "포레탑공인중개사사무소",
           "firstSeen": "2026-11-02",
           "days": 49,
           "beforeStart": false
@@ -22259,7 +22291,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-21T03:35:59.548Z",
+    "fetchedAt": "2026-12-21T04:06:20.790Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22335,7 +22367,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-21T03:35:59.307Z",
+    "fetchedAt": "2026-12-21T04:06:20.809Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22375,8 +22407,8 @@
       },
       {
         "title": "“잠깐의 흡연, 모두의 건강을 위협”...화성시 동탄구보건소, 동탄역 인근 금연 캠페인 펼쳐",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QVUlMMWg0dk9MRFludEp2Wm05eXFWUFZXMWktb2xFZm40Mk9WTzlMb28xcWxTN1cyRklrNUpHd3JnSkd4VVMtNjB3?oc=5",
-        "source": "경기평화신문",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZSG5Ea0NLX29NT0RKYkFBQjZhS0x2UFNiLWlNNzBYUHp3bFdIMW9qeGRJczZjZGVpckxYZUNDa1g0UjhWMHFJZkp3?oc=5",
+        "source": "미디어투데이",
         "time": "2026-12-20T01:11:00.000Z",
         "isToday": false
       },
