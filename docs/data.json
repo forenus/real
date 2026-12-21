@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:05:55.493Z",
+  "generatedAt": "2026-12-21T03:35:59.549Z",
   "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-21",
-    "lastFetchedAt": "2026-12-21T03:05:42.964Z",
+    "lastFetchedAt": "2026-12-21T03:35:40.942Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 91,
-      "recent24h": 385,
-      "frequent": 54,
-      "new": 23,
-      "fetchedAt": "2026-12-21T03:05:49.244Z"
+      "realtime": 88,
+      "recent24h": 383,
+      "frequent": 50,
+      "new": 24,
+      "fetchedAt": "2026-12-21T03:35:51.469Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
@@ -18274,10 +18274,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 **최근 12주간 71건에서 93건으로 꾸준히 늘어** 30일 전보다 4건 많고, 9일 95건 고점 이후로는 소폭 줄어든 모습입니다. 25평은 9건으로 30일 전보다 3건 늘었으며, 주간 흐름상 5~7건대에서 **최근 3주 9~10건으로 올라선** 상태입니다. 두 평형 모두 매도 물량이 다소 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만 거래가 2건에 그쳐 평균이 크게 흔들릴 수 있습니다. 두 평형 모두 **1년 전 무렵(25평 5억 5,100만 원, 33평 6억 5,200만 원)보다 크게 오른** 수준이며, 33평 거래는 11월 27일 이후 확인되지 않습니다.",
+      "listing": "33평 매물은 오늘 93건으로, 최근 12주 동안 **71건에서 93건으로 꾸준히 늘어** 매도 물량이 쌓이고 있는 것으로 보입니다. 다만 7일 전보다 2건 줄었고 30일 최고치인 95건(12월 9일) 근처에서 횡보하는 모습입니다. 25평은 9건으로, 12주 중 대부분 5~7건 수준이었다가 **최근 3주 사이 9~10건으로 올라선** 점이 눈에 띕니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원에 비해 **약 2억 1,700만 원 높은 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가 9억 9,800만 원은 역대 최고 거래가 10억 원(10월 28일)에 근접한 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-21T03:05:55.035Z"
+      "generatedAt": "2026-12-21T03:35:57.792Z"
     },
     "history": [
       {
@@ -22259,7 +22259,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-21T02:36:39.347Z",
+    "fetchedAt": "2026-12-21T03:35:59.548Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22335,9 +22335,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-21T02:36:39.391Z",
+    "fetchedAt": "2026-12-21T03:35:59.307Z",
     "today": "2026-12-21",
     "items": [
+      {
+        "title": "[단독] 만취 30대 여성 몰던 차량, 동탄역 인근 상가 돌진…면허취소 수치",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iNGx1WEpfdHlDR2FzY3hyQW1hdnlOcW53RWJZcktJbGpsTV9paHNrWEJhZlJVWWNjdFJhMzhINGRudHZQcF9lTUZiZTJJSGFZVWJjOEtB?oc=5",
+        "source": "뉴스1",
+        "time": "2026-12-21T03:10:39.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄 차량 화재, 추정과 확정 구분해 전해야",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bWYzWEFVSTJTWVp0cmt1X1dJcktkUGF0TFZHRW5jc1M3X25TeGN5WnR1ZHJLUnFXT0ZMSFRrUXR5UnE0NUhhM28xbw?oc=5",
@@ -22399,13 +22406,6 @@
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTXFpVHptMFQtRmMzNnVUeDcxbHg0VDhZNnVDdlJSUzA3WDVmZUJTalc1ZElRZlJmWTd3YjBBRDlJaVJqWXVmdEdnNGxqc2V2QjBYU1hkU3pGdjZnVWZZRmYwcFFBalRLV2FNQXltZjhFcElWLXZoWXAzVE5jQnUyMg?oc=5",
         "source": "동아일보",
         "time": "2026-12-18T19:40:19.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성시의회 \"GTX-C, 병점 넘어 동탄까지\"",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NYU9tem5YUG4teThQYlJTaGd4UVVYRnhwX1luWVRlYWI4SVZOX0o1R2VLdU5PMzY1ZFkzVE8xaWo2Q0YyM1Fqa0c1eVZLUXdSbFVyMENLWF9uTFY1UTFFVVlES0FRVzc1bC1uTF8yOTg?oc=5",
-        "source": "SK브로드밴드 회사소개",
-        "time": "2026-12-18T06:11:56.000Z",
         "isToday": false
       }
     ]
