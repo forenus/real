@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T23:30:57.952Z",
-  "collectUrl": "https://habits-joe-meet-tires.trycloudflare.com",
+  "generatedAt": "2026-12-21T00:04:57.657Z",
+  "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15876,11 +15876,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 32,
+      "realtime": 31,
       "recent24h": 379,
       "frequent": 17,
       "new": 8,
-      "fetchedAt": "2026-12-20T23:30:51.990Z"
+      "fetchedAt": "2026-12-20T23:57:29.061Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
@@ -22067,7 +22067,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-20T23:00:30.706Z",
+    "fetchedAt": "2026-12-21T00:04:57.605Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22143,7 +22143,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-20T23:00:30.685Z",
+    "fetchedAt": "2026-12-21T00:04:57.651Z",
     "today": "2026-12-21",
     "items": [
       {
