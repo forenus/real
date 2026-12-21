@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T06:35:41.727Z",
-  "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
+  "generatedAt": "2026-12-21T06:49:45.767Z",
+  "collectUrl": "",
   "state": {
     "complexNo": "110837",
     "complexName": "동탄역포레너스",
@@ -15876,11 +15876,11 @@
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 81,
-      "recent24h": 383,
+      "realtime": 80,
+      "recent24h": 384,
       "frequent": 37,
       "new": 29,
-      "fetchedAt": "2026-12-21T06:35:34.072Z"
+      "fetchedAt": "2026-12-21T06:38:10.482Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
