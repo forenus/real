@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:06:11.719Z",
+  "generatedAt": "2026-12-21T05:36:25.452Z",
   "collectUrl": "https://bug-sporting-speaker-honors.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-21",
-    "lastFetchedAt": "2026-12-21T05:05:49.814Z",
+    "lastFetchedAt": "2026-12-21T05:36:02.061Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 80,
-      "recent24h": 378,
-      "frequent": 43,
+      "realtime": 75,
+      "recent24h": 377,
+      "frequent": 39,
       "new": 22,
-      "fetchedAt": "2026-12-21T05:06:02.538Z"
+      "fetchedAt": "2026-12-21T05:36:14.949Z"
     },
     "prevDate": "2026-12-20",
     "rows": [
@@ -18274,10 +18274,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주간 71건에서 94건으로 꾸준히 늘어 **12주 새 약 23건 증가**했으며, 30일 전보다 5건 많은 수준입니다. 다만 최근 3주는 92~95건 사이에서 머물러 증가세가 다소 둔해진 모습입니다. 25평은 5~7건대에서 횡보하다 **최근 3주 9~10건으로 늘어**, 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 크게 올랐고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 직전 30일보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평은 11월 27일 이후 거래가 없고, 평균 호가 9억 9,700만 원은 최근 실거래보다 다소 높게 형성돼 있습니다.",
+      "listing": "33평 매물은 오늘 94건으로, 최근 12주 동안 **71건에서 94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 다만 30일 최고치는 95건(12월 9일)이었고 7일 전보다는 1건 줄어 최근에는 증가세가 다소 주춤한 모습입니다. 25평은 오늘 9건으로 5~7건 수준을 유지하다 **최근 3주 사이 9~10건으로 늘어난** 상태입니다.",
+      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로, 1년 전 무렵(5억 5,100만 원)보다 크게 높고 12월 5일에는 **역대 최고인 7억 9,500만 원**에 거래됐습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 올랐지만, 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 거래 건수가 **1년 전 무렵 26건에서 최근 30일 2건으로 줄어든** 점도 눈에 띕니다.",
       "source": "ai",
-      "generatedAt": "2026-12-21T05:06:09.980Z"
+      "generatedAt": "2026-12-21T05:36:22.885Z"
     },
     "history": [
       {
@@ -19379,16 +19379,16 @@
             "beforeStart": false
           },
           "after": {
-            "no": "2669430576",
+            "no": "2669445143",
             "pyeong": 33,
             "excl": 84,
             "price": "9억 3,000",
             "floor": "4/25",
             "dir": "남서향",
             "confirm": "20261221",
-            "desc": "전세39900만원승계조건.,28.1월입주가능,단지조경뷰",
+            "desc": "84A 전세39900만원승계 28년1월입주가능 ",
             "bldg": "471동",
-            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "realtor": "아이공인중개사사무소",
             "firstSeen": "2026-12-16",
             "days": 5,
             "beforeStart": false
@@ -19790,16 +19790,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669430576",
+          "no": "2669445143",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 3,000",
           "floor": "4/25",
           "dir": "남서향",
           "confirm": "20261221",
-          "desc": "전세39900만원승계조건.,28.1월입주가능,단지조경뷰",
+          "desc": "84A 전세39900만원승계 28년1월입주가능 ",
           "bldg": "471동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
+          "realtor": "아이공인중개사사무소",
           "firstSeen": "2026-12-16",
           "days": 5,
           "beforeStart": false
@@ -20975,21 +20975,6 @@
           "beforeStart": true
         },
         {
-          "no": "2669007280",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "10억 7,000",
-          "floor": "25/25",
-          "dir": "남동향",
-          "confirm": "20261218",
-          "desc": "입주협의, 탁트인 시원한 힐링 산뷰, 주인거주, 숲세권",
-          "bldg": "471동",
-          "realtor": "예스포레너스공인중개사사무소",
-          "firstSeen": "2026-06-14",
-          "days": 190,
-          "beforeStart": true
-        },
-        {
           "no": "2669007167",
           "pyeong": 33,
           "excl": 84,
@@ -20999,6 +20984,21 @@
           "confirm": "20261218",
           "desc": "투자추천, 84A, 전면 탁트인 예쁜 치동천뷰, 전세안고, 로얄동호수",
           "bldg": "486동",
+          "realtor": "예스포레너스공인중개사사무소",
+          "firstSeen": "2026-06-14",
+          "days": 190,
+          "beforeStart": true
+        },
+        {
+          "no": "2669007280",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "10억 7,000",
+          "floor": "25/25",
+          "dir": "남동향",
+          "confirm": "20261218",
+          "desc": "입주협의, 탁트인 시원한 힐링 산뷰, 주인거주, 숲세권",
+          "bldg": "471동",
           "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-06-14",
           "days": 190,
@@ -22480,7 +22480,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-21T05:06:11.718Z",
+    "fetchedAt": "2026-12-21T05:36:25.423Z",
     "today": "2026-12-21",
     "items": [
       {
@@ -22495,6 +22495,13 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiX1RiMlNiSXRUeXdfSjJZWjB6Y0VNY1hHYk1icFZLLVdOZWlGYW5QckY3M0lGTlZjTVZ1Q282cjdmWHlqeDdHUzlFV1V5cWNCN1A0c21XZ29sT3Y4eUE?oc=5",
         "source": "YTN",
         "time": "2026-12-16T04:41:00.000Z",
+        "isToday": false
+      },
+      {
+        "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최… 2027년 하반기 본공사 착공 목표 > 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kWHF3d1ZTQ2VFME5DaG1SdTdEVXdJUHNwdzA1YzA0NVhleGZrTVVDWEF2R0Qxb0E5bUNkRDRJSVU4clAyb09Mc2hzd2x1cDN3T05oYzFzTF8wSk84X2sxNGViTmQwVEZWSHNiLVJGSTZfUQ?oc=5",
+        "source": "ghumannews.co.kr",
+        "time": "2026-12-16T03:42:48.000Z",
         "isToday": false
       },
       {
@@ -22545,18 +22552,11 @@
         "source": "뉴스클레임",
         "time": "2026-12-15T08:32:16.000Z",
         "isToday": false
-      },
-      {
-        "title": "정명근 화성시장, 동탄트램 1단계 본공사 내년 하반기 착공 추진",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIcUNER1hxM0RwRDJCUFZRS3hhWjhILWxmb1BXNDZyV2NKSm01bm81SGlKUGNKZHJQU3lMUkZmV2JHODVQYWVkNHhRZE9sUXJJVU1CX1pQOGgwR1pjNE9CbXoyTFdpc3hzUVNXSEgteFZWMFBWUjFZeWpRRjI?oc=5",
-        "source": "비욘드포스트",
-        "time": "2026-12-15T08:21:33.000Z",
-        "isToday": false
       }
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-21T05:06:11.665Z",
+    "fetchedAt": "2026-12-21T05:36:25.452Z",
     "today": "2026-12-21",
     "items": [
       {
