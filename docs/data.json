@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:06:15.208Z",
+  "generatedAt": "2026-12-22T15:35:47.267Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-22T15:05:51.338Z",
+    "lastFetchedAt": "2026-12-22T15:35:31.894Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 86,
-      "recent24h": 545,
-      "frequent": 44,
-      "new": 25,
-      "fetchedAt": "2026-12-22T15:06:01.848Z"
+      "realtime": 79,
+      "recent24h": 546,
+      "frequent": 39,
+      "new": 22,
+      "fetchedAt": "2026-12-22T15:35:40.685Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 71건에서 오늘 94건으로 **꾸준히 늘어 90건대에 머물고** 있어, 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 3주는 94~95건에서 큰 변동 없이 횡보하고 있습니다. 25평은 5~6건 수준이던 매물이 4주 전 **10건으로 늘어난 뒤** 오늘 9건으로 소폭 줄었습니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 높고, 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 2건 평균 9억 5,800만 원으로 그전 30일 8억 9,900만 원보다 올랐으나, 거래가 **7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 마지막 거래는 11월 27일로, 이후 한 달 가까이 신고된 거래가 없습니다.",
+      "listing": "33평 매물은 12주 전 71건에서 꾸준히 늘어 **오늘 94건으로 30일 전보다 5건 많은** 수준이며, 최근 몇 주는 94~95건 부근에서 횡보하고 있습니다. 25평은 9건으로 물량 자체는 적지만, 5~6건대에 머물다 최근 4주 사이 **10건 안팎으로 늘어난** 모습입니다. 두 평형 모두 매도 물량이 이전보다 쌓여 있는 상태로 보입니다.",
+      "real": "33평은 최근 30일 2건 평균 9억 5,800으로 그전 30일(7건, 8억 9,900)보다 높고, **1년 전 무렵 평균 6억 5,400과 비교하면 3억 원가량 오른** 수준입니다. 25평도 최근 30일 3건 평균 7억 6,800으로 1년 전 5억 5,100보다 높으며, 12월 5일 **7억 9,500으로 역대 최고가**를 기록했습니다. 다만 최근 거래가 2~3건에 불과해 평균은 층수 등에 따라 크게 흔들릴 수 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-22T15:06:14.100Z"
+      "generatedAt": "2026-12-22T15:35:46.181Z"
     },
     "history": [
       {
@@ -22245,15 +22245,15 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-22T14:36:14.448Z",
-    "today": "2026-12-22",
+    "fetchedAt": "2026-12-22T15:35:47.266Z",
+    "today": "2026-12-23",
     "items": [
       {
         "title": "화성동탄중앙도서관 책과 AI의 만남 공간",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TLTFCOVlVRWdLSXJwLXZZckJUYWc3dW95aUlVazhFdWRzeTZ4WU85MHZKai04UW1YaE1VNF91STBRZkJzVl9WakZzWm9oejFCeVhmcW5hOXFPVjlpaXlRaWFfb2ZhcGZkMVE?oc=5",
         "source": "경기도민일보 미디어",
         "time": "2026-12-22T00:55:21.000Z",
-        "isToday": true
+        "isToday": false
       },
       {
         "title": "화성 동탄역 인근서 음주운전 차량 상가 돌진...30대 여성 입건",
