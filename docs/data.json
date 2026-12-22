@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:35:45.133Z",
+  "generatedAt": "2026-12-22T11:06:00.282Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-22",
-    "lastFetchedAt": "2026-12-22T10:35:27.461Z",
+    "lastFetchedAt": "2026-12-22T11:05:29.510Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 82,
-      "recent24h": 518,
-      "frequent": 53,
-      "new": 15,
-      "fetchedAt": "2026-12-22T10:35:38.259Z"
+      "realtime": 86,
+      "recent24h": 513,
+      "frequent": 56,
+      "new": 17,
+      "fetchedAt": "2026-12-22T11:05:52.752Z"
     },
     "prevDate": "2026-12-21",
     "rows": [
@@ -18287,10 +18287,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 71건에서 94건으로 꾸준히 늘어 **12주간 약 23건 증가**했고, 30일 전보다도 5건 많아 매도 물량이 쌓이는 흐름으로 보입니다. 25평은 5~7건대에 머물다 최근 3주 **9~10건 수준으로 올라선** 모습입니다. 두 평형 모두 최근 일주일은 1건씩 줄어 증가세가 다소 주춤한 상태입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 높고, 1년 전 무렵 5억 5,100만 원과 비교하면 **약 2억 원 이상 오른 수준**이며 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만 **거래가 2건에 그쳐** 평균이 크게 흔들릴 수 있습니다. 33평 거래는 11월 27일 이후 없고 평균호가 9억 9,600만 원과는 차이가 있어 이후 체결가를 함께 지켜볼 필요가 있어 보입니다.",
+      "listing": "33평 매물은 최근 12주간 71건에서 94건으로 **꾸준히 증가하는 흐름**이며, 30일 전보다 5건 많지만 최근 일주일은 95건 안팎에서 횡보하고 있습니다. 25평은 5~7건대를 유지하다 최근 3주 사이 **9~10건으로 늘어난 모습**입니다. 두 평형 모두 매도 물량이 점차 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 높고, 12월 5일 **7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 올랐지만, **거래가 2건에 그쳐** 평균이 크게 흔들릴 수 있습니다. 33평 실거래는 11월 27일 이후 없어 거래 공백이 이어지고 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-22T10:35:44.291Z"
+      "generatedAt": "2026-12-22T11:05:58.535Z"
     },
     "history": [
       {
@@ -22626,7 +22626,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-22T10:06:13.561Z",
+    "fetchedAt": "2026-12-22T11:05:59.750Z",
     "today": "2026-12-22",
     "items": [
       {
@@ -22702,79 +22702,8 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-22T10:06:13.578Z",
+    "fetchedAt": "2026-12-22T11:06:00.281Z",
     "today": "2026-12-22",
-    "items": [
-      {
-        "title": "화성동탄중앙도서관 책과 AI의 만남 공간",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TLTFCOVlVRWdLSXJwLXZZckJUYWc3dW95aUlVazhFdWRzeTZ4WU85MHZKai04UW1YaE1VNF91STBRZkJzVl9WakZzWm9oejFCeVhmcW5hOXFPVjlpaXlRaWFfb2ZhcGZkMVE?oc=5",
-        "source": "경기도민일보 미디어",
-        "time": "2026-12-22T00:55:21.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성 동탄역 인근서 음주운전 차량 상가 돌진...30대 여성 입건",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zc0V4Tjd3RklrYUJzOVhva3lGdWZvWUJyUTNHYzdGRXR3Tl9pNjkyT0wwU0JOdUQyTjV1RFZCSjJXRG1ORzdMbU5NelFfUTU4S09tUm05UUdnX3NNU3B1TU5QWDJmeS14VzJIMEpHTQ?oc=5",
-        "source": "기호일보",
-        "time": "2026-12-21T06:19:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄역 인근서 ‘쾅’…만취 30대 여성이 몰던 승용차, 상가로 돌진",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdGtoaDRhT2RTNFhmcENFNHNrbnpKWWpfUWo3WlhFOFhVWU95eWUxNHJXRnVCYVBzRGZ5UnVHU2ZhTHNjRmdFYXdfcVQzdm8tbHNqWlF3?oc=5",
-        "source": "위키트리",
-        "time": "2026-12-21T05:48:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "동탄역 인근 오피스텔 상가 돌진 30대 여성 입건…면허 취소 수준 음주운전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZ0ozbkM3dElnaVpYWGE2Qjc3b2RyVnB6NXVLU2NNM18tUnhsMFdrQUZLUDU5dFR3aVh4Zi1Oc3MwODNfRERNbTVUZzV0YndPLVJfOHYyUmdTMzg?oc=5",
-        "source": "경기일보",
-        "time": "2026-12-21T05:41:37.000Z",
-        "isToday": false
-      },
-      {
-        "title": "만취 30대 여성 차량 몰다가 건물로 돌진…동탄역 인근",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOdIBeEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOQ?oc=5",
-        "source": "뉴시스",
-        "time": "2026-12-21T04:27:48.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[단독] 만취 30대 여성 몰던 차량, 동탄역 인근 상가 돌진…면허취소 수치",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iNGx1WEpfdHlDR2FzY3hyQW1hdnlOcW53RWJZcktJbGpsTV9paHNrWEJhZlJVWWNjdFJhMzhINGRudHZQcF9lTUZiZTJJSGFZVWJjOEtB?oc=5",
-        "source": "뉴스1",
-        "time": "2026-12-21T03:10:39.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 차량 화재, 추정과 확정 구분해 전해야",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bWYzWEFVSTJTWVp0cmt1X1dJcktkUGF0TFZHRW5jc1M3X25TeGN5WnR1ZHJLUnFXT0ZMSFRrUXR5UnE0NUhhM28xbw?oc=5",
-        "source": "뉴스8080",
-        "time": "2026-12-21T00:38:04.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 나루고교사거리 인근서 승용차 전소…탑승자 2명 대피",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ejhyaW9QRlpZY05yb2s2Zk5kRklHMVFVNWcxbU5Oclk1eGl0VmhxQ1Vma0FiMmpqRktsWmVHdDRfV2ExdktpamZvZEZNNEtBcUM3M3ZWN0NGU05mRzFtM3Z2T0VvWWdTb0c1TXN3?oc=5",
-        "source": "국제뉴스",
-        "time": "2026-12-20T10:55:50.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구서 차량 블랙박스 배터리서 불…차량 전소",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95TTk4NzFqN3NYTjlDTGtEU041b2NmTHNFRWs1SmRKLUEweW1WWTJ5bE94Yi1ZRWMyQmllOXBncEpyclN5eVN1b29kaU5lSzRCRmNQR21aWEZKLVk?oc=5",
-        "source": "KBS 뉴스",
-        "time": "2026-12-20T10:16:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄 도로서 차량에 불…인명피해 없어",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0S0xVSF9OTGxJZFMzYlV6a3YwNXRacjhsbF9KVUJJcHNkeDhQLWpEMGE0cVJCenpZdXo3SDg3b3NKS0hJd1FJQlRqb2ljU2hBd0E1M2JWVEpUdVFDUVYxbNIBeEFVX3lxTE1aZWhVYnlZREFncTZ0cXdrSUpkeVBlLTA0YnRILXVQT1lsd0dYVGJEYWRzeUU3TDlxd29HVjRHTVZqMGFwXzJyRGdkODA4QXUzbjhQa0hfdnVuSWhyRVMwaC1Wc3BFbXM4U3g1LWRnTGZSMXdBQkR4cQ?oc=5",
-        "source": "뉴시스",
-        "time": "2026-12-20T08:59:42.000Z",
-        "isToday": false
-      }
-    ]
+    "items": []
   }
 }
