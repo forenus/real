@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:05:38.116Z",
+  "generatedAt": "2026-12-22T18:35:40.163Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-22T18:05:22.471Z",
+    "lastFetchedAt": "2026-12-22T18:35:26.081Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 31,
+      "realtime": 23,
       "recent24h": 546,
-      "frequent": 15,
-      "new": 11,
-      "fetchedAt": "2026-12-22T18:05:31.666Z"
+      "frequent": 11,
+      "new": 7,
+      "fetchedAt": "2026-12-22T18:35:34.580Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 71건에서 꾸준히 늘어 **현재 94건으로 30일 전보다 5건 증가**했고, 최근 2주는 94건에서 횡보하고 있습니다. 25평은 5~6건 수준에서 4주 전 10건으로 뛴 뒤 **9건 안팎에서 유지**되고 있습니다. 두 평형 모두 매도 물량이 다소 쌓인 상태로 보입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800으로 **1년 전 무렵(5억 5,100)보다 2억 원 넘게 높고**, 12월 5일 7억 9,500에 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 5,800으로 직전 30일(8억 9,900)보다 올랐지만 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 거래 건수가 **1년 전 28건에서 최근 2건으로 줄어** 거래가 뜸해진 흐름으로 보입니다.",
+      "listing": "33평 매물은 12주 전 71건에서 꾸준히 늘어 **현재 94건으로 30일 전보다 5건 증가**했으며, 최근 2주는 94건에서 횡보하고 있습니다. 25평은 5~6건 수준에 머물다 최근 4주 사이 **9~10건으로 늘어난 상태**입니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건, **평균 7억 6,800만 원**으로 1년 전 무렵(5억 5,100만 원)보다 크게 올랐고, 12월 5일 7억 9,500만 원으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 2건에 그쳐** 평균이 크게 흔들릴 수 있습니다. 33평 거래는 11월 27일 이후 확인되지 않습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-22T18:05:36.945Z"
+      "generatedAt": "2026-12-22T18:35:39.191Z"
     },
     "history": [
       {
@@ -22169,7 +22169,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-22T18:05:38.113Z",
+    "fetchedAt": "2026-12-22T18:35:40.134Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22245,7 +22245,7 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-22T18:05:38.115Z",
+    "fetchedAt": "2026-12-22T18:35:40.162Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22285,7 +22285,7 @@
       },
       {
         "title": "만취 30대 여성 차량 몰다가 건물로 돌진…동탄역 인근",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOdIBeEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZGwyb3FvX3BmN18temwwZGlIeV9zMk9pUloxVGROZjVLMzMxR0xKLU9idW9LbkpZRXprRXhUVzhiVGJ2dEwxS0dnMGFXY19DWkpXcFJLdFlvTGlIOGFLRtIBeEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOQ?oc=5",
         "source": "뉴시스",
         "time": "2026-12-21T04:27:48.000Z",
         "isToday": false
