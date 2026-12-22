@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:35:40.460Z",
+  "generatedAt": "2026-12-22T01:05:38.723Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15872,15 +15872,15 @@
       ]
     },
     "todayDate": "2026-12-22",
-    "lastFetchedAt": "2026-12-22T00:35:25.040Z",
+    "lastFetchedAt": "2026-12-22T01:05:26.113Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 46,
-      "recent24h": 396,
-      "frequent": 35,
-      "new": 4,
-      "fetchedAt": "2026-12-22T00:35:34.458Z"
+      "realtime": 71,
+      "recent24h": 413,
+      "frequent": 55,
+      "new": 6,
+      "fetchedAt": "2026-12-22T01:05:32.521Z"
     },
     "prevDate": "2026-12-21",
     "rows": [
@@ -18287,10 +18287,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 71건에서 94건으로 늘어 **꾸준한 증가 흐름**을 보였고, 30일 전보다 5건 많은 수준입니다. 다만 최근 1주는 95건 고점 이후 94건으로 소폭 줄어 증가세가 주춤한 모습입니다. 25평은 **12주 전 7건에서 최근 9~10건**으로 늘어 매도 물량이 다소 쌓이는 신호로 보입니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800으로 직전 30일(7억 5,000)보다 올랐고, 1년 전 무렵 5억 5,100과 비교하면 **약 2억 원 높은 수준**입니다. 33평은 최근 30일 평균이 **9억 5,800으로 직전 30일 대비 약 6,000만 원 상승**했지만, 거래가 2건에 그쳐 평균이 크게 흔들릴 수 있습니다. 33평은 11월 27일 이후 실거래가 확인되지 않아 매물 증가와 함께 거래 흐름을 지켜볼 필요가 있어 보입니다.",
+      "listing": "33평 매물은 최근 12주 동안 71건에서 94건으로 **꾸준히 늘어 30일 전보다 5건 많은 수준**이며, 최근 일주일은 94~95건에서 횡보하고 있습니다. 25평은 5~7건대를 유지하다 12월 초 10건까지 늘었고, 현재 9건으로 30일 전보다 3건 많습니다. 두 평형 모두 매도 물량이 다소 쌓인 상태로 보입니다.",
+      "real": "33평 최근 30일 평균은 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높고, **1년 전 무렵 6억 5,200만 원 대비 크게 오른 수준**입니다. 다만 최근 30일 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 25평도 최근 30일 평균 7억 6,800만 원으로, 12월 5일 **7억 9,500만 원에 역대 최고가**가 나왔습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-22T00:35:40.210Z"
+      "generatedAt": "2026-12-22T01:05:37.451Z"
     },
     "history": [
       {
@@ -19032,7 +19032,40 @@
       "pyeong": 25,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2669008641",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261218",
+            "desc": "주출입구인접 로얄동, 입주별도협의가, 강마루,동간거리 넓고 일조권 아주굿",
+            "bldg": "478동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 96,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669571139",
+            "pyeong": 25,
+            "excl": 60,
+            "price": "8억 1,000",
+            "floor": "5/15",
+            "dir": "남서향",
+            "confirm": "20261222",
+            "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
+            "bldg": "478동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-09-16",
+            "days": 97,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2669120021",
@@ -19140,16 +19173,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669008641",
+          "no": "2669571139",
           "pyeong": 25,
           "excl": 60,
           "price": "8억 1,000",
           "floor": "5/15",
           "dir": "남서향",
-          "confirm": "20261218",
-          "desc": "주출입구인접 로얄동, 입주별도협의가, 강마루,동간거리 넓고 일조권 아주굿",
+          "confirm": "20261222",
+          "desc": "주출입구동,거실 예쁜정원뷰,전세승계",
           "bldg": "478동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-09-16",
           "days": 97,
           "beforeStart": false
@@ -19316,7 +19349,136 @@
       "pyeong": 33,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2669445143",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "4/25",
+            "dir": "남서향",
+            "confirm": "20261221",
+            "desc": "84A 전세39900만원승계 28년1월입주가능 ",
+            "bldg": "471동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-12-16",
+            "days": 5,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669570342",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "4/25",
+            "dir": "남서향",
+            "confirm": "20261222",
+            "desc": "84A,전세승계,28년1월중순만기,전자계약",
+            "bldg": "471동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-12-16",
+            "days": 6,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2669499558",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261221",
+            "desc": "84A 입주가능 선호하는 동 시스템AC4대",
+            "bldg": "475동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 33,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669570877",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 4,000",
+            "floor": "10/25",
+            "dir": "남서향",
+            "confirm": "20261222",
+            "desc": "추천입주,시에4대,거실개방감좋고 생활편리,주인거주,전자계약",
+            "bldg": "475동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-11-18",
+            "days": 34,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2668476141",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261216",
+            "desc": "숲세권 무봉산뷰,공실,입주,전자계약",
+            "bldg": "471동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-10-28",
+            "days": 54,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669570733",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261222",
+            "desc": "숲세권 무봉산뷰,공실,입주,전자계약",
+            "bldg": "471동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-10-28",
+            "days": 55,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2665430109",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261202",
+            "desc": "3월중순이후 입주협의, 중문, 사이드 산뷰, 동간거리 넓어요",
+            "bldg": "480동",
+            "realtor": "예스포레너스공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 74,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669571423",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261222",
+            "desc": "84A,숲세권, 무봉산뷰,입주협의",
+            "bldg": "480동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-10-08",
+            "days": 75,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2669432635",
@@ -19424,16 +19586,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669445143",
+          "no": "2669570342",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 3,000",
           "floor": "4/25",
           "dir": "남서향",
-          "confirm": "20261221",
-          "desc": "84A 전세39900만원승계 28년1월입주가능 ",
+          "confirm": "20261222",
+          "desc": "84A,전세승계,28년1월중순만기,전자계약",
           "bldg": "471동",
-          "realtor": "아이공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-12-16",
           "days": 6,
           "beforeStart": false
@@ -19709,16 +19871,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669499558",
+          "no": "2669570877",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 4,000",
           "floor": "10/25",
           "dir": "남서향",
-          "confirm": "20261221",
-          "desc": "84A 입주가능 선호하는 동 시스템AC4대",
+          "confirm": "20261222",
+          "desc": "추천입주,시에4대,거실개방감좋고 생활편리,주인거주,전자계약",
           "bldg": "475동",
-          "realtor": "아이공인중개사사무소",
+          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-11-18",
           "days": 34,
           "beforeStart": false
@@ -19934,6 +20096,21 @@
           "beforeStart": false
         },
         {
+          "no": "2669570733",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "중/25",
+          "dir": "남동향",
+          "confirm": "20261222",
+          "desc": "숲세권 무봉산뷰,공실,입주,전자계약",
+          "bldg": "471동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-10-28",
+          "days": 55,
+          "beforeStart": false
+        },
+        {
           "no": "2669169252",
           "pyeong": 33,
           "excl": 84,
@@ -19944,21 +20121,6 @@
           "desc": "주인거주.2년전욕실까지올수리.에3대안방거실작은방",
           "bldg": "488동",
           "realtor": "동탄퀸포레너스공인중개사사무소",
-          "firstSeen": "2026-10-28",
-          "days": 55,
-          "beforeStart": false
-        },
-        {
-          "no": "2668476141",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "중/25",
-          "dir": "남동향",
-          "confirm": "20261216",
-          "desc": "숲세권 무봉산뷰,공실,입주,전자계약",
-          "bldg": "471동",
-          "realtor": "탑포레너스공인중개사사무소",
           "firstSeen": "2026-10-28",
           "days": 55,
           "beforeStart": false
@@ -20039,6 +20201,21 @@
           "beforeStart": false
         },
         {
+          "no": "2669571423",
+          "pyeong": 33,
+          "excl": 84,
+          "price": "9억 5,000",
+          "floor": "고/15",
+          "dir": "남동향",
+          "confirm": "20261222",
+          "desc": "84A,숲세권, 무봉산뷰,입주협의",
+          "bldg": "480동",
+          "realtor": "탑포레너스공인중개사사무소",
+          "firstSeen": "2026-10-08",
+          "days": 75,
+          "beforeStart": false
+        },
+        {
           "no": "2669431469",
           "pyeong": 33,
           "excl": 84,
@@ -20079,21 +20256,6 @@
           "desc": "경성o,전자계약,올수리.예쁜집,입주,숲세권,조망굿,추천매물",
           "bldg": "471동",
           "realtor": "경성공인중개사사무소",
-          "firstSeen": "2026-10-08",
-          "days": 75,
-          "beforeStart": false
-        },
-        {
-          "no": "2665430109",
-          "pyeong": 33,
-          "excl": 84,
-          "price": "9억 5,000",
-          "floor": "고/15",
-          "dir": "남동향",
-          "confirm": "20261202",
-          "desc": "3월중순이후 입주협의, 중문, 사이드 산뷰, 동간거리 넓어요",
-          "bldg": "480동",
-          "realtor": "예스포레너스공인중개사사무소",
           "firstSeen": "2026-10-08",
           "days": 75,
           "beforeStart": false
@@ -22144,7 +22306,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-22T00:06:29.026Z",
+    "fetchedAt": "2026-12-22T01:05:38.625Z",
     "today": "2026-12-22",
     "items": [
       {
@@ -22220,21 +22382,21 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-22T00:06:29.020Z",
+    "fetchedAt": "2026-12-22T01:05:38.721Z",
     "today": "2026-12-22",
     "items": [
+      {
+        "title": "화성동탄중앙도서관 책과 AI의 만남 공간",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TLTFCOVlVRWdLSXJwLXZZckJUYWc3dW95aUlVazhFdWRzeTZ4WU85MHZKai04UW1YaE1VNF91STBRZkJzVl9WakZzWm9oejFCeVhmcW5hOXFPVjlpaXlRaWFfb2ZhcGZkMVE?oc=5",
+        "source": "경기도민일보 미디어",
+        "time": "2026-12-22T00:55:21.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄역 인근서 음주운전 차량 상가 돌진...30대 여성 입건",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zc0V4Tjd3RklrYUJzOVhva3lGdWZvWUJyUTNHYzdGRXR3Tl9pNjkyT0wwU0JOdUQyTjV1RFZCSjJXRG1ORzdMbU5NelFfUTU4S09tUm05UUdnX3NNU3B1TU5QWDJmeS14VzJIMEpHTQ?oc=5",
         "source": "기호일보",
         "time": "2026-12-21T06:19:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "책과 AI의 만남... 화성동탄중앙도서관, '실감형 디지털 북·AI 바둑로봇' 운영",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWnVaUFE3VU14aEpVaWlLbzZYb19LUTBBZW0xTUNoY3JtZEdpZmRzcXMtUUZFU0tRRXNyZlA3ZWRpTXc4bVR4eFZFYXM2R3M4YTZadFNoaTREdlJINERxQ2xn?oc=5",
-        "source": "뉴스폼",
-        "time": "2026-12-21T06:09:05.000Z",
         "isToday": false
       },
       {
