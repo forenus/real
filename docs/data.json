@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:35:44.424Z",
+  "generatedAt": "2026-12-22T18:05:38.116Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-22T17:35:27.778Z",
+    "lastFetchedAt": "2026-12-22T18:05:22.471Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 46,
-      "recent24h": 547,
-      "frequent": 22,
-      "new": 14,
-      "fetchedAt": "2026-12-22T17:35:38.015Z"
+      "realtime": 31,
+      "recent24h": 546,
+      "frequent": 15,
+      "new": 11,
+      "fetchedAt": "2026-12-22T18:05:31.666Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "25평 매물은 오늘 9건으로 30일 전보다 3건 늘었으며, 최근 12주 동안 5~7건대에 머물다 **최근 4주간 9~10건으로 올라선 모습**입니다. 33평은 오늘 94건으로 **12주 전 71건에서 꾸준히 늘어** 최근 3주간 94~95건 수준을 유지하고 있습니다. 두 평형 모두 매도 물량이 이전보다 쌓인 상태에서 증가세가 멈추고 횡보하는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건의 평균이 7억 6,800만 원으로 그전 30일(7억 5,000만 원)보다 소폭 올랐고, **1년 전 무렵 평균 5억 5,100만 원 대비 크게 높아진 수준**입니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만 **거래가 2건에 그쳐** 평균이 크게 흔들릴 수 있습니다. 33평은 11월 27일 이후 거래가 없으며, 평균 호가 9억 9,600만 원은 최근 실거래보다 다소 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 12주 전 71건에서 꾸준히 늘어 **현재 94건으로 30일 전보다 5건 증가**했고, 최근 2주는 94건에서 횡보하고 있습니다. 25평은 5~6건 수준에서 4주 전 10건으로 뛴 뒤 **9건 안팎에서 유지**되고 있습니다. 두 평형 모두 매도 물량이 다소 쌓인 상태로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800으로 **1년 전 무렵(5억 5,100)보다 2억 원 넘게 높고**, 12월 5일 7억 9,500에 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 5,800으로 직전 30일(8억 9,900)보다 올랐지만 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 거래 건수가 **1년 전 28건에서 최근 2건으로 줄어** 거래가 뜸해진 흐름으로 보입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-22T17:35:44.169Z"
+      "generatedAt": "2026-12-22T18:05:36.945Z"
     },
     "history": [
       {
@@ -22169,7 +22169,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-22T17:05:56.062Z",
+    "fetchedAt": "2026-12-22T18:05:38.113Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22245,9 +22245,16 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-22T17:05:56.043Z",
+    "fetchedAt": "2026-12-22T18:05:38.115Z",
     "today": "2026-12-23",
     "items": [
+      {
+        "title": "화성 동탄서 서울역까지 환승 없이…GTX-A 직결 가시화",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GUFRIMmhCTGlGTG9ZMDhjczAtOHY1RjRLVnpwVm04cmxOS2QtMC1iaVBqMG54MjNVbXpBVC0zLXRkY0xCWGpiVzRrRGVwVDNwa0p3TEpTNjEwcUxPckZfRy1PWGM?oc=5",
+        "source": "서울경제TV",
+        "time": "2026-12-22T06:42:31.000Z",
+        "isToday": false
+      },
       {
         "title": "화성동탄중앙도서관 책과 AI의 만남 공간",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TLTFCOVlVRWdLSXJwLXZZckJUYWc3dW95aUlVazhFdWRzeTZ4WU85MHZKai04UW1YaE1VNF91STBRZkJzVl9WakZzWm9oejFCeVhmcW5hOXFPVjlpaXlRaWFfb2ZhcGZkMVE?oc=5",
@@ -22309,13 +22316,6 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95TTk4NzFqN3NYTjlDTGtEU041b2NmTHNFRWs1SmRKLUEweW1WWTJ5bE94Yi1ZRWMyQmllOXBncEpyclN5eVN1b29kaU5lSzRCRmNQR21aWEZKLVk?oc=5",
         "source": "KBS 뉴스",
         "time": "2026-12-20T10:16:00.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성동탄 도로서 차량에 불…인명피해 없어",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0S0xVSF9OTGxJZFMzYlV6a3YwNXRacjhsbF9KVUJJcHNkeDhQLWpEMGE0cVJCenpZdXo3SDg3b3NKS0hJd1FJQlRqb2ljU2hBd0E1M2JWVEpUdVFDUVYxbNIBeEFVX3lxTE1aZWhVYnlZREFncTZ0cXdrSUpkeVBlLTA0YnRILXVQT1lsd0dYVGJEYWRzeUU3TDlxd29HVjRHTVZqMGFwXzJyRGdkODA4QXUzbjhQa0hfdnVuSWhyRVMwaC1Wc3BFbXM4U3g1LWRnTGZSMXdBQkR4cQ?oc=5",
-        "source": "뉴시스",
-        "time": "2026-12-20T08:59:42.000Z",
         "isToday": false
       }
     ]
