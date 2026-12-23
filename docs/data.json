@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:35:34.329Z",
+  "generatedAt": "2026-12-23T02:06:11.756Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-23T01:35:23.262Z",
+    "lastFetchedAt": "2026-12-23T02:05:58.895Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 81,
-      "recent24h": 492,
-      "frequent": 49,
-      "new": 17,
-      "fetchedAt": "2026-12-23T01:35:28.638Z"
+      "realtime": 85,
+      "recent24h": 469,
+      "frequent": 53,
+      "new": 18,
+      "fetchedAt": "2026-12-23T02:06:04.969Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 **12주 전 71건에서 오늘 94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보이며, 최근 3주는 94~95건에서 횡보하고 있습니다. 25평은 오늘 9건으로 30일 전보다 3건 많고, **5~6건 수준에서 최근 4주 9~10건으로 늘어난** 모습입니다.",
-      "real": "25평은 최근 30일 3건 평균 7억 6,800으로 직전 30일(7억 5,000)보다 소폭 높고, 12월 5일 **7억 9,500으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균 9억 5,800으로 직전 30일(8억 9,900)보다 올랐으나 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 두 평형 모두 1년 전 무렵(25평 5억 5,100, **33평 6억 5,400**)보다 크게 높은 수준입니다.",
+      "listing": "33평 매물은 오늘 94건으로, 최근 12주 동안 **71건에서 94건으로 꾸준히 늘어** 매도 물량이 쌓이는 흐름으로 보입니다. 다만 최근 3주는 94~95건 수준에서 횡보하고 있습니다. 25평은 9건으로 30일 전보다 3건 많으며, 5~6건대에 머물다 **최근 4주간 9~10건으로 한 단계 올라선** 모습입니다.",
+      "real": "25평 최근 30일 실거래 평균은 7억 6,800만 원으로, 1년 전 무렵 5억 5,100만 원보다 크게 높고 12월 5일 **7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 **9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 올랐지만**, 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 33평 거래는 11월 27일 이후 확인되지 않으며, 평균 호가 9억 9,600만 원은 최근 실거래가보다 다소 높은 수준입니다.",
       "source": "ai",
-      "generatedAt": "2026-12-23T01:35:34.075Z"
+      "generatedAt": "2026-12-23T02:06:10.508Z"
     },
     "history": [
       {
@@ -19341,7 +19341,104 @@
       "pyeong": 33,
       "added": [],
       "sold": [],
-      "relisted": [],
+      "relisted": [
+        {
+          "before": {
+            "no": "2669570342",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "4/25",
+            "dir": "남서향",
+            "confirm": "20261222",
+            "desc": "84A,전세승계,28년1월중순만기,전자계약",
+            "bldg": "471동",
+            "realtor": "탑포레너스공인중개사사무소",
+            "firstSeen": "2026-12-16",
+            "days": 6,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669836582",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 3,000",
+            "floor": "4/25",
+            "dir": "남서향",
+            "confirm": "20261223",
+            "desc": "84A 전세39900만원승계 28년1월입주가능 ",
+            "bldg": "471동",
+            "realtor": "아이공인중개사사무소",
+            "firstSeen": "2026-12-16",
+            "days": 7,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2669616070",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261222",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 49,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669823787",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261223",
+            "desc": "84A타입 산조망 숲세권 잔금일협의가능",
+            "bldg": "472동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-11-03",
+            "days": 50,
+            "beforeStart": false
+          }
+        },
+        {
+          "before": {
+            "no": "2669615974",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261222",
+            "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
+            "bldg": "480동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 182,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669823847",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 2,000",
+            "floor": "고/15",
+            "dir": "남동향",
+            "confirm": "20261223",
+            "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
+            "bldg": "480동",
+            "realtor": "동탄부자공인중개사사무소",
+            "firstSeen": "2026-06-23",
+            "days": 183,
+            "beforeStart": false
+          }
+        }
+      ],
       "current": [
         {
           "no": "2669432635",
@@ -19449,16 +19546,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669570342",
+          "no": "2669836582",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 3,000",
           "floor": "4/25",
           "dir": "남서향",
-          "confirm": "20261222",
-          "desc": "84A,전세승계,28년1월중순만기,전자계약",
+          "confirm": "20261223",
+          "desc": "84A 전세39900만원승계 28년1월입주가능 ",
           "bldg": "471동",
-          "realtor": "탑포레너스공인중개사사무소",
+          "realtor": "아이공인중개사사무소",
           "firstSeen": "2026-12-16",
           "days": 7,
           "beforeStart": false
@@ -19869,13 +19966,13 @@
           "beforeStart": false
         },
         {
-          "no": "2669616070",
+          "no": "2669823787",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
           "dir": "남동향",
-          "confirm": "20261222",
+          "confirm": "20261223",
           "desc": "84A타입 산조망 숲세권 잔금일협의가능",
           "bldg": "472동",
           "realtor": "동탄부자공인중개사사무소",
@@ -20499,13 +20596,13 @@
           "beforeStart": false
         },
         {
-          "no": "2669615974",
+          "no": "2669823847",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 2,000",
           "floor": "고/15",
           "dir": "남동향",
-          "confirm": "20261222",
+          "confirm": "20261223",
           "desc": "급매 A타입 늦은잔금 입주협의 조용한 단지 조망굿",
           "bldg": "480동",
           "realtor": "동탄부자공인중개사사무소",
@@ -22169,7 +22266,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-23T01:05:34.428Z",
+    "fetchedAt": "2026-12-23T02:06:11.743Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22245,9 +22342,23 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-23T01:05:34.443Z",
+    "fetchedAt": "2026-12-23T02:06:11.755Z",
     "today": "2026-12-23",
     "items": [
+      {
+        "title": "김상균 화성시의회 도시건설위원장, \"동탄2신도시 교통혼잡 해소… 광역도로망 확충에 적극 나서야\"",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Hc1ptazJCQ09oVjV2NVQzVnJKNXFEN2xaUWs5UEFkSjBVMXo5ei1NTEk1cHJqeC1KZkt5Tk91WFM0UlJQUGtWSmhqRm5INXo1dWQ1WE12UHJVWHRYLW5nTElqeVhMYUE?oc=5",
+        "source": "경인신문",
+        "time": "2026-12-23T01:33:21.000Z",
+        "isToday": true
+      },
+      {
+        "title": "정명근 화성시장, 동탄2신도시 주민과 소통…“생활 속 불편 실질적 개선”",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wT1JQTUl5SlZnOWVEMU5fUDVxcHp3Ylo4TEpWZzhHekMtV2cxMEJTQ3FlQXhGbWw5VlV6YUljMUVlWEktMnN6SGRqVENuOERvVFNIRFVIbXlfdGE4N01RdUp5SmNsX1E5VWpGTk1wbDl0bnR4RkJKWEtDdFk?oc=5",
+        "source": "비욘드포스트",
+        "time": "2026-12-23T01:17:37.000Z",
+        "isToday": true
+      },
       {
         "title": "[화성소식]동탄2신도시 주민대표와 생활현안 11건 논의 등",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUHhUSi1SQk5sX25kVTRYZ0VxaUNKUmRVUngzbDJQUC1ZdWQyZTlIaHprbm5FeXB3blRNY0Q3bmx5N1g3OXpBQ1I3S2RHQ2JGSmQ4LUxwRUhLc2xPYjNuZNIBeEFVX3lxTE95cjJ2SjRCM1Y2aHVJUnAycEV0Q09pMTRhcEgxSWplS1U0eEU5TFNvdzFxZWwwRmRkcjJxSngxZFdKUE9aTXJPODBHNG04X1hKX0xZTFV1S1hDa201Wl9TWUxQaW5oWUsxRXlVbk5pbG0zSmtDanR1ZA?oc=5",
@@ -22256,10 +22367,17 @@
         "isToday": true
       },
       {
-        "title": "화성특례시, 동탄2신도시 입주자대표 회장단과 소통간담회 개최… 지역 현안 해결 모색",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0NkY3YVk2di1XSk0zeUV3WG1iWVpVYkNvRlZiR1p4RWhtbmdsUTd6RFdGdmx0Z09KeUZfZ2pvRHd0R25OSHRueFotX0VRTVYwUkcwT3YxSlBkblZDQ1hpbGRjOHZDcUx5WVMxYzFB?oc=5",
-        "source": "서프라이즈뉴스",
-        "time": "2026-12-23T00:19:20.000Z",
+        "title": "화성특례시, 동탄2신도시 입주자대표 회장단과 소통간담회 개최... 지역 현안 해결 모색",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0bmt1RzBLWXVvTkZSdlh5RUJrR2lZMVk5TlpfVVBielFWOHZNbzJrcnpGTlJFS0dlUzMwVWVUemp2OTc2SHJ5YWJmbkhwYUZPckJBX1QwVlRWd0RubENyVTMxSUlab0I2NXc?oc=5",
+        "source": "www.skedaily.com",
+        "time": "2026-12-23T00:26:44.000Z",
+        "isToday": true
+      },
+      {
+        "title": "직장인 발길 이어지는 테크노밸리 앞 ‘동탄역 대방 디엠시티 더 센텀’ 창업 관심",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PbmlFSGNhcFJJbVpSQXZfd1VZRXoxNkxQaXdza2JrZFFHZzNkc0daVmd5LXlzajNjV01oNTRicDlSVXM2SVh5aW11cXFIdw?oc=5",
+        "source": "www.dt.co.kr",
+        "time": "2026-12-22T22:55:00.000Z",
         "isToday": true
       },
       {
@@ -22295,27 +22413,6 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZ0ozbkM3dElnaVpYWGE2Qjc3b2RyVnB6NXVLU2NNM18tUnhsMFdrQUZLUDU5dFR3aVh4Zi1Oc3MwODNfRERNbTVUZzV0YndPLVJfOHYyUmdTMzg?oc=5",
         "source": "경기일보",
         "time": "2026-12-21T05:41:37.000Z",
-        "isToday": false
-      },
-      {
-        "title": "만취 30대 여성 차량 몰다가 건물로 돌진…동탄역 인근",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZGwyb3FvX3BmN18temwwZGlIeV9zMk9pUloxVGROZjVLMzMxR0xKLU9idW9LbkpZRXprRXhUVzhiVGJ2dEwxS0dnMGFXY19DWkpXcFJLdFlvTGlIOGFLRtIBeEFVX3lxTE1NdW9qU0lrMURHSGRIVy1nMXBLXzR3RXdvTExRZ0w2cXNudGZqRmtsaVNtbVhadTNpaEFncXMyVGdoa3VoRVYxUVdPMFlFd2NmYThibHp0YS1memVIRXh3T3c1N1BJSE5sVHo0M0diZmJsNnJaM2NQOQ?oc=5",
-        "source": "뉴시스",
-        "time": "2026-12-21T04:27:48.000Z",
-        "isToday": false
-      },
-      {
-        "title": "[단독] 만취 30대 여성 몰던 차량, 동탄역 인근 상가 돌진…면허취소 수치",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iNGx1WEpfdHlDR2FzY3hyQW1hdnlOcW53RWJZcktJbGpsTV9paHNrWEJhZlJVWWNjdFJhMzhINGRudHZQcF9lTUZiZTJJSGFZVWJjOEtB?oc=5",
-        "source": "뉴스1",
-        "time": "2026-12-21T03:10:39.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 차량 화재, 추정과 확정 구분해 전해야",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bWYzWEFVSTJTWVp0cmt1X1dJcktkUGF0TFZHRW5jc1M3X25TeGN5WnR1ZHJLUnFXT0ZMSFRrUXR5UnE0NUhhM28xbw?oc=5",
-        "source": "뉴스8080",
-        "time": "2026-12-21T00:38:04.000Z",
         "isToday": false
       }
     ]
