@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:07:52.114Z",
+  "generatedAt": "2026-12-23T01:05:34.446Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-23T00:07:18.583Z",
+    "lastFetchedAt": "2026-12-23T01:05:21.096Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 49,
-      "recent24h": 557,
-      "frequent": 27,
-      "new": 10,
-      "fetchedAt": "2026-12-23T00:07:41.393Z"
+      "realtime": 75,
+      "recent24h": 551,
+      "frequent": 47,
+      "new": 14,
+      "fetchedAt": "2026-12-23T01:05:26.218Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 12주 전 71건에서 오늘 94건으로 **꾸준히 늘어 90건대에 머물고** 있으며, 최근 30일 동안에도 87~95건 사이에서 5건 늘었습니다. 25평은 5~6건 수준이던 매물이 최근 4주간 **9~10건으로 늘어난** 상태입니다. 두 평형 모두 매도 물량이 쌓이는 흐름으로 보입니다.",
-      "real": "25평은 최근 30일 3건, 평균 7억 6,800으로 1년 전 무렵(5억 5,100)보다 **약 2억 원 높은 수준**이며, 12월 5일 7억 9,500으로 역대 최고를 기록했습니다. 33평은 최근 30일 평균 9억 5,800으로 그전 30일(8억 9,900)보다 올랐으나, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 현재 평균호가(25평 8억 4,000, 33평 9억 9,600)는 최근 실거래가보다 다소 높게 형성되어 있습니다.",
+      "listing": "33평 매물은 오늘 94건으로 최근 12주 동안 **71건에서 94건으로 꾸준히 늘어**, 매도 물량이 쌓이고 있는 것으로 보입니다. 다만 최근 3주는 94~95건에서 머물며 증가세가 주춤한 모습입니다. 25평은 9건으로 30일 전보다 3건 늘었고, **12월 초 10건으로 뛴 뒤 9~10건 수준을 유지**하고 있습니다.",
+      "real": "25평은 최근 30일 3건, 평균 7억 6,800만 원으로 1년 전 무렵(5억 5,100만 원)보다 높고, **12월 5일 7억 9,500만 원으로 역대 최고**를 기록했습니다. 33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 33평 평균 호가는 9억 9,600만 원으로 최근 실거래보다 다소 높게 형성돼 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-23T00:07:47.493Z"
+      "generatedAt": "2026-12-23T01:05:33.199Z"
     },
     "history": [
       {
@@ -22169,7 +22169,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-23T00:07:51.825Z",
+    "fetchedAt": "2026-12-23T01:05:34.428Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22245,9 +22245,23 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-23T00:07:52.113Z",
+    "fetchedAt": "2026-12-23T01:05:34.443Z",
     "today": "2026-12-23",
     "items": [
+      {
+        "title": "[화성소식]동탄2신도시 주민대표와 생활현안 11건 논의 등",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUHhUSi1SQk5sX25kVTRYZ0VxaUNKUmRVUngzbDJQUC1ZdWQyZTlIaHprbm5FeXB3blRNY0Q3bmx5N1g3OXpBQ1I3S2RHQ2JGSmQ4LUxwRUhLc2xPYjNuZNIBeEFVX3lxTE95cjJ2SjRCM1Y2aHVJUnAycEV0Q09pMTRhcEgxSWplS1U0eEU5TFNvdzFxZWwwRmRkcjJxSngxZFdKUE9aTXJPODBHNG04X1hKX0xZTFV1S1hDa201Wl9TWUxQaW5oWUsxRXlVbk5pbG0zSmtDanR1ZA?oc=5",
+        "source": "뉴시스",
+        "time": "2026-12-23T00:40:13.000Z",
+        "isToday": true
+      },
+      {
+        "title": "화성특례시, 동탄2신도시 입주자대표 회장단과 소통간담회 개최… 지역 현안 해결 모색",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0NkY3YVk2di1XSk0zeUV3WG1iWVpVYkNvRlZiR1p4RWhtbmdsUTd6RFdGdmx0Z09KeUZfZ2pvRHd0R25OSHRueFotX0VRTVYwUkcwT3YxSlBkblZDQ1hpbGRjOHZDcUx5WVMxYzFB?oc=5",
+        "source": "서프라이즈뉴스",
+        "time": "2026-12-23T00:19:20.000Z",
+        "isToday": true
+      },
       {
         "title": "화성 동탄서 서울역까지 환승 없이…GTX-A 직결 가시화",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GUFRIMmhCTGlGTG9ZMDhjczAtOHY1RjRLVnpwVm04cmxOS2QtMC1iaVBqMG54MjNVbXpBVC0zLXRkY0xCWGpiVzRrRGVwVDNwa0p3TEpTNjEwcUxPckZfRy1PWGM?oc=5",
@@ -22302,20 +22316,6 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bWYzWEFVSTJTWVp0cmt1X1dJcktkUGF0TFZHRW5jc1M3X25TeGN5WnR1ZHJLUnFXT0ZMSFRrUXR5UnE0NUhhM28xbw?oc=5",
         "source": "뉴스8080",
         "time": "2026-12-21T00:38:04.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄 나루고교사거리 인근서 승용차 전소…탑승자 2명 대피",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ejhyaW9QRlpZY05yb2s2Zk5kRklHMVFVNWcxbU5Oclk1eGl0VmhxQ1Vma0FiMmpqRktsWmVHdDRfV2ExdktpamZvZEZNNEtBcUM3M3ZWN0NGU05mRzFtM3Z2T0VvWWdTb0c1TXN3?oc=5",
-        "source": "국제뉴스",
-        "time": "2026-12-20T10:55:50.000Z",
-        "isToday": false
-      },
-      {
-        "title": "화성 동탄구서 차량 블랙박스 배터리서 불…차량 전소",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95TTk4NzFqN3NYTjlDTGtEU041b2NmTHNFRWs1SmRKLUEweW1WWTJ5bE94Yi1ZRWMyQmllOXBncEpyclN5eVN1b29kaU5lSzRCRmNQR21aWEZKLVk?oc=5",
-        "source": "KBS 뉴스",
-        "time": "2026-12-20T10:16:00.000Z",
         "isToday": false
       }
     ]
