@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:35:47.657Z",
+  "generatedAt": "2026-12-23T08:05:42.546Z",
   "collectUrl": "https://tin-confidentiality-clocks-republican.trycloudflare.com",
   "state": {
     "complexNo": "110837",
@@ -15880,15 +15880,15 @@
       ]
     },
     "todayDate": "2026-12-23",
-    "lastFetchedAt": "2026-12-23T07:35:35.446Z",
+    "lastFetchedAt": "2026-12-23T08:05:24.370Z",
     "hogangnonoUrl": "https://hogangnono.com/apt/aCHdb/0/1",
     "hogangnono": {
       "url": "https://hogangnono.com/apt/aCHdb/0/1",
-      "realtime": 129,
-      "recent24h": 586,
-      "frequent": 74,
-      "new": 31,
-      "fetchedAt": "2026-12-23T07:35:41.866Z"
+      "realtime": 122,
+      "recent24h": 588,
+      "frequent": 73,
+      "new": 32,
+      "fetchedAt": "2026-12-23T08:05:33.635Z"
     },
     "prevDate": "2026-12-22",
     "rows": [
@@ -18308,10 +18308,10 @@
       "mainName": "동탄역포레너스"
     },
     "analysis": {
-      "listing": "33평 매물은 최근 12주 동안 71건에서 94건으로 꾸준히 늘었고, 오늘 **94건으로 30일 전보다 5건 많은 수준**입니다. 다만 최근 3주는 94~95건에서 머물러 증가세가 주춤한 모습입니다. 25평은 5~6건대에 머물다 **최근 4주 사이 9~10건으로 늘어**, 매도 물량이 다소 쌓인 것으로 보입니다.",
-      "real": "33평은 최근 30일 평균이 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높고, **1년 전 무렵 6억 5,400만 원 대비 크게 오른 수준**입니다. 다만 최근 30일 거래가 2건뿐이라 평균이 크게 흔들릴 수 있습니다. 25평도 1년 전 무렵 5억 5,100만 원에서 최근 30일 평균 7억 6,800만 원으로 올랐고, **12월 5일 7억 9,500만 원으로 역대 최고가**를 기록했습니다.",
+      "listing": "33평 매물은 12주 전 71건에서 꾸준히 늘어 **현재 94건으로 30일 전보다 5건 증가**했으며, 최근 3주는 94~95건 수준에서 횡보하고 있습니다. 25평은 9건으로 30일 전 대비 3건 늘었는데, **5~6건대에서 4주 전 10건으로 뛴 뒤** 높은 수준을 유지하고 있습니다. 두 평형 모두 매도 물량이 쌓여 있는 흐름으로 보입니다.",
+      "real": "25평은 최근 30일 3건 평균 7억 6,800만 원으로 1년 전 무렵 5억 5,100만 원보다 크게 올랐고, **12월 5일 7억 9,500만 원으로 역대 최고가**를 기록했습니다. 33평은 최근 30일 평균 9억 5,800만 원으로 그전 30일(8억 9,900만 원)보다 높지만, **거래가 7건에서 2건으로 줄어** 평균이 크게 흔들릴 수 있습니다. 현재 33평 평균호가 9억 9,600만 원은 최근 실거래보다 다소 높게 형성되어 있습니다.",
       "source": "ai",
-      "generatedAt": "2026-12-23T07:35:47.300Z"
+      "generatedAt": "2026-12-23T08:05:41.122Z"
     },
     "history": [
       {
@@ -19358,22 +19358,54 @@
       ],
       "sold": [
         {
-          "no": "2669432635",
+          "no": "2669651943",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
-          "dir": "남서향",
-          "confirm": "20261221",
-          "desc": "주인거주,날짜조율가능,학교가까운동,새소리들리는숲세권힐링단지",
+          "dir": "남동향",
+          "confirm": "20261222",
+          "desc": "A타입, 전면 확트인 예쁜 시원한 산뷰, 공실, 인테리어가능, 숲세권",
           "bldg": "471동",
-          "realtor": "동탄퀸포레너스공인중개사사무소",
-          "firstSeen": "2026-12-21",
-          "days": 1,
+          "realtor": "예스포레너스공인중개사사무소",
+          "firstSeen": "2026-10-28",
+          "days": 55,
           "beforeStart": false
         }
       ],
       "relisted": [
+        {
+          "before": {
+            "no": "2669432635",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남서향",
+            "confirm": "20261221",
+            "desc": "주인거주,날짜조율가능,학교가까운동,새소리들리는숲세권힐링단지",
+            "bldg": "471동",
+            "realtor": "동탄퀸포레너스공인중개사사무소",
+            "firstSeen": "2026-12-21",
+            "days": 1,
+            "beforeStart": false
+          },
+          "after": {
+            "no": "2669945963",
+            "pyeong": 33,
+            "excl": 84,
+            "price": "9억 5,000",
+            "floor": "중/25",
+            "dir": "남동향",
+            "confirm": "20261223",
+            "desc": "탁트인무봉산뷰가 환상입니다 하시입주 잔금전 인테리어가능 전자계약가능",
+            "bldg": "471동",
+            "realtor": "포레너스유성공인중개사사무소",
+            "firstSeen": "2026-10-28",
+            "days": 56,
+            "beforeStart": false
+          }
+        },
         {
           "before": {
             "no": "2669570342",
@@ -20248,16 +20280,16 @@
           "beforeStart": false
         },
         {
-          "no": "2669651943",
+          "no": "2669945963",
           "pyeong": 33,
           "excl": 84,
           "price": "9억 5,000",
           "floor": "중/25",
           "dir": "남동향",
-          "confirm": "20261222",
-          "desc": "A타입, 전면 확트인 예쁜 시원한 산뷰, 공실, 인테리어가능, 숲세권",
+          "confirm": "20261223",
+          "desc": "탁트인무봉산뷰가 환상입니다 하시입주 잔금전 인테리어가능 전자계약가능",
           "bldg": "471동",
-          "realtor": "예스포레너스공인중개사사무소",
+          "realtor": "포레너스유성공인중개사사무소",
           "firstSeen": "2026-10-28",
           "days": 56,
           "beforeStart": false
@@ -22458,7 +22490,7 @@
     }
   },
   "news": {
-    "fetchedAt": "2026-12-23T07:06:35.804Z",
+    "fetchedAt": "2026-12-23T08:05:42.545Z",
     "today": "2026-12-23",
     "items": [
       {
@@ -22534,21 +22566,28 @@
     ]
   },
   "newsDongtan": {
-    "fetchedAt": "2026-12-23T07:06:35.839Z",
+    "fetchedAt": "2026-12-23T08:05:42.544Z",
     "today": "2026-12-23",
     "items": [
       {
-        "title": "김상균 화성시의회 도시건설위원장 \"동탄2신도시 교통혼잡 해소… 광역도로망 확충에 적극 나서야\"",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpYmJ4VmlxVHIwZTlwdXFuQWtCRXZJNnotN2tkOVI4RFNYT1J6OFZVbEdmQTIwVFJsRnEyQVpzV1ZhSEdvNWFFYXM2ZXNFbGREUHV0QXpmTlk5dlNiRmZiMzJDS3QzV3VX?oc=5",
-        "source": "뉴스피크",
-        "time": "2026-12-23T07:01:48.000Z",
+        "title": "화성특례시, 동탄2신도시 입주자대표회의와 소통간담회…주민 생활불편 해소 논의",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtZWdRcDNIVFdYSGozd3FtY09DQlhydUxVa29GRlhQUkN6VnN5bF8xT3JhVUloOHpyVDhWUnc2bGFYZmlaNklCdDdlLUN4cWNfLUdKTHVBY0hHMEt6SmVlaHljVFZXVnAzei10RQ?oc=5",
+        "source": "파이낸스투데이",
+        "time": "2026-12-23T07:37:47.000Z",
         "isToday": true
       },
       {
-        "title": "화성시의회 김상균 도시건설위원장, \"동탄2신도시 교통혼잡 해소… 광역도로망 확충에 적극 나서야\"",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NeHZpRVc2N2NoUUFhQ0txMlhBMGt5NHpHdnlfeVVRRVk1ZGlGNUVWLUlJNlBuM2s1bmhkRTMzbUlPWktuNU9TR1FSY1h2UmpzS1NpeHhjb1VqZXQ2MkE?oc=5",
-        "source": "이런뉴스",
-        "time": "2026-12-23T05:51:40.000Z",
+        "title": "김상균 도시건설위원장, \"동탄2신도시 교통혼잡 해소… 광역도로망 확충에 적극 나서야\"",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XeUZoTUdjNGNaUV9GQkFXZ085QWl1T1otVnVLWWVNdlBVX0dybFdXUFVfNWZuN3lFVmk4eVRpd1NhQkFTUUlvdXRMU29VVXhSTlFVRFNtMVRleVVETjcyYmMwRjF1SWQ3R1VJ?oc=5",
+        "source": "서울뉴스통신",
+        "time": "2026-12-23T07:28:37.000Z",
+        "isToday": true
+      },
+      {
+        "title": "남광토건, 화성동탄 공공주택 공사 1,160억 원 수주…매출 대비 32.47%",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUnZWamxSQzRRdi12UTBybERBR2tLLVVZWkUxaFdoOXI2TlA5eUF4anZQWFRkMVB5Ym84XzBuSDRjMFlZeV9ETW9uUHhsTlo3TWotWUVLeHlwMHg2emt2X203dzZlYmpjTEJqNQ?oc=5",
+        "source": "파이낸스투데이",
+        "time": "2026-12-23T07:22:36.000Z",
         "isToday": true
       },
       {
@@ -22566,10 +22605,10 @@
         "isToday": true
       },
       {
-        "title": "동탄2신도시 입주자대표 회장단과 소통간담회",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2ZKWm9lQzM5RHJwTkVuMGNHNDZhd3NKNjZyckJ5TDNCQk5aeFllOEwzaEN2RlFLUWtQSW1yUnFrS192TGNWbm82RGFfemhLTGljd0JOOHpQd3Nib2RHUTJnX3lscWtrWkk0bXNmTVIxVTFQOWJOV1FWaGhiQ2xOUkxNWGtyd1NXWXRnQ3JpX00yQQ?oc=5",
-        "source": "화성 투데이",
-        "time": "2026-12-23T04:45:00.000Z",
+        "title": "화성시의회 김상균 도시건설위원장, \"동탄2신도시 교통혼잡 해소… 광역도로망 확충에 적극 나서야\"",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ajRmclhNUzIzT0RvUkM0QmVrd2JjSWl5T3lqX1lFWWU2bjlrTzhPa1lqYzh2ZkgySFdrQm1pb3RNdHl0aEtXRnEyd2Uya00?oc=5",
+        "source": "화성인터넷신문",
+        "time": "2026-12-23T04:34:00.000Z",
         "isToday": true
       },
       {
@@ -22598,13 +22637,6 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wT1JQTUl5SlZnOWVEMU5fUDVxcHp3Ylo4TEpWZzhHekMtV2cxMEJTQ3FlQXhGbWw5VlV6YUljMUVlWEktMnN6SGRqVENuOERvVFNIRFVIbXlfdGE4N01RdUp5SmNsX1E5VWpGTk1wbDl0bnR4RkJKWEtDdFk?oc=5",
         "source": "비욘드포스트",
         "time": "2026-12-23T01:17:37.000Z",
-        "isToday": true
-      },
-      {
-        "title": "화성시, 동탄2신도시 입주자대표 회장단과 소통간담회 개최",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1md2VDYkM4bnl5S2VMQ3ZOYVhRdldVX2ZzM0Q4WGlnVjFkVkdSbUhNOUdrMUVFQzN3OGprclpZYjM0VmZpRXlLVGlHNDZrRnVJRU9VMFRmLTNRaEdjdlY3aDFR?oc=5",
-        "source": "경기뉴스광장",
-        "time": "2026-12-23T00:58:08.000Z",
         "isToday": true
       }
     ]
